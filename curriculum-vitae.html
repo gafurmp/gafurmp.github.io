@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Curriculum Vitae of Abdul Gafoor Mannoo Parambil, Cyber Security Engineer."
+    />
+    <meta name="theme-color" content="#071311" />
+    <title>Curriculum Vitae — Abdul Gafoor Mannoo Parambil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #071311;
+        --panel: #0c1a17;
+        --ink: #edf4ed;
+        --muted: #9aaca3;
+        --line: rgba(209, 235, 219, 0.13);
+        --lime: #c9f36a;
+        --mono: "DM Mono", monospace;
+        --sans: "Manrope", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 75% 4%, rgba(35, 83, 60, 0.2), transparent 34rem),
+          var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--lime);
+        outline-offset: 5px;
+      }
+
+      .shell {
+        width: min(1120px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 84px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--mono);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      .mark {
+        display: grid;
+        width: 31px;
+        height: 31px;
+        place-items: center;
+        border: 1px solid rgba(201, 243, 106, 0.5);
+        border-radius: 50%;
+        color: var(--lime);
+        font-size: 11px;
+      }
+
+      .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .topbar-actions a:hover {
+        color: var(--lime);
+      }
+
+      .language-toggle {
+        min-height: 39px;
+        padding: 0 15px;
+        border: 1px solid rgba(201, 243, 106, 0.45);
+        border-radius: 4px;
+        background: transparent;
+        color: var(--lime);
+        font: 500 11px var(--mono);
+        cursor: pointer;
+      }
+
+      .language-toggle:hover {
+        background: rgba(201, 243, 106, 0.08);
+      }
+
+      main {
+        width: min(940px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .cv-intro {
+        padding-block: 74px 48px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .eyebrow,
+      .section-label {
+        margin: 0 0 14px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(42px, 7vw, 72px);
+        font-weight: 600;
+        letter-spacing: -0.07em;
+        line-height: 1.05;
+      }
+
+      .person-name {
+        margin: 16px 0 0;
+        color: var(--muted);
+        font-size: clamp(16px, 2vw, 20px);
+      }
+
+      .intro-summary {
+        max-width: 700px;
+        margin: 24px 0 0;
+        color: #c3d0c8;
+        font-size: 14px;
+        line-height: 1.9;
+      }
+
+      .profile-facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 25px;
+      }
+
+      .profile-facts span {
+        padding: 9px 12px;
+        border: 1px solid var(--line);
+        color: #d7e3da;
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      .cv-section {
+        padding-block: 45px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 25px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(25px, 3.5vw, 34px);
+        font-weight: 600;
+        letter-spacing: -0.055em;
+      }
+
+      .section-count {
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      .experience-list {
+        border-top: 1px solid var(--line);
+      }
+
+      .experience-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 25px;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .experience-date {
+        padding-top: 3px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        line-height: 1.7;
+      }
+
+      .experience-item h3 {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+      }
+
+      .employer {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .experience-detail {
+        margin: 10px 0 0;
+        color: #b7c5bc;
+        font-size: 12px;
+        line-height: 1.8;
+      }
+
+      .skill-groups {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .skill-group {
+        padding: 19px;
+        border: 1px solid var(--line);
+        background: linear-gradient(145deg, rgba(16, 33, 29, 0.72), rgba(9, 23, 19, 0.5));
+      }
+
+      .skill-group h3 {
+        margin: 0 0 14px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        font-weight: 400;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .skill-list li {
+        padding: 6px 8px;
+        border: 1px solid var(--line);
+        color: #d2ded5;
+        font-size: 10px;
+        line-height: 1.4;
+      }
+
+      .education-item {
+        padding: 20px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+      }
+
+      .education-item h3 {
+        margin: 0;
+        font-size: 16px;
+      }
+
+      .education-item p {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.7;
+      }
+
+      .language-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .language-item {
+        padding: 17px 19px;
+        border: 1px solid var(--line);
+      }
+
+      .language-item strong {
+        display: block;
+        font-size: 14px;
+      }
+
+      .language-item span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .cv-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding-block: 25px 35px;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      .cv-footer a:hover {
+        color: var(--lime);
+      }
+
+      @media (max-width: 680px) {
+        .shell,
+        main {
+          width: min(100% - 36px, 560px);
+        }
+
+        .topbar {
+          min-height: 72px;
+        }
+
+        .topbar-actions {
+          gap: 14px;
+          font-size: 11px;
+        }
+
+        .cv-intro {
+          padding-block: 58px 38px;
+        }
+
+        .experience-item {
+          grid-template-columns: 1fr;
+          gap: 7px;
+          padding-block: 17px;
+        }
+
+        .skill-groups,
+        .language-list {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="wordmark" href="index.html" aria-label="Gafurmp portfolio home">
+        <span class="mark">AG</span>
+        <span>GAFURMP<span style="color: var(--lime)">.</span></span>
+      </a>
+      <div class="topbar-actions">
+        <a href="index.html"><span class="i18n" data-en="← Portfolio" data-de="← Portfolio">← Portfolio</span></a>
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to German">
+          Deutsch
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <header class="cv-intro">
+        <p class="eyebrow"><span class="i18n" data-en="Profile / 01" data-de="Profil / 01">Profile / 01</span></p>
+        <h1 class="i18n" id="page-title" data-en="Curriculum Vitae" data-de="Lebenslauf">Curriculum Vitae</h1>
+        <p class="person-name">Abdul Gafoor Mannoo Parambil</p>
+        <p class="intro-summary i18n"
+          data-en="Cyber Security Engineer at Robert Bosch GmbH in Abstatt, Germany, with a professional background in automotive embedded software and cybersecurity. Current work is listed in the Product Vulnerability and Incident Response Team."
+          data-de="Cyber-Security-Ingenieur bei der Robert Bosch GmbH in Abstatt. Beruflicher Hintergrund in automobilnaher Embedded-Software und Cybersicherheit. Aktuelle Tätigkeit im Product Vulnerability and Incident Response Team.">
+          Cyber Security Engineer at Robert Bosch GmbH in Abstatt, Germany, with a professional background in automotive embedded software and cybersecurity. Current work is listed in the Product Vulnerability and Incident Response Team.
+        </p>
+        <div class="profile-facts">
+          <span class="i18n" data-en="CYBER SECURITY ENGINEER" data-de="CYBER-SECURITY-INGENIEUR">CYBER SECURITY ENGINEER</span>
+          <span>ROBERT BOSCH GMBH</span>
+          <span class="i18n" data-en="ABSTATT, GERMANY" data-de="ABSTATT, DEUTSCHLAND">ABSTATT, GERMANY</span>
+        </div>
+      </header>
+
+      <section class="cv-section" aria-labelledby="experience-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-label i18n" data-en="Career / 02" data-de="Beruflicher Werdegang / 02">Career / 02</p>
+            <h2 class="i18n" id="experience-heading" data-en="Professional experience" data-de="Berufserfahrung">Professional experience</h2>
+          </div>
+          <span class="section-count i18n" data-en="2007 — NOW" data-de="2007 — HEUTE">2007 — NOW</span>
+        </div>
+        <div class="experience-list">
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2022-07" data-en="Jul 2022 – Present" data-de="Juli 2022 – heute">Jul 2022 – Present</time>
+            <div>
+              <h3>Product Vulnerability and Incident Response Team</h3>
+              <p class="employer">Robert Bosch GmbH · Abstatt</p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2016-12" data-en="Dec 2016 – Present" data-de="Dez. 2016 – heute">Dec 2016 – Present</time>
+            <div>
+              <h3>Cyber Security Engineer</h3>
+              <p class="employer">Robert Bosch GmbH</p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2015-04" data-en="Apr 2015 – Nov 2016" data-de="Apr. 2015 – Nov. 2016">Apr 2015 – Nov 2016</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Architect</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Pvt Limited</p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2015-01" data-en="Jan 2015 – Apr 2015" data-de="Jan. 2015 – Apr. 2015">Jan 2015 – Apr 2015</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Specialist</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Pvt Ltd</p>
+              <p class="experience-detail i18n"
+                data-en="AUTOSAR application SWC development, RTE configuration and code generation; development of standstill management and related active-safety functions; model-based software development with ASCET."
+                data-de="Entwicklung von AUTOSAR-Anwendungs-SWCs, RTE-Konfiguration und Codegenerierung; Entwicklung von Standstill-Management- und verwandten Active-Safety-Funktionen; modellbasierte Softwareentwicklung mit ASCET.">
+                AUTOSAR application SWC development, RTE configuration and code generation; development of standstill management and related active-safety functions; model-based software development with ASCET.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2014-07" data-en="Jul 2014 – Dec 2014" data-de="Juli 2014 – Dez. 2014">Jul 2014 – Dec 2014</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Specialist</h3>
+              <p class="employer">Robert Bosch GmbH</p>
+              <p class="experience-detail i18n"
+                data-en="AUTOSAR application SWC development, RTE configuration and code generation for automotive active-safety systems; ASCET-based application software development."
+                data-de="Entwicklung von AUTOSAR-Anwendungs-SWCs, RTE-Konfiguration und Codegenerierung für automobile Active-Safety-Systeme; ASCET-basierte Entwicklung von Anwendungssoftware.">
+                AUTOSAR application SWC development, RTE configuration and code generation for automotive active-safety systems; ASCET-based application software development.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2013-11" data-en="Nov 2013 – Jun 2014" data-de="Nov. 2013 – Juni 2014">Nov 2013 – Jun 2014</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Specialist</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Pvt Ltd</p>
+              <p class="experience-detail i18n"
+                data-en="Worked on standstill management functions, model-based development with ASCET, and MATLAB Simulink modeling and driving-maneuver tests; also covered requirements, defect analysis, continuous integration, Agile, and Automotive SPICE."
+                data-de="Arbeit an Standstill-Management-Funktionen, modellbasierter Entwicklung mit ASCET sowie MATLAB-Simulink-Modellierung und Fahrmanövertests; außerdem Anforderungen, Fehleranalyse, Continuous Integration, Agile und Automotive SPICE.">
+                Worked on standstill management functions, model-based development with ASCET, and MATLAB Simulink modeling and driving-maneuver tests; also covered requirements, defect analysis, continuous integration, Agile, and Automotive SPICE.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2013-06" data-en="Jun 2013 – Oct 2013" data-de="Juni 2013 – Okt. 2013">Jun 2013 – Oct 2013</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Specialist</h3>
+              <p class="employer">Robert Bosch GmbH</p>
+              <p class="experience-detail i18n"
+                data-en="Developed standstill management and active-safety functions; contributed to ASCET-based application software, requirements engineering, defect analysis, and MATLAB Simulink maneuver modeling."
+                data-de="Entwicklung von Standstill-Management- und Active-Safety-Funktionen; Beiträge zu ASCET-basierter Anwendungssoftware, Requirements Engineering, Fehleranalyse und MATLAB-Simulink-Modellierung von Fahrmanövern.">
+                Developed standstill management and active-safety functions; contributed to ASCET-based application software, requirements engineering, defect analysis, and MATLAB Simulink maneuver modeling.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2012-10" data-en="Oct 2012 – May 2013" data-de="Okt. 2012 – Mai 2013">Oct 2012 – May 2013</time>
+            <div>
+              <h3>Senior Software Developer &amp; Software Specialist</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Ltd</p>
+              <p class="experience-detail i18n"
+                data-en="AUTOSAR application SWC and RTE work for active-safety functions, model-based software development with ASCET, and MATLAB Simulink modeling and maneuver testing."
+                data-de="AUTOSAR-Anwendungs-SWC- und RTE-Arbeiten für Active-Safety-Funktionen, modellbasierte Softwareentwicklung mit ASCET sowie MATLAB-Simulink-Modellierung und Fahrmanövertests.">
+                AUTOSAR application SWC and RTE work for active-safety functions, model-based software development with ASCET, and MATLAB Simulink modeling and maneuver testing.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2010-09" data-en="Sep 2010 – Sep 2012" data-de="Sept. 2010 – Sept. 2012">Sep 2010 – Sep 2012</time>
+            <div>
+              <h3>Senior Software Development Engineer</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Ltd</p>
+              <p class="experience-detail i18n"
+                data-en="FlexRay and CAN communication software for BMW active-safety systems (ABS, ESP, and DCU); AUTOSAR 2.x/3.x development, HMI and variant coding, requirements and defect analysis, communication coordination, and SIL/HIL unit and integration testing."
+                data-de="FlexRay- und CAN-Kommunikationssoftware für BMW-Active-Safety-Systeme (ABS, ESP und DCU); AUTOSAR-2.x/3.x-Entwicklung, HMI und Variantenkodierung, Anforderungs- und Fehleranalyse, Koordination der Kommunikation sowie SIL-/HIL-Einheits- und Integrationstests.">
+                FlexRay and CAN communication software for BMW active-safety systems (ABS, ESP, and DCU); AUTOSAR 2.x/3.x development, HMI and variant coding, requirements and defect analysis, communication coordination, and SIL/HIL unit and integration testing.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2010-04" data-en="Apr 2010 – Aug 2010" data-de="Apr. 2010 – Aug. 2010">Apr 2010 – Aug 2010</time>
+            <div>
+              <h3>Senior Software Development Engineer</h3>
+              <p class="employer">Robert Bosch GmbH</p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2009-04" data-en="Apr 2009 – Mar 2010" data-de="Apr. 2009 – März 2010">Apr 2009 – Mar 2010</time>
+            <div>
+              <h3>Senior Software Development Engineer</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Ltd</p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2008-03" data-en="Mar 2008 – Mar 2009" data-de="März 2008 – März 2009">Mar 2008 – Mar 2009</time>
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="employer">Robert Bosch Engineering and Business Solutions Ltd</p>
+              <p class="experience-detail i18n"
+                data-en="CAN communication software for BMW active-safety systems (ABS and ESP), HMI and variant coding, plus unit and integration testing in SIL/HIL (Labcar)."
+                data-de="CAN-Kommunikationssoftware für BMW-Active-Safety-Systeme (ABS und ESP), HMI und Variantenkodierung sowie Einheits- und Integrationstests in SIL/HIL (Labcar).">
+                CAN communication software for BMW active-safety systems (ABS and ESP), HMI and variant coding, plus unit and integration testing in SIL/HIL (Labcar).
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <time class="experience-date i18n" datetime="2007-03" data-en="Mar 2007 – Feb 2008" data-de="März 2007 – Feb. 2008">Mar 2007 – Feb 2008</time>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="employer">Visiontux Innovations</p>
+              <p class="experience-detail i18n"
+                data-en="Hardware and software development, including CAN, SPI, and I2C driver software for PIC microcontrollers."
+                data-de="Hard- und Softwareentwicklung, einschließlich CAN-, SPI- und I2C-Treibersoftware für PIC-Mikrocontroller.">
+                Hardware and software development, including CAN, SPI, and I2C driver software for PIC microcontrollers.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cv-section" aria-labelledby="certifications-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-label i18n" data-en="Credentials / 03" data-de="Zertifizierungen / 03">Credentials / 03</p>
+            <h2 class="i18n" id="certifications-heading" data-en="Certifications" data-de="Zertifizierungen">Certifications</h2>
+          </div>
+        </div>
+        <div class="education-item">
+          <h3>CPRE-FL® (IREB®) Certified</h3>
+          <p>
+            <time class="i18n" datetime="2012-09-24" data-en="September 24, 2012" data-de="24. September 2012">September 24, 2012</time>
+          </p>
+        </div>
+      </section>
+
+      <section class="cv-section" aria-labelledby="skills-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-label i18n" data-en="Capabilities / 04" data-de="Kompetenzen / 04">Capabilities / 04</p>
+            <h2 class="i18n" id="skills-heading" data-en="Skills &amp; technologies" data-de="Kenntnisse &amp; Technologien">Skills &amp; technologies</h2>
+          </div>
+        </div>
+        <div class="skill-groups">
+          <section class="skill-group">
+            <h3 class="i18n" data-en="Cybersecurity" data-de="Cybersicherheit">Cybersecurity</h3>
+            <ul class="skill-list">
+              <li>Embedded Cyber Security</li><li>Security Concepts and Development</li>
+              <li>IT Security</li><li>Vulnerability Management</li><li>Vulnerability Analysis</li>
+              <li>Vulnerability Assessment</li><li>Vulnerability Scanner</li><li>Secure Boot</li>
+              <li>Cybersecurity</li><li>Cryptography</li><li>Cryptostack Integration</li>
+              <li>Security Bill of Material</li>
+              <li>Security Concept Development for Brake Products</li>
+              <li>Authenticated Secure Access</li><li>Secure Logging</li>
+              <li>Intrusion Detection System</li><li>Hardware Interface Protection</li>
+              <li>Microcontroller Security Module Sourcing (HSM)</li>
+            </ul>
+          </section>
+
+          <section class="skill-group">
+            <h3 class="i18n" data-en="Automotive &amp; embedded" data-de="Automotive &amp; Embedded">Automotive &amp; embedded</h3>
+            <ul class="skill-list">
+              <li>AUTOSAR 3.x &amp; 4.x Architecture</li><li>AUTOSAR Integration</li>
+              <li>AUTOSAR Application SWC Development</li><li>Embedded Systems</li>
+              <li>Automotive Software Development</li><li>Embedded C</li><li>FlexRay Protocol</li>
+              <li>CAN Protocol</li><li>KWP2000</li><li>OSEK</li><li>ARM Microcontrollers (TI)</li>
+              <li>Application Software Development</li><li>Standstill Management Function Development</li>
+              <li>Electronic Stability Program (ESP)</li><li>Anti-lock Braking System (ABS)</li>
+              <li>Electro Hydraulic Braking (EHB3)</li><li>Traction Control System (TCS)</li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3 class="i18n" data-en="AUTOSAR integration &amp; configuration" data-de="AUTOSAR-Integration &amp; Konfiguration">AUTOSAR integration &amp; configuration</h3>
+            <ul class="skill-list">
+              <li>BSW Integration</li><li>RTE Integration</li><li>PduR &amp; IpduMultiplexer Configuration</li>
+              <li>BswM &amp; ComM Configuration</li><li>FrSM &amp; CanSM Configuration</li>
+              <li>CanIF &amp; FrIf Configuration</li><li>CAN &amp; FlexRay Driver Configuration</li>
+              <li>NM &amp; XCP Configuration</li><li>MemStack</li><li>ComM &amp; PNC</li>
+              <li>Dem &amp; NvM Configuration</li><li>EcuM</li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3 class="i18n" data-en="Testing, diagnostics &amp; tools" data-de="Tests, Diagnose &amp; Werkzeuge">Testing, diagnostics &amp; tools</h3>
+            <ul class="skill-list">
+              <li>Lauterbach Debugging and Tracing</li><li>Hardware in Loop (HIL) Test</li>
+              <li>Integration Tests</li><li>Test Analysis</li><li>Software Testing</li>
+              <li>Diagnostics</li><li>OBD</li><li>CANoe</li><li>CANAnalyzer</li>
+              <li>CANTATA++</li><li>TresOs</li><li>Designer Pro</li><li>Monaco</li><li>IBM RTRT</li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3 class="i18n" data-en="Software, methods &amp; platforms" data-de="Software, Methoden &amp; Plattformen">Software, methods &amp; platforms</h3>
+            <ul class="skill-list">
+              <li>C</li><li>C++</li><li>Python</li><li>Java</li><li>CAPL</li><li>XML</li>
+              <li>Conan Package Manager</li><li>Git</li>
+              <li>Model-Based Development with ASCET</li><li>MATLAB Simulink</li>
+              <li>Requirement Engineering</li><li>Enterprise Architecture</li>
+              <li>Configuration Management</li><li>Software Refactoring</li>
+              <li>Resource Optimization</li><li>Agile Development</li><li>Agile</li><li>Scrum</li>
+              <li>ALM</li><li>Continuous Integration</li><li>Jenkins</li><li>GNU/Linux</li>
+              <li>Windows 98/XP/7</li><li>SVN</li><li>Clearcase</li><li>Eclipse</li><li>DOORS</li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3 class="i18n" data-en="Communication &amp; diagnosis development" data-de="Kommunikations- &amp; Diagnoseentwicklung">Communication &amp; diagnosis development</h3>
+            <ul class="skill-list">
+              <li>Communication and Diagnosis Development</li>
+              <li>FlexRay &amp; CAN Communication</li>
+              <li>BSW, RTE and ECU Configuration</li>
+              <li>Hardware and Software Development</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="cv-section" aria-labelledby="education-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-label i18n" data-en="Education / 05" data-de="Ausbildung / 05">Education / 05</p>
+            <h2 class="i18n" id="education-heading" data-en="Education" data-de="Ausbildung">Education</h2>
+          </div>
+        </div>
+        <div class="education-item">
+          <h3>Bachelor of Engineering</h3>
+          <p>University of Calicut · Electronics and Instrumentation</p>
+          <p class="i18n" data-en="Jun 2002 – Jun 2006" data-de="Juni 2002 – Juni 2006">Jun 2002 – Jun 2006</p>
+        </div>
+      </section>
+
+      <section class="cv-section" aria-labelledby="languages-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-label i18n" data-en="Languages / 06" data-de="Sprachen / 06">Languages / 06</p>
+            <h2 class="i18n" id="languages-heading" data-en="Languages" data-de="Sprachen">Languages</h2>
+          </div>
+        </div>
+        <div class="language-list">
+          <div class="language-item">
+            <strong class="i18n" data-en="English" data-de="Englisch">English</strong>
+            <span class="i18n" data-en="C1 · Fluent" data-de="C1 · Fließend">C1 · Fluent</span>
+          </div>
+          <div class="language-item">
+            <strong class="i18n" data-en="German" data-de="Deutsch">German</strong>
+            <span class="i18n" data-en="B1–B2 · Good knowledge" data-de="B1–B2 · Gute Kenntnisse">B1–B2 · Good knowledge</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="cv-footer">
+        <span>© 2026 ABDUL GAFOOR MANNOO PARAMBIL</span>
+        <a href="https://www.xing.com/profile/AbdulGafoor_MannooParambil/portfolio" target="_blank" rel="noreferrer">XING ↗</a>
+      </footer>
+    </main>
+
+    <script>
+      const languageToggle = document.getElementById("language-toggle");
+      const translatedElements = document.querySelectorAll(".i18n");
+      let currentLanguage = "en";
+
+      languageToggle.addEventListener("click", () => {
+        currentLanguage = currentLanguage === "en" ? "de" : "en";
+        document.documentElement.lang = currentLanguage;
+
+        for (const element of translatedElements) {
+          element.textContent = element.dataset[currentLanguage];
+        }
+
+        languageToggle.textContent = currentLanguage === "en" ? "Deutsch" : "English";
+        languageToggle.setAttribute(
+          "aria-label",
+          currentLanguage === "en" ? "Switch language to German" : "Sprache auf Englisch wechseln",
+        );
+        document.title = `${currentLanguage === "en" ? "Curriculum Vitae" : "Lebenslauf"} — Abdul Gafoor Mannoo Parambil`;
+      });
+    </script>
+  </body>
+</html>
