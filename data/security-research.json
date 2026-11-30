@@ -1,0 +1,1220 @@
+{
+  "generated_at": "2026-11-30T21:14:43Z",
+  "source_status": {
+    "circl": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "cisa_kev": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "hacker_news": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "rss_0": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "rss_1": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "rss_2": {
+      "fetched_at": "2026-11-30T21:14:43Z",
+      "ok": true
+    },
+    "arxiv": {
+      "fetched_at": "2026-11-30T21:11:34Z",
+      "ok": true
+    }
+  },
+  "sources": [
+    {
+      "id": "circl",
+      "name": "CIRCL Vulnerability-Lookup",
+      "url": "https://vulnerability.circl.lu/"
+    },
+    {
+      "id": "cisa_kev",
+      "name": "CISA KEV",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv cs.CR",
+      "url": "https://arxiv.org/list/cs.CR/recent"
+    },
+    {
+      "id": "hacker_news",
+      "name": "Hacker News API",
+      "url": "https://news.ycombinator.com/"
+    },
+    {
+      "id": "rss_0",
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+      "id": "rss_1",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "id": "rss_2",
+      "name": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/"
+    }
+  ],
+  "items": {
+    "high_severity_cves": [
+      {
+        "id": "CVE-2026-138392",
+        "title": "Tenda CP3 Pro Kylin OnConfigNetwork command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:22:47Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-138356",
+        "title": "D-Link DMS-3130/DXS-3130 369_copyfile.lua os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:18:30Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138356",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136125",
+        "title": "Cluster-ingress-operator: operator clusterrole grants wildcard verbs on secrets, serviceaccounts, namespaces and rbac cluster-wide",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:22:37Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102899",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-93329",
+        "title": "Confused Deputy and Server-Side Request Forgery (SSRF) in Gemini Enterprise Agent Platform App Builder",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:08Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93329",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-74860",
+        "title": "Libxml2: double-free/uaf in libxml2 python bindings",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:21:12Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:104803",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137543",
+        "title": "LaraDashboard before 1.5.2 SSRF via ai_ollama_base_url and generate-seo endpoint",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:27:45Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://github.com/laradashboard/laradashboard/security/advisories/GHSA-47pj-m4xp-74g5",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-105929",
+        "title": "Ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:17:27Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105929",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-101258",
+        "title": "Ghostscript: ghostscript: -dsafer sandbox bypass via type 5 shading oob write and procedure-stream use-after-free",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:17:08Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://access.redhat.com/errata/RHSA-2026:83551",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137191",
+        "title": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:15:54Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137191",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-138396",
+        "title": "Black-Coffe easy-php-cms db.php selectOne sql injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:23:15Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138396",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-119079",
+        "title": "Krb5: mit krb5 kdc unauthenticated cpu dos via quadratic asn.1 sequence of decoding",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:51Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102947",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-112323",
+        "title": "Krb5: mit krb5 kadmind unauthenticated memory exhaustion via failed auth_gssapi_init requests",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:45Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102947",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-112322",
+        "title": "Krb5: mit krb5 kadmind unauthenticated cpu dos via auth_gssapi client states cleanup",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:39Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102947",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-112321",
+        "title": "Krb5: mit krb5 kadmind unauthenticated memory leak dos via auth_gssapi_init error paths",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:36Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102947",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-112320",
+        "title": "Krb5: mit krb5 kadmind unauthenticated memory leak dos via gss-rpc auth flavor switching",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:33Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:102947",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-138332",
+        "title": "xlang-ai OpenAgents Data Agent python_evaluator.py run_program_local code injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-11-30T20:16:16Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138332",
+        "source": "CIRCL Vulnerability-Lookup"
+      }
+    ],
+    "kev_additions": [
+      {
+        "id": "CVE-2026-61500",
+        "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-30. Review vendor guidance and apply mitigations by 2026-12-03.",
+        "date": "2026-11-30",
+        "due_date": "2026-12-03",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
+        "vendor_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-125160",
+        "title": "TYPO3 CMS Information Disclosure Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-30. Review vendor guidance and apply mitigations by 2026-12-14.",
+        "date": "2026-11-30",
+        "due_date": "2026-12-14",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
+        "vendor_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-136716",
+        "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
+        "date": "2026-11-27",
+        "due_date": "2026-11-30",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
+        "vendor_url": "https://www.drupal.org/sa-core-2026-019",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-129243",
+        "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
+        "date": "2026-11-27",
+        "due_date": "2026-11-30",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243",
+        "vendor_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-120705",
+        "title": "OSGeo GeoServer XML Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
+        "date": "2026-11-27",
+        "due_date": "2026-11-30",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705",
+        "vendor_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133469",
+        "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133469",
+        "vendor_url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133324",
+        "title": "Mitel MiCollab Not Failing Securely Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133324",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133323",
+        "title": "Mitel MiCollab OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133323",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133311",
+        "title": "Mitel MiCollab Weak Authentication Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-12-09.",
+        "date": "2026-11-25",
+        "due_date": "2026-12-09",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133311",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133303",
+        "title": "Mitel MiCollab XML Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133303",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133275",
+        "title": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133275",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-103406",
+        "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-103406",
+        "vendor_url": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2025-41450",
+        "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-12-09.",
+        "date": "2026-11-25",
+        "due_date": "2026-12-09",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-41450",
+        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2023-25915",
+        "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-25915",
+        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2023-25914",
+        "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
+        "date": "2026-11-25",
+        "due_date": "2026-11-28",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-25914",
+        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-132224",
+        "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-24. Review vendor guidance and apply mitigations by 2026-11-27.",
+        "date": "2026-11-24",
+        "due_date": "2026-11-27",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-132224",
+        "vendor_url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-132165",
+        "title": "Drupal Core Remote Code Execution Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-24. Review vendor guidance and apply mitigations by 2026-11-27.",
+        "date": "2026-11-24",
+        "due_date": "2026-11-27",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-132165",
+        "vendor_url": "https://www.drupal.org/sa-core-2026-017",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-131914",
+        "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-24. Review vendor guidance and apply mitigations by 2026-11-27.",
+        "date": "2026-11-24",
+        "due_date": "2026-11-27",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131914",
+        "vendor_url": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-134624",
+        "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-23. Review vendor guidance and apply mitigations by 2026-11-26.",
+        "date": "2026-11-23",
+        "due_date": "2026-11-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-134624",
+        "vendor_url": "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-133968",
+        "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-23. Review vendor guidance and apply mitigations by 2026-11-26.",
+        "date": "2026-11-23",
+        "due_date": "2026-11-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133968",
+        "vendor_url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-76466",
+        "title": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-20. Review vendor guidance and apply mitigations by 2026-11-23.",
+        "date": "2026-11-20",
+        "due_date": "2026-11-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76466",
+        "vendor_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-129448",
+        "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-20. Review vendor guidance and apply mitigations by 2026-11-23.",
+        "date": "2026-11-20",
+        "due_date": "2026-11-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129448",
+        "vendor_url": "https://lists.apache.org/thread/cc0jck13nb9vvcmzxzwotr6n16mx28z9",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-123890",
+        "title": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-20. Review vendor guidance and apply mitigations by 2026-11-23.",
+        "date": "2026-11-20",
+        "due_date": "2026-11-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123890",
+        "vendor_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2025-42884",
+        "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-20. Review vendor guidance and apply mitigations by 2026-11-23.",
+        "date": "2026-11-20",
+        "due_date": "2026-11-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-42884",
+        "vendor_url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/bulletin-2025.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-90817",
+        "title": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-18. Review vendor guidance and apply mitigations by 2026-11-21.",
+        "date": "2026-11-18",
+        "due_date": "2026-11-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90817",
+        "vendor_url": "https://projectredcap.org/resources/community",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-90436",
+        "title": "Apache Axis Unsafe Reflection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-18. Review vendor guidance and apply mitigations by 2026-11-21.",
+        "date": "2026-11-18",
+        "due_date": "2026-11-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90436",
+        "vendor_url": "https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-40217",
+        "title": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-18. Review vendor guidance and apply mitigations by 2026-12-02.",
+        "date": "2026-11-18",
+        "due_date": "2026-12-02",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-40217",
+        "vendor_url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2024-10441",
+        "title": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-18. Review vendor guidance and apply mitigations by 2026-11-21.",
+        "date": "2026-11-18",
+        "due_date": "2026-11-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-10441",
+        "vendor_url": "https://www.synology.com/zh-tw/security/advisory/Synology_SA_24_20",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-115731",
+        "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-17. Review vendor guidance and apply mitigations by 2026-12-01.",
+        "date": "2026-11-17",
+        "due_date": "2026-12-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-115731",
+        "vendor_url": "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-123039",
+        "title": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-13. Review vendor guidance and apply mitigations by 2026-11-16.",
+        "date": "2026-11-13",
+        "due_date": "2026-11-16",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123039",
+        "vendor_url": "https://support.checkpoint.com/results/sk/sk1000362",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-114713",
+        "title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-13. Review vendor guidance and apply mitigations by 2026-11-16.",
+        "date": "2026-11-13",
+        "due_date": "2026-11-16",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-114713",
+        "vendor_url": "https://forums.unrealircd.org/viewtopic.php?t=9487",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-20320",
+        "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-24.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-24",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-20320",
+        "vendor_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-125350",
+        "title": "Google Chromium Use-After-Free Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-24.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-24",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125350",
+        "vendor_url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-124194",
+        "title": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-24.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-24",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-124194",
+        "vendor_url": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-116606",
+        "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-13.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-13",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-116606",
+        "vendor_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-111793",
+        "title": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-24.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-24",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111793",
+        "vendor_url": "https://github.com/GISOpenwave/security-advisories-public/blob/main/CAN-2026-2032674.md",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-111560",
+        "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-10. Review vendor guidance and apply mitigations by 2026-11-13.",
+        "date": "2026-11-10",
+        "due_date": "2026-11-13",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111560",
+        "vendor_url": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-123218",
+        "title": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-09. Review vendor guidance and apply mitigations by 2026-11-12.",
+        "date": "2026-11-09",
+        "due_date": "2026-11-12",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123218",
+        "vendor_url": "https://www.ibm.com/support/pages/node/7295921",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-123158",
+        "title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-09. Review vendor guidance and apply mitigations by 2026-11-12.",
+        "date": "2026-11-09",
+        "due_date": "2026-11-12",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123158",
+        "vendor_url": "https://www.openssh.org/releasenotes.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-116779",
+        "title": "SignalWire FreeSwitch Code Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-09. Review vendor guidance and apply mitigations by 2026-11-12.",
+        "date": "2026-11-09",
+        "due_date": "2026-11-12",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-116779",
+        "vendor_url": "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-102895",
+        "title": "GPUStack Improper Authentication Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-09. Review vendor guidance and apply mitigations by 2026-11-12.",
+        "date": "2026-11-09",
+        "due_date": "2026-11-12",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102895",
+        "vendor_url": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-19868",
+        "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-06. Review vendor guidance and apply mitigations by 2026-11-20.",
+        "date": "2026-11-06",
+        "due_date": "2026-11-20",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-19868",
+        "vendor_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2024-27834",
+        "title": "Apple Multiple Products Improper Authentication Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-04. Review vendor guidance and apply mitigations by 2026-11-18.",
+        "date": "2026-11-04",
+        "due_date": "2026-11-18",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834",
+        "vendor_url": "https://support.apple.com/en-us/120896",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-119977",
+        "title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-03. Review vendor guidance and apply mitigations by 2026-11-06.",
+        "date": "2026-11-03",
+        "due_date": "2026-11-06",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977",
+        "vendor_url": "https://wordpress.org/news/2026/10/wordpress-7-1-4",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-118527",
+        "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-30. Review vendor guidance and apply mitigations by 2026-11-13.",
+        "date": "2026-10-30",
+        "due_date": "2026-11-13",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-118527",
+        "vendor_url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-111357",
+        "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-30. Review vendor guidance and apply mitigations by 2026-11-02.",
+        "date": "2026-10-30",
+        "due_date": "2026-11-02",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111357",
+        "vendor_url": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-97229",
+        "title": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-29. Review vendor guidance and apply mitigations by 2026-11-01.",
+        "date": "2026-10-29",
+        "due_date": "2026-11-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-97229",
+        "vendor_url": "https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-76418",
+        "title": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-29. Review vendor guidance and apply mitigations by 2026-11-01.",
+        "date": "2026-10-29",
+        "due_date": "2026-11-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76418",
+        "vendor_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-46300",
+        "title": "Linux Kernel Missing Initialization of a Variable Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-28. Review vendor guidance and apply mitigations by 2026-10-31.",
+        "date": "2026-10-28",
+        "due_date": "2026-10-31",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-46300",
+        "vendor_url": "https://git.kernel.org/stable/c/3599e6b3cc1ada96883d496a50a210d3afbb6987",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-41709",
+        "title": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-28. Review vendor guidance and apply mitigations by 2026-11-11.",
+        "date": "2026-10-28",
+        "due_date": "2026-11-11",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41709",
+        "vendor_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-48356",
+        "title": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-27. Review vendor guidance and apply mitigations by 2026-11-10.",
+        "date": "2026-10-27",
+        "due_date": "2026-11-10",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-48356",
+        "vendor_url": "https://www.adobe.com/trust/security/products/commerce/apsb26-73.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-111497",
+        "title": "Google Brotli Unchecked Return Value Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-27. Review vendor guidance and apply mitigations by 2026-11-10.",
+        "date": "2026-10-27",
+        "due_date": "2026-11-10",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111497",
+        "vendor_url": "https://github.com/google/brotli/releases/tag/v1.2.1",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-109619",
+        "title": "PHP Stale Internal Request-State Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-26. Review vendor guidance and apply mitigations by 2026-10-29.",
+        "date": "2026-10-26",
+        "due_date": "2026-10-29",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-109619",
+        "vendor_url": "https://www.php.net/",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-109618",
+        "title": "PHP Memory Corruption Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-26. Review vendor guidance and apply mitigations by 2026-10-29.",
+        "date": "2026-10-26",
+        "due_date": "2026-10-29",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-109618",
+        "vendor_url": "https://www.php.net/",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-114625",
+        "title": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-23. Review vendor guidance and apply mitigations by 2026-10-26.",
+        "date": "2026-10-23",
+        "due_date": "2026-10-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-114625",
+        "vendor_url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-110447",
+        "title": "Collabora Online – Built-in CODE Server OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-23. Review vendor guidance and apply mitigations by 2026-10-26.",
+        "date": "2026-10-23",
+        "due_date": "2026-10-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-110447",
+        "vendor_url": "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-96656",
+        "title": "Plex Media Server External Control of File Name or Path Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-10-23.",
+        "date": "2026-10-20",
+        "due_date": "2026-10-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96656",
+        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-96655",
+        "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-11-03.",
+        "date": "2026-10-20",
+        "due_date": "2026-11-03",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96655",
+        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-96654",
+        "title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-10-23.",
+        "date": "2026-10-20",
+        "due_date": "2026-10-23",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96654",
+        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-96652",
+        "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-11-03.",
+        "date": "2026-10-20",
+        "due_date": "2026-11-03",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96652",
+        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
+        "source": "CISA KEV"
+      }
+    ],
+    "hacker_news": [
+      {
+        "id": "50691466",
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "summary": "",
+        "date": "2026-11-29T19:54:02Z",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+        "score": 629,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50693569",
+        "title": "Post-quantum encryption adoption",
+        "summary": "",
+        "date": "2026-11-29T23:31:48Z",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "discussion_url": "https://news.ycombinator.com/item?id=50693569",
+        "score": 417,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50701252",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "summary": "",
+        "date": "2026-11-30T15:41:36Z",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+        "score": 344,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50703573",
+        "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+        "summary": "",
+        "date": "2026-11-30T18:13:02Z",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+        "discussion_url": "https://news.ycombinator.com/item?id=50703573",
+        "score": 128,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50701430",
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "summary": "",
+        "date": "2026-11-30T15:52:05Z",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "discussion_url": "https://news.ycombinator.com/item?id=50701430",
+        "score": 112,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50703504",
+        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "summary": "",
+        "date": "2026-11-30T18:08:05Z",
+        "url": "https://github.com/maam00/fujikit",
+        "discussion_url": "https://news.ycombinator.com/item?id=50703504",
+        "score": 34,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50701857",
+        "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
+        "summary": "",
+        "date": "2026-11-30T16:23:12Z",
+        "url": "https://github.com/brmmm3/zar-rs",
+        "discussion_url": "https://news.ycombinator.com/item?id=50701857",
+        "score": 12,
+        "source": "Hacker News"
+      }
+    ],
+    "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+        "date": "2026-11-30T17:53:41Z",
+        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+        "date": "2026-11-30T16:38:52Z",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+        "date": "2026-11-30T16:02:56Z",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+        "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+        "date": "2026-11-30T15:16:38Z",
+        "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+        "date": "2026-11-30T12:23:02Z",
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+        "date": "2026-11-30T12:04:14Z",
+        "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+        "date": "2026-11-30T10:43:14Z",
+        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+        "date": "2026-11-30T08:51:11Z",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "source": "The Hacker News"
+      }
+    ],
+    "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+        "date": "2026-11-30T20:18:59Z",
+        "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+        "date": "2026-11-30T16:20:14Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+        "title": "AI agents can cut security corners—and you wouldn’t even notice",
+        "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+        "date": "2026-11-30T15:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+        "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+        "date": "2026-11-30T13:08:08Z",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+        "date": "2026-11-30T12:39:54Z",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+        "title": "Com group leader gets 14.5 years for blackmailing young girls",
+        "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+        "date": "2026-11-30T11:24:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+        "title": "RuneScape dev discloses breach, warns players to change passwords",
+        "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+        "date": "2026-11-30T10:10:14Z",
+        "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+        "date": "2026-11-30T08:53:56Z",
+        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "source": "BleepingComputer"
+      }
+    ],
+    "cryptography_papers": [
+      {
+        "id": "2611.37487v1",
+        "title": "Building Resilience in Immature Organisations Against Cyber Crises Through Immersive Training",
+        "summary": "The R{é}SISTeCC exercise protocol is the result of three years of interdisciplinary work spanning incident response, crisis management, and cognitive ergonomics. The R{é}SISTeCC project stands for resilience through strategic and technical immersive simulation of cyber crises and was funded by NextGenerationEU and France 2030 through the DEFFINUM call for proposals. The latest version of this protocol offers a seven-hour cyber crisis training session designed for organisations with limited cybersecurity…",
+        "date": "2026-11-27T14:02:49Z",
+        "url": "https://arxiv.org/abs/2611.37487v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.37073v1",
+        "title": "Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech",
+        "summary": "Synthetic speech can now imitate a person closely enough for a cloned recording to be presented as evidence that the person spoke in a criminal case. When this claim is disputed, a forensic voice examiner compares the recording with a genuine reference and reports a likelihood ratio (LR) for the same-speaker versus different-speaker propositions. Yet the LR does not test whether the speech is human or synthetic. We tested this gap with two practicing forensic voice examiners. Both completed protocol-matched…",
+        "date": "2026-11-27T08:34:29Z",
+        "url": "https://arxiv.org/abs/2611.37073v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.36952v1",
+        "title": "Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs",
+        "summary": "The European Digital Identity Wallet (EUDI Wallet), and its Italian implementation, the IT-Wallet, introduced under eIDAS 2.0, enables citizens to store and manage their digital identity and personal attributes through a mobile application. Italy is among the leading European countries in the adoption and implementation of eIDAS, initially through the Carta d'Identità Elettronica (CIE) and Sistema Pubblico di Identita Digitale (SPID) identity schemes, and currently through the development of the IT-Wallet.…",
+        "date": "2026-11-27T06:07:20Z",
+        "url": "https://arxiv.org/abs/2611.36952v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.36867v1",
+        "title": "Enhancing Protocol Fuzzing via LLM-Generated Semantic-Aware Mutators",
+        "summary": "Network protocol implementations are critical to system security but vulnerable due to their complexity. Mutation-based protocol fuzzing is widely used to find such flaws, but its general-purpose mutators often violate field semantics and cross-field constraints, producing invalid messages rejected early. This paper introduces a novel system design that enhances mutation-based protocol fuzzing with protocol-specific, semantic-aware mutators. These mutators generate more valid messages reaching deep protocol…",
+        "date": "2026-11-27T04:08:10Z",
+        "url": "https://arxiv.org/abs/2611.36867v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.36609v1",
+        "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
+        "summary": "Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can potentially be resolved using LLM based tools. On the other hand, using MCP tools with LLM integrations introduces a new risk pertaining to…",
+        "date": "2026-11-26T19:54:21Z",
+        "url": "https://arxiv.org/abs/2611.36609v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.36552v1",
+        "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+        "summary": "The Model Context Protocol (MCP) has rapidly emerged as a common interface through which AI applications and agents connect to external tools, raising a software-engineering challenge for security analysis: independently developed tools are often composed at run time by a large language model (LLM) or a user through files, shared state, parameters, and conversational context, allowing exploitable tool chains to arise even when each individual tool appears benign. These implicit cross-tool dependencies are absent…",
+        "date": "2026-11-26T18:49:35Z",
+        "url": "https://arxiv.org/abs/2611.36552v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35948v1",
+        "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
+        "summary": "Agentic systems increasingly delegate database access to Model Context Protocol (MCP) servers that execute model-directed Structured Query Language (SQL) using long-lived credentials. Although the database can authenticate the credential, it cannot determine whether an operation matches the issuing process's role. We study 254 public database MCP servers, covering 93.4% of the SQL-backed subset in two ecosystem corpora. We find that 81.5% request authority beyond the operation classes evident in their…",
+        "date": "2026-11-26T11:38:29Z",
+        "url": "https://arxiv.org/abs/2611.35948v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35851v1",
+        "title": "Slow Cleanup, Fast Extraction: Persistent Permissions and Fund Activity during Recovery from Ethereum Authorization Incidents",
+        "summary": "Ethereum users authorize applications to transfer tokens on their behalf. These approvals can expose later deposits when application vulnerabilities are exploited. We investigate when remediation justifies ending emergency monitoring of existing approvals. We track 403 approval relationships across six incidents for 30 days after disclosure and validate the analysis on two additional protocols. Linking remediation, approval histories, and transaction order distinguishes spending under retained permissions from…",
+        "date": "2026-11-26T10:06:33Z",
+        "url": "https://arxiv.org/abs/2611.35851v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35749v1",
+        "title": "Multi-Party Private Set Intersection from Intersection-Gated Oblivious Pseudorandom Function",
+        "summary": "Multi-party private set intersection (MPSI) enables multiple parties to compute the intersection of their private sets without revealing any information beyond the intersection. We introduce the intersection-gated oblivious pseudorandom function (IGOPRF), which allows the receiver to obtain a sender-consistent pseudorandom label only for elements belonging to the intersection of all parties' sets. This functionality enables the construction of MPSI protocols in both the semi-honest and malicious settings. We…",
+        "date": "2026-11-26T08:27:19Z",
+        "url": "https://arxiv.org/abs/2611.35749v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35583v1",
+        "title": "Classical Key Agreement with Near-Quadratic Quantum Security",
+        "summary": "In 1974, Merkle proposed a key exchange protocol where the honest parties make $N$ queries to a random oracle to compute a secret key, while the best attacker needs to make $Ω(N^2)$ queries to recover the key with constant probability. This protocol was later proved to be optimal by Barak and Mahmoody (Crypto'09). In the quantum setting, Belovs et al. (TQC'17) proved that for any $\\varepsilon>0$, there exists a classical protocol with $O(N)$ expected honest queries, for which any quantum eavesdropper making…",
+        "date": "2026-11-26T05:41:48Z",
+        "url": "https://arxiv.org/abs/2611.35583v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35549v1",
+        "title": "Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs",
+        "summary": "Input validation is a fundamental component of the security of web services to ensure that the system remains protected against malformed inputs. Many real-world web service providers lack the technical resources to implement such security checks, and therefore outsource security enforcement to a third party. In this paper, we focus on the scenario when the client inputs to be validated by the outsourced third party are potentially sensitive. Handing over inputs in the clear to the third party is thus undesirable…",
+        "date": "2026-11-26T04:56:10Z",
+        "url": "https://arxiv.org/abs/2611.35549v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.35448v1",
+        "title": "Tailor: Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems",
+        "summary": "Zero-knowledge proof generation is computationally expensive, with multi-scalar multiplication (MSM) often dominating prover runtime. Existing MSM accelerators primarily target long vectors of full-width scalars using Pippenger's algorithm. However, our characterization of six ZKP protocols reveals significantly heterogeneous MSMs: matrix MSMs that reuse points across rows, small-valued scalars, and sequences of short MSMs. Pippenger's bucket and window reductions are well amortized for long vector MSMs, but…",
+        "date": "2026-11-26T02:59:36Z",
+        "url": "https://arxiv.org/abs/2611.35448v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.34835v1",
+        "title": "Full Structure Recovery of Linearized Reed-Solomon Codes",
+        "summary": "Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent decoding capabilities, making them potentially interesting candidates for post-quantum code-based cryptography. Previous works have investigated the underlying geometric structure of LRS codes, identifying geometric invariants that distinguish them from random codes. Other works have proposed approaches to recovering the LRS structure from an arbitrary generator…",
+        "date": "2026-11-25T18:14:13Z",
+        "url": "https://arxiv.org/abs/2611.34835v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.34470v1",
+        "title": "Fuel as Identity: Authenticating Inter-Satellite Laser Links after Total Key Compromise",
+        "summary": "Optical inter-satellite links form the backbone of entire constellations in low Earth orbit, yet their security rests on keys alone. When an attacker obtains every key of a satellite, no secret is left to authenticate it again. Existing fixes fail, since ground rekeying encrypts new keys under the leaked ones, and post-compromise protocols assume an authenticated start. As a remedy, the satellite's orbit can take over as the trust anchor. The attacker then needs an impostor satellite that blocks and retransmits…",
+        "date": "2026-11-25T14:39:22Z",
+        "url": "https://arxiv.org/abs/2611.34470v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.34417v1",
+        "title": "Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE",
+        "summary": "Lattice-based cryptography can be used to construct a variety of post-quantum cryptographic schemes, ranging from standard cryptographic primitives such as digital signatures and encryption, to fully homomorphic encryption (FHE). However, the verification of correct lattice computations remains relatively expensive, particularly for computationally intensive FHE operations and for resource-constrained environments such as on-chain verification via smart contracts. We propose Northstar, an efficient technique for…",
+        "date": "2026-11-25T14:09:05Z",
+        "url": "https://arxiv.org/abs/2611.34417v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.34340v1",
+        "title": "Poisoning Attacks to Local Differential Privacy Protocols for Dynamic Graphs",
+        "summary": "With the increasing adoption of privacy-preserving techniques in dynamic graph analysis, local differential privacy (LDP) has become a fundamental paradigm for protecting user data in decentralized environments. However, despite its strong privacy guarantees, LDP-based dynamic graph protocols remain vulnerable to data poisoning attacks through malicious data injection. In this paper, we present the first systematic study of data poisoning attacks against privacy-preserving dynamic graphs under the LDP framework.…",
+        "date": "2026-11-25T13:14:12Z",
+        "url": "https://arxiv.org/abs/2611.34340v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.34229v1",
+        "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+        "summary": "Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as ECDSA. Migrating these systems to post-quantum cryptography introduces practical costs beyond cryptographic security, including larger transactions, higher computational costs and faster ledger growth. We present an empirical evaluation of 13 signature configurations in a common simulated blockchain framework: ECDSA, ML-DSA-44/65/87, Falcon-512/1024, SLH-DSA-SHA2-128s, and six…",
+        "date": "2026-11-25T11:52:21Z",
+        "url": "https://arxiv.org/abs/2611.34229v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.33741v1",
+        "title": "FlashProve-Next: Verifiable Inference for Production LLM APIs",
+        "summary": "Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget. Existing approaches either trust hardware or third parties, or re-prove every layer of an integer surrogate at high cost while diverging from native floating-point serving. FlashProve-Next produces verifiable, zero-knowledge-masked proofs for individual LLM API responses without modifying native serving (bf16/fp8/mxfp4, random sampling, FlashAttention, CUDA graphs, batching…",
+        "date": "2026-11-25T04:01:37Z",
+        "url": "https://arxiv.org/abs/2611.33741v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2611.33595v1",
+        "title": "Small Leaks Sink Great Ships: Automated Analysis of Protocols That Tolerate Low-Entropy Keys",
+        "summary": "Modern cryptographic protocols such as WPA2-PSK, Bluetooth Low Energy (BLE), and Bluetooth Classic (BC) tolerate low-entropy keys for user-friendliness, backward compatibility, or resource-constrained deployment, yet existing symbolic protocol verifiers rely on the perfect-encryption assumption and therefore cannot reason about brute-force attackers. Prior work addresses this gap only through protocol-specific, manually encoded reveal rules, which neither generalize across protocols nor systematically explore…",
+        "date": "2026-11-25T01:13:11Z",
+        "url": "https://arxiv.org/abs/2611.33595v1",
+        "source": "arXiv · cs.CR"
+      }
+    ],
+    "rss_2": [
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+        "title": "Will AI Break Cryptography This Week?",
+        "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I a I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result…",
+        "date": "2026-11-30T20:12:34Z",
+        "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+        "source": "Schneier on Security"
+      },
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+        "title": "Recent Outages Have Economic Causes",
+        "summary": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any…",
+        "date": "2026-11-27T12:02:49Z",
+        "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+        "source": "Schneier on Security"
+      },
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
+        "title": "France Is Blaming Iran for the Fridge Cyberattack",
+        "summary": "Interesting : U.S. intelligence agencies have recently reached a “low confidence” assessment that Iran was responsible for the attacks in France, according to three U.S. officials who spoke on the condition of anonymity to discuss sensitive intelligence. A “low confidence” assessment generally means that there is some intelligence that points in a certain direction but is fragmented, and that the assessment could change as more information is collected. The agencies’ judgment on the French incidents linked those…",
+        "date": "2026-11-19T03:15:04Z",
+        "url": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
+        "source": "Schneier on Security"
+      }
+    ]
+  }
+}

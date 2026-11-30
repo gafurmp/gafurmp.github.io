@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A concise security research digest covering high-severity vulnerabilities, exploited flaws, cryptography research, and security news."
+    />
+    <meta name="theme-color" content="#071311" />
+    <title>Security Research — Abdul Gafoor Mannoo Parambil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #071311;
+        --panel: #0c1a17;
+        --ink: #edf4ed;
+        --muted: #9aaca3;
+        --line: rgba(209, 235, 219, 0.13);
+        --lime: #c9f36a;
+        --red: #ff9a87;
+        --mono: "DM Mono", monospace;
+        --sans: "Manrope", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 50% 10%, rgba(35, 83, 60, 0.2), transparent 38rem),
+          var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--lime);
+        outline-offset: 4px;
+      }
+
+      .shell {
+        width: min(1120px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 78px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--mono);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      .mark {
+        display: grid;
+        width: 31px;
+        height: 31px;
+        place-items: center;
+        border: 1px solid rgba(201, 243, 106, 0.5);
+        border-radius: 50%;
+        color: var(--lime);
+        font-size: 11px;
+      }
+
+      .topbar-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 18px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .topbar-links a:hover,
+      .read-link:hover,
+      .source-links a:hover,
+      .page-footer a:hover {
+        color: var(--lime);
+      }
+
+      main {
+        min-height: calc(100vh - 135px);
+        padding: 48px 0 64px;
+      }
+
+      .page-heading {
+        margin-bottom: 24px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 11px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(35px, 5vw, 52px);
+        font-weight: 600;
+        letter-spacing: -0.065em;
+      }
+
+      .intro {
+        max-width: 720px;
+        margin: 12px auto 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+
+      .digest-status {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        margin: 24px 0 30px;
+        color: var(--muted);
+        font: 10px var(--mono);
+        letter-spacing: 0.04em;
+      }
+
+      .feed-warning {
+        margin: -14px 0 26px;
+        color: var(--red);
+        font: 10px/1.7 var(--mono);
+      }
+
+      .digest-section {
+        margin: 34px 0 0;
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 12px;
+        padding-bottom: 11px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-heading h2 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: -0.035em;
+      }
+
+      .section-count {
+        color: var(--muted);
+        font: 10px var(--mono);
+      }
+
+      .digest-list {
+        display: grid;
+        gap: 10px;
+        min-width: 0;
+      }
+
+      .digest-card {
+        min-width: 0;
+        padding: 18px 20px;
+        border: 1px solid var(--line);
+        background: rgba(12, 26, 23, 0.76);
+      }
+
+      .item-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        margin-bottom: 8px;
+        color: var(--muted);
+        font: 9px var(--mono);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .severity {
+        padding: 4px 7px;
+        border: 1px solid rgba(255, 154, 135, 0.5);
+        color: var(--red);
+      }
+
+      .item-title {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 650;
+        line-height: 1.55;
+        overflow-wrap: anywhere;
+      }
+
+      .item-summary {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.75;
+        overflow-wrap: anywhere;
+      }
+
+      .item-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 12px;
+      }
+
+      .read-link {
+        color: var(--ink);
+        font: 9px var(--mono);
+        letter-spacing: 0.04em;
+      }
+
+      .empty-state,
+      .load-error {
+        padding: 19px;
+        border: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.7;
+      }
+
+      .source-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+        margin-top: 38px;
+        color: var(--muted);
+        font: 9px var(--mono);
+      }
+
+      .page-footer {
+        display: flex;
+        min-height: 57px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      @media (max-width: 650px) {
+        .shell {
+          width: calc(100% - 36px);
+        }
+
+        .topbar {
+          align-items: flex-start;
+          gap: 16px;
+          padding: 17px 0;
+        }
+
+        .topbar-links {
+          gap: 10px 13px;
+          font-size: 11px;
+        }
+
+        main {
+          padding-top: 36px;
+        }
+
+        .digest-card {
+          padding: 16px;
+        }
+      }
+
+      @media (max-width: 430px) {
+        .topbar {
+          flex-direction: column;
+        }
+
+        .topbar-links {
+          justify-content: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="wordmark" href="index.html" aria-label="Portfolio home">
+        <span class="mark">AG</span>
+        <span>GAFURMP<span style="color: var(--lime)">.</span></span>
+      </a>
+      <nav class="topbar-links" aria-label="Page navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="photo-gallery.html">Photo Gallery</a>
+        <a href="running-events.html">Running Events</a>
+        <a href="curriculum-vitae.html">Curriculum Vitae</a>
+      </nav>
+    </header>
+
+    <main class="shell">
+      <header class="page-heading">
+        <p class="eyebrow">SECURITY / CRYPTOGRAPHY / RESEARCH</p>
+        <h1>Security Research</h1>
+        <p class="intro">
+          A concise digest of high-severity vulnerabilities, actively exploited flaws,
+          cryptography and post-quantum research, and security reporting. Summaries are
+          sourced from public records and publisher feeds; follow the links for context.
+        </p>
+      </header>
+      <div class="digest-status">
+        <span id="updated-at">Loading research updates…</span>
+        <span id="item-count"></span>
+      </div>
+      <p class="feed-warning" id="feed-warning" hidden></p>
+      <div id="digest-content" aria-live="polite">
+        <p class="empty-state">Loading the latest security research…</p>
+      </div>
+      <nav class="source-links" id="source-links" aria-label="Research sources"></nav>
+    </main>
+
+    <footer class="shell page-footer">
+      <span>© 2026 ABDUL GAFOOR MANNOO PARAMBIL</span>
+      <a href="https://www.instagram.com/gafurmp/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </footer>
+
+    <script>
+      const digestContent = document.getElementById("digest-content");
+      const updatedAt = document.getElementById("updated-at");
+      const itemCount = document.getElementById("item-count");
+      const feedWarning = document.getElementById("feed-warning");
+      const sourceLinks = document.getElementById("source-links");
+      const dateFormatter = new Intl.DateTimeFormat(undefined, {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      });
+
+      const sections = [
+        {
+          key: "high_severity_cves",
+          title: "High-severity vulnerabilities",
+          description: "Recent CVEs with a published CVSS score of 7.0 or higher.",
+          dateOnly: false,
+        },
+        {
+          key: "kev_additions",
+          title: "CISA Known Exploited Vulnerabilities",
+          description: "Recent additions to CISA’s catalog of vulnerabilities known to be exploited.",
+          dateOnly: true,
+        },
+        {
+          key: "cryptography_papers",
+          title: "Cryptography & post-quantum research",
+          description: "Recent arXiv cs.CR papers selected for cryptography, protocols, and post-quantum topics.",
+          dateOnly: false,
+        },
+        {
+          key: "articles",
+          title: "Security news & analysis",
+          description: "Selected reporting and discussion from security publications and Hacker News.",
+          dateOnly: false,
+        },
+      ];
+
+      function safeExternalUrl(value) {
+        const url = new URL(value);
+        if (!["http:", "https:"].includes(url.protocol)) {
+          throw new Error("A feed item contains an unsupported link.");
+        }
+        return url.href;
+      }
+
+      function makeLink(url, label) {
+        const link = document.createElement("a");
+        link.className = "read-link";
+        link.href = safeExternalUrl(url);
+        link.target = "_blank";
+        link.rel = "noreferrer";
+        link.textContent = label;
+        return link;
+      }
+
+      function formatDate(value, dateOnly) {
+        const date = new Date(dateOnly ? `${value}T12:00:00Z` : value);
+        return Number.isNaN(date.getTime()) ? "" : dateFormatter.format(date);
+      }
+
+      function renderItem(item, dateOnly) {
+        const article = document.createElement("article");
+        article.className = "digest-card";
+        const meta = document.createElement("div");
+        meta.className = "item-meta";
+
+        if (item.severity) {
+          const severity = document.createElement("span");
+          severity.className = "severity";
+          severity.textContent = `${item.severity}${item.score ? ` · CVSS ${item.score.toFixed(1)}` : ""}`;
+          meta.append(severity);
+        }
+
+        const source = document.createElement("span");
+        source.textContent = item.source || "Research feed";
+        meta.append(source);
+        const dateLabel = formatDate(item.date, dateOnly);
+        if (dateLabel) {
+          const time = document.createElement("time");
+          time.dateTime = item.date;
+          time.textContent = dateOnly ? `Added ${dateLabel}` : dateLabel;
+          meta.append(time);
+        }
+
+        const title = document.createElement("h3");
+        title.className = "item-title";
+        title.textContent = item.id ? `${item.id}: ${item.title}` : item.title;
+        article.append(meta, title);
+
+        if (item.summary) {
+          const summary = document.createElement("p");
+          summary.className = "item-summary";
+          summary.textContent = item.summary;
+          article.append(summary);
+        }
+
+        const links = document.createElement("div");
+        links.className = "item-links";
+        links.append(makeLink(item.url, item.id && item.source === "CIRCL Vulnerability-Lookup"
+          ? "ADVISORY / DETAILS ↗"
+          : "FURTHER READING ↗"));
+        if (item.vendor_url) {
+          links.append(makeLink(item.vendor_url, "VENDOR ADVISORY ↗"));
+        }
+        if (item.discussion_url) {
+          links.append(makeLink(item.discussion_url, "HACKER NEWS DISCUSSION ↗"));
+        }
+        article.append(links);
+        return article;
+      }
+
+      function renderSection(section, entries) {
+        const wrapper = document.createElement("section");
+        wrapper.className = "digest-section";
+        const header = document.createElement("div");
+        header.className = "section-heading";
+        const title = document.createElement("h2");
+        title.textContent = section.title;
+        const count = document.createElement("span");
+        count.className = "section-count";
+        count.textContent = `${entries.length} ${entries.length === 1 ? "ITEM" : "ITEMS"}`;
+        header.append(title, count);
+
+        const description = document.createElement("p");
+        description.className = "item-summary";
+        description.textContent = section.description;
+        const list = document.createElement("div");
+        list.className = "digest-list";
+        entries.forEach((entry) => list.append(renderItem(entry, section.dateOnly)));
+        if (!entries.length) {
+          const empty = document.createElement("p");
+          empty.className = "empty-state";
+          empty.textContent = "No recent items in this section.";
+          list.append(empty);
+        }
+        wrapper.append(header, description, list);
+        return wrapper;
+      }
+
+      function renderDigest(data) {
+        if (!data || !data.items || typeof data.items !== "object") {
+          throw new Error("The research digest has an unexpected format.");
+        }
+
+        const news = [
+          ...(data.items.rss_0 || []),
+          ...(data.items.rss_1 || []),
+          ...(data.items.rss_2 || []),
+          ...(data.items.hacker_news || []),
+        ].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+        const entriesBySection = {
+          high_severity_cves: data.items.high_severity_cves || [],
+          kev_additions: data.items.kev_additions || [],
+          cryptography_papers: data.items.cryptography_papers || [],
+          articles: news,
+        };
+
+        digestContent.replaceChildren();
+        sections.forEach((section) => {
+          digestContent.append(renderSection(section, entriesBySection[section.key]));
+        });
+
+        const total = Object.values(entriesBySection).reduce((sum, entries) => sum + entries.length, 0);
+        itemCount.textContent = `${total} ITEMS`;
+        updatedAt.textContent = data.generated_at
+          ? `DIGEST UPDATED ${dateFormatter.format(new Date(data.generated_at)).toUpperCase()}`
+          : "DIGEST UPDATED";
+
+        const failedSources = Object.entries(data.source_status || {})
+          .filter(([, state]) => !state.ok)
+          .map(([source]) => source.replaceAll("_", " "));
+        if (failedSources.length) {
+          feedWarning.hidden = false;
+          feedWarning.textContent = `Some feeds could not be refreshed; showing their last available data: ${failedSources.join(", ")}.`;
+        }
+
+        sourceLinks.replaceChildren();
+        (data.sources || []).forEach((source) => {
+          const link = makeLink(source.url, source.name.toUpperCase());
+          sourceLinks.append(link);
+        });
+      }
+
+      fetch("data/security-research.json")
+        .then((response) => {
+          if (!response.ok) throw new Error(`Research data request failed (${response.status}).`);
+          return response.json();
+        })
+        .then(renderDigest)
+        .catch((error) => {
+          updatedAt.textContent = "RESEARCH DATA UNAVAILABLE";
+          itemCount.textContent = "";
+          digestContent.replaceChildren();
+          const message = document.createElement("p");
+          message.className = "load-error";
+          message.textContent = `${error.message} Please try again later or visit the source feeds below.`;
+          digestContent.append(message);
+          console.error(error);
+        });
+    </script>
+  </body>
+</html>
