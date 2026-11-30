@@ -1,5 +1,5 @@
 const outdoorsPhotoFiles = [
-  "83DD0CD3-1C9E-4D7F-A677-6CF30118F14B.JPG",
+  "IMG_7039.JPG",
   "IMG_4798.jpg",
   "IMG_5008.jpg",
   "IMG_5117.jpg",
@@ -55,9 +55,7 @@ const outdoorsPhotos = outdoorsPhotoFiles.map((filename, index) => {
 });
 
 const runningPhotoFiles = [
-  "2DCF28B1-6B35-4215-9E56-68C8550B27B5.JPG",
-  "332da0b2-998b-482e-8038-0609b681a72c.JPG",
-  "IMG_4731.JPG",
+  "68C8550B27B5.JPG",
   "IMG_5629.jpg",
   "IMG_6480.JPG",
 ];
