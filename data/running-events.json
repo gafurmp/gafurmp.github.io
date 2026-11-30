@@ -1,0 +1,1324 @@
+{
+  "generated_at": "2026-11-30",
+  "sources": [
+    {
+      "name": "AIMS",
+      "url": "https://aims-worldrunning.org/calendar.html"
+    },
+    {
+      "name": "German Road Races",
+      "url": "https://germanroadraces.de/veranstaltungsliste/"
+    }
+  ],
+  "events": [
+    {
+      "name": "itdesign Nikolauslauf Tübingen",
+      "date": "2026-12-06",
+      "location": "Tübingen, Tübingen",
+      "registration_url": "https://germanroadraces.de/event/itdesign-nikolauslauf-tuebingen-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Valencia Trinidad Alfonso Marathon",
+      "date": "2026-12-06",
+      "location": "Spain",
+      "registration_url": "https://www.valenciaciudaddelrunning.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Bitburger 0,0% Silvesterlauf Trier",
+      "date": "2026-12-31",
+      "location": "Trier, Trier",
+      "registration_url": "https://germanroadraces.de/event/bitburger-00-silvesterlauf-trier-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Silvesterlauf Bremen",
+      "date": "2026-12-31",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/silvesterlauf-bremen-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Silvesterlauf Werl-Soest",
+      "date": "2026-12-31",
+      "location": "Soest",
+      "registration_url": "https://germanroadraces.de/event/silvesterlauf-werl-soest-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Neujahrsmarathon Zürich",
+      "date": "2027-01-01",
+      "location": "Switzerland",
+      "registration_url": "https://www.neujahrsmarathon.ch",
+      "source": "AIMS"
+    },
+    {
+      "name": "Siberian Ice Half Marathon",
+      "date": "2027-01-07",
+      "location": "Russia",
+      "registration_url": "https://runsim.ru",
+      "source": "AIMS"
+    },
+    {
+      "name": "PolarNight Marathon",
+      "date": "2027-01-09",
+      "location": "Tromsoe, Norway",
+      "registration_url": "https://www.msm.no",
+      "source": "AIMS"
+    },
+    {
+      "name": "hkk-Winterlaufserie",
+      "date": "2027-01-10",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/hkk-winterlaufserie-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Bank of Cyprus Nicosia Marathon",
+      "date": "2027-01-24",
+      "location": "Cyprus",
+      "registration_url": "https://www.nicosiamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Johannesbad Thermen-Marathon",
+      "date": "2027-01-31",
+      "location": "Germany",
+      "registration_url": "https://www.thermen-marathon.de",
+      "source": "AIMS"
+    },
+    {
+      "name": "Montepio Meia Maratona de Cascais",
+      "date": "2027-02-07",
+      "location": "Cascais, Portugal",
+      "registration_url": "https://www.meiamaratonadecascais.pt",
+      "source": "AIMS"
+    },
+    {
+      "name": "Romeo&Giulietta Run Half Marathon",
+      "date": "2027-02-14",
+      "location": "Italy",
+      "registration_url": "https://www.romeoegiuliettarunhalfmarathon.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "Split Marathon",
+      "date": "2027-02-14",
+      "location": "Split, Croatia",
+      "registration_url": "https://www.splitmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Formtest Hannover",
+      "date": "2027-02-20",
+      "location": "Hannover, Hannover",
+      "registration_url": "https://germanroadraces.de/event/formtest-hannover/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Maratona di San Valentino",
+      "date": "2027-02-21",
+      "location": "Italy",
+      "registration_url": "https://www.maratonadisanvalentino.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "Napoli City Half Marathon",
+      "date": "2027-02-21",
+      "location": "Italy",
+      "registration_url": "https://www.napolirunning.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Zurich Maratón de Sevilla",
+      "date": "2027-02-21",
+      "location": "Parque de Maria Luisa, Sevilla, Spain",
+      "registration_url": "https://en.zurichmaratonsevilla.es",
+      "source": "AIMS"
+    },
+    {
+      "name": "50 km Ultralauf HaWei50",
+      "date": "2027-02-27",
+      "location": "Weiher, Weiher",
+      "registration_url": "https://germanroadraces.de/event/50-km-ultralauf-hawei50/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "TUI Cyprus Marathon",
+      "date": "2027-02-27",
+      "location": "Cyprus",
+      "registration_url": "https://www.cyprusmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Malta Marathon",
+      "date": "2027-02-28",
+      "location": "Bugibba, Malta",
+      "registration_url": "https://www.maltamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "EDP Lisbon Half Marathon",
+      "date": "2027-03-07",
+      "location": "Portugal",
+      "registration_url": "https://www.maratonaclubedeportugal.com/en/corrida-marco-2022/edp-lisbon-half-marathon/",
+      "source": "AIMS"
+    },
+    {
+      "name": "21st Warsaw Half Marathon",
+      "date": "2027-03-14",
+      "location": "Poland",
+      "registration_url": "https://polmaratonwarszawski.com/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Königsforst-Marathon",
+      "date": "2027-03-14",
+      "location": "Bensberg, Bensberg",
+      "registration_url": "https://germanroadraces.de/event/koenigsforst-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Malta’s La Valette Marathon",
+      "date": "2027-03-21",
+      "location": "Malta",
+      "registration_url": "https://www.lavalettemarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Novaled Citylauf Dresden",
+      "date": "2027-03-21",
+      "location": "Dresden, Dresden",
+      "registration_url": "https://germanroadraces.de/event/novaled-citylauf-dresden/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Werderseelauf",
+      "date": "2027-03-21",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/werderseelauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Paderborner Osterlauf",
+      "date": "2027-03-27",
+      "location": "Paderborn, Paderborn",
+      "registration_url": "https://germanroadraces.de/event/paderborner-osterlauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Generali Prague Half Marathon",
+      "date": "2027-04-03",
+      "location": "Czech Republic",
+      "registration_url": "https://www.runczech.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "XM Limassol Marathon",
+      "date": "2027-04-03",
+      "location": "Cyprus",
+      "registration_url": "https://www.limassolmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Generali Berlin Half Marathon",
+      "date": "2027-04-04",
+      "location": "Germany",
+      "registration_url": "https://www.generali-berliner-halbmarathon.de",
+      "source": "AIMS"
+    },
+    {
+      "name": "Generali Berliner Halbmarathon",
+      "date": "2027-04-04",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/generali-berliner-halbmarathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Int. Wilhelmsburger Insellauf",
+      "date": "2027-04-04",
+      "location": "Hamburg, Hamburg",
+      "registration_url": "https://germanroadraces.de/event/int-wilhelmsburger-insellauf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "International Marathon Alexander the Great",
+      "date": "2027-04-04",
+      "location": "Greece",
+      "registration_url": "https://atgm.gr/?lang=en",
+      "source": "AIMS"
+    },
+    {
+      "name": "Mein Freiburg Marathon",
+      "date": "2027-04-04",
+      "location": "Freiburg, Freiburg",
+      "registration_url": "https://germanroadraces.de/event/mein-freiburg-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Milano Marathon",
+      "date": "2027-04-04",
+      "location": "Italy",
+      "registration_url": "https://www.milanomarathon.it/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Movistar Madrid Medio Maratón",
+      "date": "2027-04-04",
+      "location": "Spain",
+      "registration_url": "https://www.mediomaratonmadrid.es",
+      "source": "AIMS"
+    },
+    {
+      "name": "42nd Telekom Vivicittá Spring Half Marathon",
+      "date": "2027-04-10",
+      "location": "Hungary",
+      "registration_url": "https://springhalfmarathon.runinbudapest.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "NN Marathon Rotterdam",
+      "date": "2027-04-10",
+      "location": "Netherlands",
+      "registration_url": "https://www.nnmarathonrotterdam.nl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Pardubice Wine Half Marathon",
+      "date": "2027-04-10",
+      "location": "Czech Republic",
+      "registration_url": "https://www.pardubickyvinarskypulmaraton.cz",
+      "source": "AIMS"
+    },
+    {
+      "name": "19th PKO Poznań Halfmarathon",
+      "date": "2027-04-11",
+      "location": "Poland",
+      "registration_url": "https://www.halfmarathon.poznan.pl",
+      "source": "AIMS"
+    },
+    {
+      "name": "ADAC Marathon Hannover",
+      "date": "2027-04-11",
+      "location": "Hannover, Hannover",
+      "registration_url": "https://germanroadraces.de/event/adac-marathon-hannover-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Crete Marathon",
+      "date": "2027-04-11",
+      "location": "Crete, Greece",
+      "registration_url": "https://crete-marathon.gr",
+      "source": "AIMS"
+    },
+    {
+      "name": "Enschede Marathon",
+      "date": "2027-04-11",
+      "location": "Netherlands",
+      "registration_url": "https://www.enschedemarathon.nl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Ochsner Sport Zürich Marathon",
+      "date": "2027-04-11",
+      "location": "Switzerland",
+      "registration_url": "https://www.zuerichmarathon.ch",
+      "source": "AIMS"
+    },
+    {
+      "name": "Patras Half Marathon",
+      "date": "2027-04-11",
+      "location": "Greece",
+      "registration_url": "https://patrashalfmarathon.gr/en",
+      "source": "AIMS"
+    },
+    {
+      "name": "Wizz Air Cluj-Napoca Marathon",
+      "date": "2027-04-11",
+      "location": "Cluj-Napoca, Romania",
+      "registration_url": "https://www.maraton-cluj.ro/en",
+      "source": "AIMS"
+    },
+    {
+      "name": "ČSOB Bratislava Marathon",
+      "date": "2027-04-11",
+      "location": "Slovakia",
+      "registration_url": "https://www.bratislavamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "40th Powerade Belgrade Marathon",
+      "date": "2027-04-17",
+      "location": "Serbia",
+      "registration_url": "https://www.bgdmarathon.org",
+      "source": "AIMS"
+    },
+    {
+      "name": "Berlin Läuft S25",
+      "date": "2027-04-18",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/berlin-laeuft-s25-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Cracovia Marathon",
+      "date": "2027-04-18",
+      "location": "Poland",
+      "registration_url": "https://www.cracoviamaraton.pl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Gifhorner Lauftage",
+      "date": "2027-04-18",
+      "location": "Gifhorn, Winkeler Str. 1, Gifhorn, 38518, Deutschland",
+      "registration_url": "https://germanroadraces.de/event/gifhorner-lauftage-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Intern. Korschenbroicher Citylauf",
+      "date": "2027-04-18",
+      "location": "Intern. Korschenbroicher Citylauf, Hindenburgstraße, Korschenbroich, 41352, Deutschland",
+      "registration_url": "https://germanroadraces.de/event/intern-korschenbroicher-citylauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Padova Marathon",
+      "date": "2027-04-18",
+      "location": "Padua, Italy",
+      "registration_url": "https://www.padovamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Rimini Marathon",
+      "date": "2027-04-18",
+      "location": "Italy",
+      "registration_url": "https://www.riminimarathon.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "Tangermünder Elbdeichmarathon",
+      "date": "2027-04-18",
+      "location": "Tangermünde, Tangermünde",
+      "registration_url": "https://germanroadraces.de/event/tangermuender-elbdeichmarathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "TUI Rhodes Marathon",
+      "date": "2027-04-18",
+      "location": "Rhodes, Greece",
+      "registration_url": "https://www.rhodesmarathon.gr",
+      "source": "AIMS"
+    },
+    {
+      "name": "Uniper Düsseldorf Marathon",
+      "date": "2027-04-18",
+      "location": "Düsseldorf, Düsseldorf",
+      "registration_url": "https://germanroadraces.de/event/uniper-duesseldorf-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Vienna City Marathon",
+      "date": "2027-04-18",
+      "location": "Austria",
+      "registration_url": "https://www.vienna-marathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Spreewald-Marathon",
+      "date": "2027-04-22",
+      "location": "Burg-Lübbenau, Burg-Lübbenau",
+      "registration_url": "https://germanroadraces.de/event/spreewald-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Fjordkraft Bergen City Marathon",
+      "date": "2027-04-24",
+      "location": "Norway",
+      "registration_url": "https://www.bergencitymarathon.no",
+      "source": "AIMS"
+    },
+    {
+      "name": "PKO Gdynia Half Marathon",
+      "date": "2027-04-24",
+      "location": "Gdynia, Poland",
+      "registration_url": "https://www.gdyniapolmaraton.pl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Du Motion-Runners’ Days Dubrovnik (Dubrovnik Half Marathon)",
+      "date": "2027-04-25",
+      "location": "Dubrovnik, Croatia",
+      "registration_url": "https://www.du-motion.com/en/home/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Haspa Marathon Hamburg",
+      "date": "2027-04-25",
+      "location": "Germany",
+      "registration_url": "https://www.haspa-marathon-hamburg.de",
+      "source": "AIMS"
+    },
+    {
+      "name": "Heilbronner Trollinger Marathon",
+      "date": "2027-04-25",
+      "location": "Heilbronner Trollinger Marathon, Heilbronn, 74072",
+      "registration_url": "https://germanroadraces.de/event/heilbronner-trollinger-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Kaunas Marathon",
+      "date": "2027-04-25",
+      "location": "Kaunas, Lithuania",
+      "registration_url": "https://www.kaunasmarathon.lt",
+      "source": "AIMS"
+    },
+    {
+      "name": "Poseidon Athens Half Marathon",
+      "date": "2027-04-25",
+      "location": "Greece",
+      "registration_url": "https://poseidon-athenshalfmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "VVO Oberelbe-Marathon",
+      "date": "2027-04-25",
+      "location": "Dresden, Dresden",
+      "registration_url": "https://germanroadraces.de/event/vvo-oberelbe-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "WVV Marathon Würzburg",
+      "date": "2027-04-25",
+      "location": "Congress Centrum Würzburg, Pleichertorstraße, Würzburg, 97070, Deutschland",
+      "registration_url": "https://germanroadraces.de/event/wvv-marathon-wuerzburg-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Kazan Marathon",
+      "date": "2027-05-01",
+      "location": "Kazan, Russia",
+      "registration_url": "https://kazan.run",
+      "source": "AIMS"
+    },
+    {
+      "name": "Prague International Marathon",
+      "date": "2027-05-02",
+      "location": "Czech Republic",
+      "registration_url": "https://www.runczech.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Rhein-Ruhr-Marathon",
+      "date": "2027-05-02",
+      "location": "Duisburg, Duisburg",
+      "registration_url": "https://germanroadraces.de/event/rhein-ruhr-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Leiden Marathon",
+      "date": "2027-05-08",
+      "location": "Netherlands",
+      "registration_url": "https://www.marathon.nl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Copenhagen Marathon",
+      "date": "2027-05-09",
+      "location": "Denmark",
+      "registration_url": "https://www.copenhagenmarathon.dk",
+      "source": "AIMS"
+    },
+    {
+      "name": "Generali Genève Marathon",
+      "date": "2027-05-09",
+      "location": "Switzerland",
+      "registration_url": "https://www.generaligenevemarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Moscow Half Marathon",
+      "date": "2027-05-09",
+      "location": "Moscow, Russia",
+      "registration_url": "https://moscowhalf.runc.run",
+      "source": "AIMS"
+    },
+    {
+      "name": "New Run Lviv Halfmarathon",
+      "date": "2027-05-09",
+      "location": "Ukraine",
+      "registration_url": "https://newrun.com.ua/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Pushkin Marathon",
+      "date": "2027-05-10",
+      "location": "St Petersburg, Russia",
+      "registration_url": "https://pushkin-run.ru",
+      "source": "AIMS"
+    },
+    {
+      "name": "Moonlight Half Marathon",
+      "date": "2027-05-15",
+      "location": "Italy",
+      "registration_url": "https://www.moonlighthalfmarathon.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "Three Hearts Marathon",
+      "date": "2027-05-15",
+      "location": "Slovenia",
+      "registration_url": "https://www.maraton-radenci.si",
+      "source": "AIMS"
+    },
+    {
+      "name": "Riesenbecker Sixdays",
+      "date": "2027-05-20",
+      "location": "Riesenbeck, Riesenbeck",
+      "registration_url": "https://germanroadraces.de/event/riesenbecker-sixdays-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Einbecker Bierstadtlauf",
+      "date": "2027-05-22",
+      "location": "Einbeck, Einbeck",
+      "registration_url": "https://germanroadraces.de/event/einbecker-bierstadtlauf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "VITAMIN WELL Frauenlauf Berlin",
+      "date": "2027-05-22",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/vitamin-well-frauenlauf-berlin-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Frauenlauf Bremen",
+      "date": "2027-05-23",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/frauenlauf-bremen-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Intern. Würzburger Residenzlauf",
+      "date": "2027-05-23",
+      "location": "Intern. Würzburger Residenzlauf, Residenzplatz, Würzburg, 97070",
+      "registration_url": "https://germanroadraces.de/event/intern-wuerzburger-residenzlauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Salzburg-Marathon",
+      "date": "2027-05-23",
+      "location": "Salzburg-Marathon, Salzburg, 5020, Österreich",
+      "registration_url": "https://germanroadraces.de/event/salzburg-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "WVV Marathon Wuerzburg",
+      "date": "2027-05-23",
+      "location": "Würzburg, Germany",
+      "registration_url": "https://www.wuerzburg-marathon.de",
+      "source": "AIMS"
+    },
+    {
+      "name": "Berliner Firmenlauf",
+      "date": "2027-05-26",
+      "location": "IKK BB BERLINER FIRMENLAUF, Pariser Platz, Berlin, 10117, Deutschland",
+      "registration_url": "https://germanroadraces.de/event/berliner-firmenlauf/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "HafenCity Run",
+      "date": "2027-05-29",
+      "location": "Hamburg, Hamburg",
+      "registration_url": "https://germanroadraces.de/event/hafencity-run-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Analog Devices Cork City Marathon, Half Marathon and 10k",
+      "date": "2027-06-06",
+      "location": "Ireland",
+      "registration_url": "https://www.corkcitymarathon.ie",
+      "source": "AIMS"
+    },
+    {
+      "name": "Klingenthal Salzkotten Marathon",
+      "date": "2027-06-06",
+      "location": "Salzkotten, Salzkotten",
+      "registration_url": "https://germanroadraces.de/event/klingenthal-salzkotten-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Run & Fun",
+      "date": "2027-06-06",
+      "location": "Tuttlingen, Tuttlingen",
+      "registration_url": "https://germanroadraces.de/event/run-fun-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Björn Borg Helsinki Half Marathon",
+      "date": "2027-06-12",
+      "location": "Helsinki, Finland",
+      "registration_url": "https://www.helsinkihalfmarathon.fi",
+      "source": "AIMS"
+    },
+    {
+      "name": "Drebber Lauf",
+      "date": "2027-06-12",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/drebber-lauf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Wroclaw Night Half Marathon",
+      "date": "2027-06-12",
+      "location": "Wroclaw, Poland",
+      "registration_url": "https://mcs.wroc.pl/kontakt-polmaraton",
+      "source": "AIMS"
+    },
+    {
+      "name": "dm Firmenlauf Saarbrücken",
+      "date": "2027-06-17",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/dm-firmenlauf-saarbruecken-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Midnight Sun Marathon",
+      "date": "2027-06-19",
+      "location": "Norway",
+      "registration_url": "https://www.msm.no",
+      "source": "AIMS"
+    },
+    {
+      "name": "Sparkassen Metropolmarathon Fürth-Nürnberg",
+      "date": "2027-06-20",
+      "location": "Fürth, Fürth",
+      "registration_url": "https://germanroadraces.de/event/sparkassen-metropolmarathon-fuerth-nuernberg/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Waterford Viking Marathon",
+      "date": "2027-06-20",
+      "location": "Waterford, Ireland",
+      "registration_url": "https://www.waterfordvikingmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Darmstädter Merck Stadtlauf",
+      "date": "2027-06-23",
+      "location": "Darmstadt, Darmstadt",
+      "registration_url": "https://germanroadraces.de/event/darmstaedter-merck-stadtlauf-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Heel-Lauf",
+      "date": "2027-06-25",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/heel-lauf-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Remmers-Hasetal Marathon",
+      "date": "2027-06-25",
+      "location": "Löningen, Löningen",
+      "registration_url": "https://germanroadraces.de/event/remmers-hasetal-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Sachsen Trail im Erzgebirge",
+      "date": "2027-06-25",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/sachsen-trail-im-erzgebirge-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "24-Stunden-Burginsellauf Delmenhorst",
+      "date": "2027-06-26",
+      "location": "Delmenhorst, Delmenhorst",
+      "registration_url": "https://germanroadraces.de/event/24-stunden-burginsellauf-delmenhorst-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "hella hamburg halbmarathon",
+      "date": "2027-06-27",
+      "location": "Hamburg, Hamburg",
+      "registration_url": "https://germanroadraces.de/event/hella-hamburg-halbmarathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "hella hamburg half marathon",
+      "date": "2027-06-27",
+      "location": "Hamburg, Germany",
+      "registration_url": "https://www.hamburg-halbmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Mainzer Drei-Brücken-Lauf",
+      "date": "2027-06-27",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/mainzer-drei-bruecken-lauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Gornergrat Zermatt Marathon",
+      "date": "2027-07-02",
+      "location": "Switzerland",
+      "registration_url": "https://www.zermattmarathon.ch",
+      "source": "AIMS"
+    },
+    {
+      "name": "Bremer Brückenlauf",
+      "date": "2027-07-03",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/bremer-brueckenlauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Adidas Runners City-Night",
+      "date": "2027-07-31",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/adidas-runners-city-night-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "hella marathon nacht rostock",
+      "date": "2027-07-31",
+      "location": "Rostock, Rostock",
+      "registration_url": "https://germanroadraces.de/event/hella-marathon-nacht-rostock-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Siberian International Marathon",
+      "date": "2027-08-07",
+      "location": "Russia",
+      "registration_url": "https://runsim.ru",
+      "source": "AIMS"
+    },
+    {
+      "name": "Monschau Marathon",
+      "date": "2027-08-08",
+      "location": "Monschau, Monschau",
+      "registration_url": "https://germanroadraces.de/event/monschau-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Paavo Nurmi Marathon, Half and 10k",
+      "date": "2027-08-20",
+      "location": "Finland",
+      "registration_url": "https://www.paavonurmimarathon.fi",
+      "source": "AIMS"
+    },
+    {
+      "name": "VSB Dresdner Nachtlauf",
+      "date": "2027-08-20",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/vsb-dresdner-nachtlauf-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "adidas Stockholm Half Marathon",
+      "date": "2027-08-21",
+      "location": "Sweden",
+      "registration_url": "https://stockholmhalfmarathon.se",
+      "source": "AIMS"
+    },
+    {
+      "name": "Islandsbanki Reykjavik Marathon",
+      "date": "2027-08-21",
+      "location": "Iceland",
+      "registration_url": "https://www.rmi.is/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Die Generalprobe Berliner Straßenlauf",
+      "date": "2027-08-22",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/die-generalprobe-berliner-strassenlauf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Björn Borg Helsinki Marathon",
+      "date": "2027-08-28",
+      "location": "Helsinki, Finland",
+      "registration_url": "https://www.helsinkimarathon.fi",
+      "source": "AIMS"
+    },
+    {
+      "name": "Stavanger Marathon",
+      "date": "2027-08-28",
+      "location": "Stavanger, Norway",
+      "registration_url": "https://stavangermarathon.no/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Abbott Longford Marathon",
+      "date": "2027-08-29",
+      "location": "Ireland",
+      "registration_url": "https://longfordmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Volksbank Firmenlauf Brilon",
+      "date": "2027-09-03",
+      "location": "Brilon, Brilon",
+      "registration_url": "https://germanroadraces.de/event/volksbank-firmenlauf-brilon-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "42nd Wizz Air Budapest Half Marathon",
+      "date": "2027-09-05",
+      "location": "Hungary",
+      "registration_url": "https://halfmarathon.runinbudapest.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Currex Alsterlauf Hamburg",
+      "date": "2027-09-05",
+      "location": "Hamburg, Hamburg",
+      "registration_url": "https://germanroadraces.de/event/currex-alsterlauf-hamburg-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Dresden HALF",
+      "date": "2027-09-05",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/dresden-half-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Flensburg liebt dich Marathon",
+      "date": "2027-09-05",
+      "location": "Flensburg, Flensburg",
+      "registration_url": "https://germanroadraces.de/event/flensburg-liebt-dich-marathon-5/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Halbmarathon Berlin-Reinickendorf",
+      "date": "2027-09-05",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/halbmarathon-berlin-reinickendorf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Pushkin – St Petersburg Marathon",
+      "date": "2027-09-05",
+      "location": "Russia",
+      "registration_url": "https://pushkin-run.ru",
+      "source": "AIMS"
+    },
+    {
+      "name": "Jungfrau-Marathon",
+      "date": "2027-09-10",
+      "location": "Switzerland",
+      "registration_url": "https://www.jungfrau-marathon.ch",
+      "source": "AIMS"
+    },
+    {
+      "name": "Swedbank Tallinn Marathon, Relay Marathon, Half, 10K & 5K",
+      "date": "2027-09-10",
+      "location": "Estonia",
+      "registration_url": "https://www.tallinnmarathon.ee",
+      "source": "AIMS"
+    },
+    {
+      "name": "Crow Montain Survival",
+      "date": "2027-09-12",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/crow-montain-survival-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "ebm-papst Marathon",
+      "date": "2027-09-12",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/ebm-papst-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Internationalen Airport Race",
+      "date": "2027-09-12",
+      "location": "Hamburg, Hamburg",
+      "registration_url": "https://germanroadraces.de/event/internationalen-airport-race-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Kiel.Lauf",
+      "date": "2027-09-12",
+      "location": "Kiel, Kiel",
+      "registration_url": "https://germanroadraces.de/event/kiel-lauf-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Volksbank-Münster-Marathon",
+      "date": "2027-09-12",
+      "location": "Münster, Münster",
+      "registration_url": "https://germanroadraces.de/event/volksbank-muenster-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Baden Marathon Karlsruhe",
+      "date": "2027-09-19",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/baden-marathon-karlsruhe-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Copenhagen Half Marathon",
+      "date": "2027-09-19",
+      "location": "Denmark",
+      "registration_url": "https://cphhalf.dk/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Hyundai Porto Half Marathon",
+      "date": "2027-09-19",
+      "location": "Portugal",
+      "registration_url": "https://www.meiamaratonadoporto.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Tübinger Erbe-Lauf",
+      "date": "2027-09-19",
+      "location": "Tübingen, Tübingen",
+      "registration_url": "https://germanroadraces.de/event/tuebinger-erbe-lauf-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Chisinau International Marathon",
+      "date": "2027-09-25",
+      "location": "Chisinau, Moldova",
+      "registration_url": "https://www.marathon.md",
+      "source": "AIMS"
+    },
+    {
+      "name": "Galaxy Vladivostok Marathon",
+      "date": "2027-09-25",
+      "location": "Vladivostok, Russia",
+      "registration_url": "https://galaxymarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "27th International WACHAUmarathon",
+      "date": "2027-09-26",
+      "location": "Austria",
+      "registration_url": "https://www.wachaumarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "49th Warsaw Marathon",
+      "date": "2027-09-26",
+      "location": "Poland",
+      "registration_url": "https://maratonwarszawski.com/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Einstein-Marathon",
+      "date": "2027-09-26",
+      "location": "Ulm, Ulm",
+      "registration_url": "https://germanroadraces.de/event/einstein-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Generali Berlin-Marathon",
+      "date": "2027-09-26",
+      "location": "Berlin, Berlin",
+      "registration_url": "https://germanroadraces.de/event/bmw-berlin-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "H.C. Andersen Marathon",
+      "date": "2027-09-26",
+      "location": "Denmark",
+      "registration_url": "https://www.hcamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Kassel Marathon",
+      "date": "2027-09-26",
+      "location": "Kassel, Kassel",
+      "registration_url": "https://germanroadraces.de/event/kassel-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Tartu City Marathon",
+      "date": "2027-10-02",
+      "location": "Estonia",
+      "registration_url": "https://www.tartumaraton.ee",
+      "source": "AIMS"
+    },
+    {
+      "name": "Generali Köln Marathon",
+      "date": "2027-10-03",
+      "location": "Köln, Köln",
+      "registration_url": "https://germanroadraces.de/event/generali-koeln-marathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "42nd SPAR Budapest Marathon",
+      "date": "2027-10-09",
+      "location": "Hungary",
+      "registration_url": "https://marathon.runinbudapest.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "EDP Lisbon Marathon",
+      "date": "2027-10-09",
+      "location": "Portugal",
+      "registration_url": "https://www.maratonaclubedeportugal.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "3 Country Sparkasse Marathon",
+      "date": "2027-10-10",
+      "location": "Austria",
+      "registration_url": "https://www.sparkasse-3-laender-marathon.at",
+      "source": "AIMS"
+    },
+    {
+      "name": "H/21 Halbmarathon Hannover",
+      "date": "2027-10-10",
+      "location": "Hannover, Hannover",
+      "registration_url": "https://germanroadraces.de/event/h-21-halbmarathon-hannover/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Hyundai Lisbon Half Marathon",
+      "date": "2027-10-10",
+      "location": "Portugal",
+      "registration_url": "https://www.maratonaclubedeportugal.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Int. Schwarzwald Marathon",
+      "date": "2027-10-10",
+      "location": "Bräunlingen, Bräunlingen",
+      "registration_url": "https://germanroadraces.de/event/int-schwarzwald-marathon-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Sparkasse Marathon der 3 Länder am Bodensee",
+      "date": "2027-10-10",
+      "location": "Lindau, Lindau",
+      "registration_url": "https://germanroadraces.de/event/sparkasse-marathon-der-3-laender-am-bodensee-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Stadtwerke Lübeck Marathon",
+      "date": "2027-10-10",
+      "location": "Lübeck",
+      "registration_url": "https://germanroadraces.de/event/stadtwerke-luebeck-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Westenergie Marathon Essen",
+      "date": "2027-10-10",
+      "location": "Essen, Essen",
+      "registration_url": "https://germanroadraces.de/event/westenergie-marathon-essen-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Zagreb Marathon, Half and 10K",
+      "date": "2027-10-10",
+      "location": "Croatia",
+      "registration_url": "https://www.zagreb-marathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+      "date": "2027-10-16",
+      "location": "Greece",
+      "registration_url": "https://www.thesshalfmarathon.org",
+      "source": "AIMS"
+    },
+    {
+      "name": "NLB Ljubljana Marathon",
+      "date": "2027-10-16",
+      "location": "Slovenia",
+      "registration_url": "https://ljubljanamaraton.si",
+      "source": "AIMS"
+    },
+    {
+      "name": "AOK Müggelsee-Halbmarathon",
+      "date": "2027-10-17",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/aok-mueggelsee-halbmarathon-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Mitteldeutscher Marathon",
+      "date": "2027-10-17",
+      "location": "Halle, Halle",
+      "registration_url": "https://germanroadraces.de/event/mitteldeutscher-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "TUI Palma Marathon Mallorca",
+      "date": "2027-10-17",
+      "location": "Palma de Mallorca, Spain",
+      "registration_url": "https://www.palmademallorcamarathon.com/english",
+      "source": "AIMS"
+    },
+    {
+      "name": "Bottwartal-Marathon",
+      "date": "2027-10-18",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/bottwartal-marathon-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Lausanne Marathon",
+      "date": "2027-10-24",
+      "location": "Switzerland",
+      "registration_url": "https://www.lausanne-marathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Neapolis Marathon",
+      "date": "2027-10-24",
+      "location": "Italy",
+      "registration_url": "https://www.neapolismarathon.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "TREK Antwerp Marathon",
+      "date": "2027-10-24",
+      "location": "Belgium",
+      "registration_url": "https://www.antwerpmarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Valencia Half Marathon Trinidad Alfonso Wizz Air",
+      "date": "2027-10-24",
+      "location": "Spain",
+      "registration_url": "https://www.valenciaciudaddelrunning.com/medio-maraton",
+      "source": "AIMS"
+    },
+    {
+      "name": "Venicemarathon",
+      "date": "2027-10-24",
+      "location": "Italy",
+      "registration_url": "https://www.venicemarathon.it",
+      "source": "AIMS"
+    },
+    {
+      "name": "TCS Amsterdam Marathon",
+      "date": "2027-10-30",
+      "location": "Netherlands",
+      "registration_url": "https://www.tcsamsterdammarathon.nl",
+      "source": "AIMS"
+    },
+    {
+      "name": "Dresden Marathon",
+      "date": "2027-10-31",
+      "location": "Dresden, Dresden",
+      "registration_url": "https://germanroadraces.de/event/dresden-marathon-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Halloween Lauf Bremen",
+      "date": "2027-10-31",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/halloween-lauf-bremen-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Mainova Frankfurt Marathon",
+      "date": "2027-10-31",
+      "location": "Germany",
+      "registration_url": "https://www.frankfurt-marathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "SwissCityMarathon-Lucerne",
+      "date": "2027-10-31",
+      "location": "Lucerne, Lucerne",
+      "registration_url": "https://germanroadraces.de/event/swisscitymarathon-lucerne/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "French Riviera Marathon Nice-Cannes",
+      "date": "2027-11-07",
+      "location": "France",
+      "registration_url": "https://www.marathon06.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Ravenna Marathon City of Art",
+      "date": "2027-11-14",
+      "location": "Italy",
+      "registration_url": "https://www.maratonadiravenna.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Powerade Milano Half Marathon",
+      "date": "2027-11-28",
+      "location": "Italy",
+      "registration_url": "https://followyourpassion.it/milano21/",
+      "source": "AIMS"
+    },
+    {
+      "name": "itdesign Nikolauslauf Tübingen",
+      "date": "2027-12-05",
+      "location": "Tübingen, Tübingen",
+      "registration_url": "https://germanroadraces.de/event/itdesign-nikolauslauf-tuebingen-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Bitburger 0,0% Silvesterlauf Trier",
+      "date": "2027-12-31",
+      "location": "Trier, Trier",
+      "registration_url": "https://germanroadraces.de/event/bitburger-00-silvesterlauf-trier-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Silvesterlauf Bremen",
+      "date": "2027-12-31",
+      "location": "Bremen, Bremen",
+      "registration_url": "https://germanroadraces.de/event/silvesterlauf-bremen-3/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Silvesterlauf Hannover",
+      "date": "2027-12-31",
+      "location": "Hannover, Hannover",
+      "registration_url": "https://germanroadraces.de/event/silvesterlauf-hannover/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Silvesterlauf Werl-Soest",
+      "date": "2027-12-31",
+      "location": "Soest",
+      "registration_url": "https://germanroadraces.de/event/silvesterlauf-werl-soest-4/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Zurich Maratón de Sevilla",
+      "date": "2028-02-20",
+      "location": "Parque de Maria Luisa, Sevilla, Spain",
+      "registration_url": "https://en.zurichmaratonsevilla.es",
+      "source": "AIMS"
+    },
+    {
+      "name": "International Marathon Alexander the Great",
+      "date": "2028-04-02",
+      "location": "Greece",
+      "registration_url": "https://atgm.gr/?lang=en",
+      "source": "AIMS"
+    },
+    {
+      "name": "Marathon Deutsche Weinstrasse",
+      "date": "2028-04-02",
+      "location": "Bockenheim",
+      "registration_url": "https://germanroadraces.de/event/marathon-deutsche-weinstrasse-2/",
+      "source": "German Road Races"
+    },
+    {
+      "name": "Rimini Marathon",
+      "date": "2028-04-23",
+      "location": "Italy",
+      "registration_url": "https://www.riminimarathon.it",
+      "source": "AIMS"
+    }
+  ]
+}

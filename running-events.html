@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Upcoming major German running events and European marathons and half marathons."
+    />
+    <meta name="theme-color" content="#071311" />
+    <title>Running Events — Abdul Gafoor Mannoo Parambil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #071311;
+        --panel: #0c1a17;
+        --ink: #edf4ed;
+        --muted: #9aaca3;
+        --line: rgba(209, 235, 219, 0.13);
+        --lime: #c9f36a;
+        --mono: "DM Mono", monospace;
+        --sans: "Manrope", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 50% 15%, rgba(35, 83, 60, 0.2), transparent 38rem),
+          var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--lime);
+        outline-offset: 4px;
+      }
+
+      .shell {
+        width: min(1120px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 78px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--mono);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      .mark {
+        display: grid;
+        width: 31px;
+        height: 31px;
+        place-items: center;
+        border: 1px solid rgba(201, 243, 106, 0.5);
+        border-radius: 50%;
+        color: var(--lime);
+        font-size: 11px;
+      }
+
+      .topbar-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 18px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .topbar-links a:hover,
+      .event-link:hover,
+      .gallery-footer a:hover {
+        color: var(--lime);
+      }
+
+      main {
+        min-height: calc(100vh - 135px);
+        padding: 52px 0 64px;
+      }
+
+      .page-heading {
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 11px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(35px, 5vw, 52px);
+        font-weight: 600;
+        letter-spacing: -0.065em;
+      }
+
+      .intro {
+        max-width: 650px;
+        margin: 12px auto 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+
+      .event-meta {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        margin: 0 0 14px;
+        color: var(--muted);
+        font: 10px var(--mono);
+        letter-spacing: 0.04em;
+      }
+
+      .event-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .event-card {
+        display: grid;
+        grid-template-columns: minmax(160px, 190px) minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 22px;
+        padding: 19px 22px;
+        border: 1px solid var(--line);
+        background: rgba(12, 26, 23, 0.76);
+      }
+
+      .event-date {
+        color: var(--lime);
+        font: 12px var(--mono);
+      }
+
+      .event-name {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .event-location {
+        margin: 5px 0 0;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .event-link {
+        color: var(--ink);
+        font: 10px var(--mono);
+        white-space: nowrap;
+      }
+
+      .event-message {
+        padding: 25px;
+        border: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+        text-align: center;
+      }
+
+      .event-message a {
+        color: var(--lime);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .source-note {
+        margin: 24px 0 0;
+        color: var(--muted);
+        font-size: 10px;
+        line-height: 1.8;
+        text-align: center;
+      }
+
+      .source-note a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .gallery-footer {
+        display: flex;
+        min-height: 57px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      @media (max-width: 700px) {
+        .shell {
+          width: calc(100% - 36px);
+        }
+
+        .topbar {
+          align-items: flex-start;
+          gap: 18px;
+          padding: 18px 0;
+        }
+
+        .topbar-links {
+          gap: 10px 14px;
+          font-size: 11px;
+        }
+
+        main {
+          padding-top: 38px;
+        }
+
+        .event-card {
+          grid-template-columns: minmax(0, 1fr) auto;
+          gap: 9px 16px;
+          padding: 16px;
+        }
+
+        .event-date {
+          grid-column: 1 / -1;
+        }
+
+        .event-link {
+          font-size: 9px;
+        }
+      }
+
+      @media (max-width: 430px) {
+        .topbar {
+          flex-direction: column;
+        }
+
+        .topbar-links {
+          justify-content: flex-start;
+        }
+
+        .event-card {
+          grid-template-columns: 1fr;
+        }
+
+        .event-date,
+        .event-link {
+          grid-column: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="wordmark" href="index.html" aria-label="Portfolio home">
+        <span class="mark">AG</span>
+        <span>GAFURMP<span style="color: var(--lime)">.</span></span>
+      </a>
+      <nav class="topbar-links" aria-label="Page navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="photo-gallery.html">Photo Gallery</a>
+        <a href="curriculum-vitae.html">Curriculum Vitae</a>
+      </nav>
+    </header>
+
+    <main class="shell">
+      <header class="page-heading">
+        <p class="eyebrow">RACE CALENDAR / EUROPE</p>
+        <h1>Running Events</h1>
+        <p class="intro">
+          Upcoming German running events and major European marathons and half marathons.
+          Dates and organizer links are collected from public race calendars.
+        </p>
+      </header>
+      <div class="event-meta">
+        <span id="event-count">Loading events…</span>
+        <span id="updated-at"></span>
+      </div>
+      <section class="event-list" id="event-list" aria-label="Upcoming running events" aria-live="polite">
+        <p class="event-message">Loading the latest event calendar…</p>
+      </section>
+      <p class="source-note" id="source-note">
+        Sources:
+        <a href="https://aims-worldrunning.org/calendar.html" target="_blank" rel="noreferrer">AIMS Calendar</a>
+        ·
+        <a href="https://germanroadraces.de/veranstaltungsliste/" target="_blank" rel="noreferrer">German Road Races</a>.
+        Confirm event details with organizers.
+      </p>
+    </main>
+
+    <footer class="shell gallery-footer">
+      <span>© 2026 ABDUL GAFOOR MANNOO PARAMBIL</span>
+      <a href="https://www.instagram.com/gafurmp/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </footer>
+
+    <script>
+      const eventList = document.getElementById("event-list");
+      const eventCount = document.getElementById("event-count");
+      const updatedAt = document.getElementById("updated-at");
+      const sourceNote = document.getElementById("source-note");
+      const dateFormatter = new Intl.DateTimeFormat(undefined, {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      });
+
+      function renderEvents(data) {
+        if (!Array.isArray(data.events)) {
+          throw new Error("The event list has an unexpected format.");
+        }
+
+        eventList.replaceChildren();
+        eventCount.textContent = `${data.events.length} upcoming ${data.events.length === 1 ? "event" : "events"}`;
+        if (data.generated_at) {
+          const generatedAt = new Date(`${data.generated_at}T00:00:00`);
+          updatedAt.textContent = `UPDATED ${dateFormatter.format(generatedAt).toUpperCase()}`;
+        }
+
+        if (data.events.length === 0) {
+          const emptyMessage = document.createElement("p");
+          emptyMessage.className = "event-message";
+          emptyMessage.textContent = "No upcoming events were found. Please check the source calendars for updates.";
+          eventList.append(emptyMessage);
+        }
+
+        data.events.forEach((event) => {
+          const card = document.createElement("article");
+          card.className = "event-card";
+
+          const eventDate = document.createElement("time");
+          eventDate.className = "event-date";
+          eventDate.dateTime = event.date;
+          eventDate.textContent = dateFormatter.format(new Date(`${event.date}T12:00:00`));
+
+          const details = document.createElement("div");
+          const name = document.createElement("h2");
+          name.className = "event-name";
+          name.textContent = event.name;
+          details.append(name);
+
+          if (event.location) {
+            const location = document.createElement("p");
+            location.className = "event-location";
+            location.textContent = event.location;
+            details.append(location);
+          }
+
+          const registrationUrl = new URL(event.registration_url);
+          if (!["http:", "https:"].includes(registrationUrl.protocol)) {
+            throw new Error(`The event URL is not safe to display: ${event.name}`);
+          }
+          const registrationLink = document.createElement("a");
+          registrationLink.className = "event-link";
+          registrationLink.href = registrationUrl.href;
+          registrationLink.target = "_blank";
+          registrationLink.rel = "noreferrer";
+          registrationLink.textContent = "REGISTRATION / DETAILS ↗";
+          card.append(eventDate, details, registrationLink);
+          eventList.append(card);
+        });
+
+        if (Array.isArray(data.sources)) {
+          sourceNote.replaceChildren(document.createTextNode("Sources: "));
+          data.sources.forEach((source, index) => {
+            if (index) sourceNote.append(document.createTextNode(" · "));
+            const link = document.createElement("a");
+            link.href = source.url;
+            link.target = "_blank";
+            link.rel = "noreferrer";
+            link.textContent = source.name;
+            sourceNote.append(link);
+          });
+          sourceNote.append(document.createTextNode(". Confirm event details with organizers."));
+        }
+      }
+
+      fetch("data/running-events.json")
+        .then((response) => {
+          if (!response.ok) throw new Error(`Event data request failed (${response.status}).`);
+          return response.json();
+        })
+        .then(renderEvents)
+        .catch((error) => {
+          eventCount.textContent = "Event data unavailable";
+          eventList.replaceChildren();
+          const message = document.createElement("p");
+          message.className = "event-message";
+          message.textContent = `${error.message} Please try again later or visit the source calendars below.`;
+          eventList.append(message);
+          console.error(error);
+        });
+    </script>
+  </body>
+</html>
