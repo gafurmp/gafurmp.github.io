@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-30T21:14:43Z",
+  "generated_at": "2026-11-30T21:18:09Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-11-30T21:14:43Z",
+      "fetched_at": "2026-11-30T21:18:09Z",
       "ok": true
     },
     "arxiv": {
@@ -860,7 +860,7 @@
         "date": "2026-11-30T15:41:36Z",
         "url": "https://twitter.com/justalexoki/status/2127397764250456277",
         "discussion_url": "https://news.ycombinator.com/item?id=50701252",
-        "score": 344,
+        "score": 353,
         "source": "Hacker News"
       },
       {
@@ -880,7 +880,7 @@
         "date": "2026-11-30T15:52:05Z",
         "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
         "discussion_url": "https://news.ycombinator.com/item?id=50701430",
-        "score": 112,
+        "score": 113,
         "source": "Hacker News"
       },
       {
@@ -890,7 +890,7 @@
         "date": "2026-11-30T18:08:05Z",
         "url": "https://github.com/maam00/fujikit",
         "discussion_url": "https://news.ycombinator.com/item?id=50703504",
-        "score": 34,
+        "score": 35,
         "source": "Hacker News"
       },
       {
@@ -900,7 +900,7 @@
         "date": "2026-11-30T16:23:12Z",
         "url": "https://github.com/brmmm3/zar-rs",
         "discussion_url": "https://news.ycombinator.com/item?id=50701857",
-        "score": 12,
+        "score": 14,
         "source": "Hacker News"
       }
     ],
