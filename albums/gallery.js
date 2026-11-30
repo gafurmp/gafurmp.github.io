@@ -57,7 +57,6 @@ const outdoorsPhotos = outdoorsPhotoFiles.map((filename, index) => {
 const runningPhotoFiles = [
   "68C8550B27B5.JPG",
   "IMG_5629.jpg",
-  "IMG_6480.JPG",
 ];
 
 const runningPhotos = runningPhotoFiles.map((filename, index) => {
