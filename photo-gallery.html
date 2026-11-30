@@ -137,16 +137,6 @@
         line-height: 1.7;
       }
 
-      .album-navigation {
-        display: flex;
-        max-width: calc(100% - 36px);
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 9px;
-        margin: 0 auto 23px;
-      }
-
-      .album-button,
       .step-button {
         display: inline-flex;
         min-height: 38px;
@@ -163,21 +153,9 @@
         transition: border-color 150ms ease, color 150ms ease, background 150ms ease;
       }
 
-      .album-button:hover,
       .step-button:not(:disabled):hover {
         border-color: rgba(201, 243, 106, 0.55);
         color: var(--ink);
-      }
-
-      .album-button[aria-pressed="true"] {
-        border-color: var(--lime);
-        background: rgba(201, 243, 106, 0.1);
-        color: var(--lime);
-      }
-
-      .album-count {
-        color: inherit;
-        opacity: 0.68;
       }
 
       .viewer {
@@ -505,10 +483,6 @@
           margin-bottom: 15px;
         }
 
-        .album-navigation {
-          margin-bottom: 14px;
-        }
-
         .story-frame {
           height: 52svh;
         }
@@ -538,14 +512,12 @@
 
     <main>
       <header class="gallery-heading">
-        <p class="eyebrow">ALBUMS / MOMENTS IN MOTION</p>
+        <p class="eyebrow">MOMENTS IN MOTION</p>
         <h1>Photo Gallery</h1>
         <p class="intro">Runs, trails, and everything worth remembering along the way.</p>
       </header>
 
-      <nav class="album-navigation" id="album-navigation" aria-label="Photo albums"></nav>
-
-      <section class="viewer" aria-label="Album photos">
+      <section class="viewer" aria-label="Gallery photos">
         <button class="step-button" id="previous-photo" type="button" aria-label="Previous photo">‹</button>
         <div class="story-frame" id="story-frame" aria-live="polite"></div>
         <button class="step-button" id="next-photo" type="button" aria-label="Next photo">›</button>
@@ -584,7 +556,6 @@
 
     <script src="albums/gallery.js"></script>
     <script>
-      const albumNavigation = document.getElementById("album-navigation");
       const storyFrame = document.getElementById("story-frame");
       const galleryStatus = document.getElementById("gallery-status");
       const previousButton = document.getElementById("previous-photo");
@@ -603,7 +574,6 @@
       const maxZoom = 3;
       const zoomStep = 0.25;
       let zoomScale = 1;
-      let selectedAlbumIndex = 0;
       let selectedPhotoIndex = 0;
       let activePhoto;
 
@@ -707,35 +677,8 @@
         closePhotoViewerButton.focus();
       }
 
-      function renderAlbums() {
-        albumNavigation.replaceChildren();
-
-        galleryAlbums.forEach((album, index) => {
-          const button = document.createElement("button");
-          button.className = "album-button";
-          button.type = "button";
-          button.setAttribute("aria-pressed", String(index === selectedAlbumIndex));
-          const photoCount = album.photos.length;
-          button.setAttribute("aria-label", `${album.title}, ${photoCount} ${photoCount === 1 ? "photo" : "photos"}`);
-          const title = document.createElement("span");
-          title.textContent = album.title;
-          const count = document.createElement("span");
-          count.className = "album-count";
-          count.textContent = String(album.photos.length).padStart(2, "0");
-          button.append(title, count);
-          button.addEventListener("click", () => {
-            selectedAlbumIndex = index;
-            selectedPhotoIndex = 0;
-            renderGallery();
-          });
-          albumNavigation.append(button);
-        });
-      }
-
       function renderGallery() {
-        const album = galleryAlbums[selectedAlbumIndex];
-        const photo = album.photos[selectedPhotoIndex];
-        renderAlbums();
+        const photo = galleryPhotos[selectedPhotoIndex];
         storyFrame.replaceChildren();
 
         if (photo) {
@@ -762,23 +705,19 @@
         } else {
           const placeholder = document.createElement("div");
           placeholder.className = "story-placeholder";
-          const icon = document.createElement("span");
-          icon.className = "placeholder-icon";
-          icon.setAttribute("aria-hidden", "true");
-          icon.textContent = "+";
           const title = document.createElement("h2");
-          title.textContent = album.title;
+          title.textContent = "No photos available";
           const message = document.createElement("p");
-          message.textContent = "Add photos to this album to start building the collection.";
-          placeholder.append(icon, title, message);
+          message.textContent = "Add photos to the gallery to start building the collection.";
+          placeholder.append(title, message);
           storyFrame.append(placeholder);
         }
 
         previousButton.disabled = selectedPhotoIndex === 0;
-        nextButton.disabled = selectedPhotoIndex >= album.photos.length - 1;
+        nextButton.disabled = selectedPhotoIndex >= galleryPhotos.length - 1;
         galleryStatus.textContent = photo
-          ? `${album.title} / ${selectedPhotoIndex + 1} of ${album.photos.length}`
-          : `${album.title} / Album placeholder`;
+          ? `${selectedPhotoIndex + 1} of ${galleryPhotos.length}`
+          : "No photos available";
       }
 
       previousButton.addEventListener("click", () => {
@@ -789,8 +728,7 @@
       });
 
       nextButton.addEventListener("click", () => {
-        const photos = galleryAlbums[selectedAlbumIndex].photos;
-        if (selectedPhotoIndex < photos.length - 1) {
+        if (selectedPhotoIndex < galleryPhotos.length - 1) {
           selectedPhotoIndex += 1;
           renderGallery();
         }
