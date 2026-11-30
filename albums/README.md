@@ -12,3 +12,7 @@ new files in these folders. To add a photo:
    the next time GitHub Pages publishes the site.
 
 Photos are displayed in a 9:16 portrait frame and cropped to fill it.
+
+Open a photo in the enlarged viewer to copy or download it. Both actions
+include an `@gafurmp` watermark in the bottom-right corner of the exported
+photo.

@@ -421,6 +421,21 @@
         gap: 8px;
       }
 
+      .photo-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .photo-action-status {
+        flex-basis: 100%;
+        min-height: 1em;
+        margin: 0;
+        color: var(--muted);
+        font: 10px var(--mono);
+        text-align: right;
+      }
+
       @media (max-width: 600px) {
         .shell {
           width: calc(100% - 36px);
@@ -470,6 +485,7 @@
 
         .lightbox-header,
         .lightbox-controls {
+          flex-wrap: wrap;
           gap: 8px;
         }
 
@@ -558,6 +574,11 @@
           <button class="zoom-button" id="zoom-in" type="button" aria-label="Zoom in">+</button>
           <button class="zoom-button" id="zoom-reset" type="button">Reset</button>
         </div>
+        <div class="photo-actions" aria-label="Photo actions">
+          <button class="zoom-button" id="copy-photo" type="button">Copy photo</button>
+          <button class="zoom-button" id="download-photo" type="button">Download photo</button>
+        </div>
+        <p class="photo-action-status" id="photo-action-status" role="status" aria-live="polite"></p>
       </div>
     </dialog>
 
@@ -575,12 +596,97 @@
       const zoomInButton = document.getElementById("zoom-in");
       const zoomResetButton = document.getElementById("zoom-reset");
       const zoomLevel = document.getElementById("zoom-level");
+      const copyPhotoButton = document.getElementById("copy-photo");
+      const downloadPhotoButton = document.getElementById("download-photo");
+      const photoActionStatus = document.getElementById("photo-action-status");
       const minZoom = 1;
       const maxZoom = 3;
       const zoomStep = 0.25;
       let zoomScale = 1;
       let selectedAlbumIndex = 0;
       let selectedPhotoIndex = 0;
+      let activePhoto;
+
+      function createWatermarkedPhotoBlob(photo, format = "image/jpeg") {
+        return new Promise((resolve, reject) => {
+          const image = new Image();
+          image.addEventListener("load", () => {
+            const canvas = document.createElement("canvas");
+            canvas.width = image.naturalWidth;
+            canvas.height = image.naturalHeight;
+
+            const context = canvas.getContext("2d");
+            if (!context) {
+              reject(new Error("Your browser could not prepare the photo."));
+              return;
+            }
+
+            context.drawImage(image, 0, 0);
+            const fontSize = Math.min(96, Math.max(14, Math.min(canvas.width, canvas.height) * 0.035));
+            const margin = Math.min(canvas.width, canvas.height) * 0.025;
+            context.font = `700 ${fontSize}px Manrope, sans-serif`;
+            context.textAlign = "right";
+            context.textBaseline = "alphabetic";
+            const right = canvas.width - margin;
+            const bottom = canvas.height - margin;
+
+            context.fillStyle = "#ffffff";
+            context.fillText("@gafurmp", right, bottom);
+            canvas.toBlob(
+              (blob) => {
+                if (blob) {
+                  resolve(blob);
+                } else {
+                  reject(new Error("Your browser could not create the watermarked photo."));
+                }
+              },
+              format,
+              format === "image/jpeg" ? 0.92 : undefined,
+            );
+          });
+          image.addEventListener("error", () => reject(new Error("The photo could not be loaded.")));
+          image.src = photo.src;
+        });
+      }
+
+      async function copyPhoto() {
+        if (!navigator.clipboard?.write || !window.ClipboardItem) {
+          photoActionStatus.textContent = "Copying photos is not supported in this browser.";
+          return;
+        }
+
+        copyPhotoButton.disabled = true;
+        photoActionStatus.textContent = "Preparing watermarked photo…";
+        try {
+          const blob = await createWatermarkedPhotoBlob(activePhoto, "image/png");
+          await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+          photoActionStatus.textContent = "Watermarked photo copied.";
+        } catch (error) {
+          photoActionStatus.textContent = `Unable to copy photo: ${error.message}`;
+        } finally {
+          copyPhotoButton.disabled = false;
+        }
+      }
+
+      async function downloadPhoto() {
+        downloadPhotoButton.disabled = true;
+        photoActionStatus.textContent = "Preparing watermarked photo…";
+        try {
+          const blob = await createWatermarkedPhotoBlob(activePhoto);
+          const downloadUrl = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          const filename = new URL(activePhoto.src, document.baseURI).pathname.split("/").pop();
+          link.href = downloadUrl;
+          link.download = `${filename.replace(/\.[^.]+$/, "")}-watermarked.jpg`;
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(downloadUrl), 1000);
+          photoActionStatus.textContent = "Watermarked photo downloaded.";
+        } catch (error) {
+          photoActionStatus.textContent = `Unable to download photo: ${error.message}`;
+        } finally {
+          downloadPhotoButton.disabled = false;
+        }
+      }
 
       function updateZoom() {
         lightboxImage.style.transform = `scale(${zoomScale})`;
@@ -591,6 +697,8 @@
       }
 
       function openPhotoViewer(photo) {
+        activePhoto = photo;
+        photoActionStatus.textContent = "";
         lightboxImage.src = photo.src;
         lightboxImage.alt = photo.alt;
         zoomScale = minZoom;
@@ -701,6 +809,8 @@
         zoomScale = minZoom;
         updateZoom();
       });
+      copyPhotoButton.addEventListener("click", copyPhoto);
+      downloadPhotoButton.addEventListener("click", downloadPhoto);
 
       document.addEventListener("keydown", (event) => {
         if (photoDialog.open) return;
