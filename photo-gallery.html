@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Photo albums of Abdul Gafoor Mannoo Parambil — running, hiking, and life outdoors."
+    />
+    <meta name="theme-color" content="#071311" />
+    <title>Photo Gallery — Abdul Gafoor Mannoo Parambil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #071311;
+        --panel: #0c1a17;
+        --ink: #edf4ed;
+        --muted: #9aaca3;
+        --line: rgba(209, 235, 219, 0.13);
+        --lime: #c9f36a;
+        --mono: "DM Mono", monospace;
+        --sans: "Manrope", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 50% 30%, rgba(35, 83, 60, 0.2), transparent 38rem),
+          var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--lime);
+        outline-offset: 4px;
+      }
+
+      .shell {
+        width: min(1120px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 78px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--mono);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      .mark {
+        display: grid;
+        width: 31px;
+        height: 31px;
+        place-items: center;
+        border: 1px solid rgba(201, 243, 106, 0.5);
+        border-radius: 50%;
+        color: var(--lime);
+        font-size: 11px;
+      }
+
+      .topbar-links {
+        display: flex;
+        gap: 22px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .topbar-links a:hover,
+      .gallery-footer a:hover {
+        color: var(--lime);
+      }
+
+      main {
+        display: flex;
+        min-height: calc(100vh - 135px);
+        flex-direction: column;
+        align-items: center;
+        padding: 46px 0 42px;
+      }
+
+      .gallery-heading {
+        width: min(720px, calc(100% - 48px));
+        margin: 0 auto 25px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 11px;
+        color: var(--lime);
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(35px, 5vw, 52px);
+        font-weight: 600;
+        letter-spacing: -0.065em;
+      }
+
+      .intro {
+        margin: 12px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+      }
+
+      .album-navigation {
+        display: flex;
+        max-width: calc(100% - 36px);
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 9px;
+        margin: 0 auto 23px;
+      }
+
+      .album-button,
+      .step-button {
+        display: inline-flex;
+        min-height: 38px;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 0 13px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: rgba(12, 26, 23, 0.8);
+        color: var(--muted);
+        font: 500 10px var(--mono);
+        cursor: pointer;
+        transition: border-color 150ms ease, color 150ms ease, background 150ms ease;
+      }
+
+      .album-button:hover,
+      .step-button:not(:disabled):hover {
+        border-color: rgba(201, 243, 106, 0.55);
+        color: var(--ink);
+      }
+
+      .album-button[aria-pressed="true"] {
+        border-color: var(--lime);
+        background: rgba(201, 243, 106, 0.1);
+        color: var(--lime);
+      }
+
+      .album-count {
+        color: inherit;
+        opacity: 0.68;
+      }
+
+      .viewer {
+        display: grid;
+        grid-template-columns: 46px auto 46px;
+        align-items: center;
+        gap: 17px;
+      }
+
+      .story-frame {
+        position: relative;
+        width: auto;
+        height: min(59svh, 620px);
+        max-width: calc(100vw - 130px);
+        aspect-ratio: 9 / 16;
+        overflow: hidden;
+        border: 1px solid rgba(201, 243, 106, 0.42);
+        background:
+          radial-gradient(ellipse at 50% 40%, rgba(55, 102, 75, 0.3), transparent 60%),
+          #0b1c17;
+        box-shadow: 0 22px 65px rgba(0, 0, 0, 0.35);
+      }
+
+      .story-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .story-placeholder {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        align-content: center;
+        justify-items: center;
+        gap: 16px;
+        padding: 24px;
+        text-align: center;
+      }
+
+      .placeholder-icon {
+        display: grid;
+        width: 54px;
+        height: 54px;
+        place-items: center;
+        border: 1px solid rgba(201, 243, 106, 0.5);
+        border-radius: 50%;
+        color: var(--lime);
+        font-size: 25px;
+      }
+
+      .story-placeholder h2 {
+        margin: 0;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: -0.04em;
+      }
+
+      .story-placeholder p {
+        max-width: 230px;
+        margin: 0;
+        color: var(--muted);
+        font-size: 11px;
+        line-height: 1.8;
+      }
+
+      .step-button {
+        width: 44px;
+        height: 44px;
+        min-height: 44px;
+        padding: 0;
+        border-radius: 50%;
+        color: var(--lime);
+        font: 20px var(--sans);
+      }
+
+      .step-button:disabled {
+        cursor: not-allowed;
+        opacity: 0.3;
+      }
+
+      .gallery-status {
+        min-height: 17px;
+        margin: 15px 0 0;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 9px;
+        letter-spacing: 0.08em;
+        text-align: center;
+        text-transform: uppercase;
+      }
+
+      .gallery-footer {
+        display: flex;
+        min-height: 57px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 10px;
+      }
+
+      @media (max-width: 600px) {
+        .shell {
+          width: calc(100% - 36px);
+        }
+
+        .topbar {
+          min-height: 68px;
+        }
+
+        .topbar-links {
+          gap: 14px;
+          font-size: 11px;
+        }
+
+        main {
+          min-height: calc(100svh - 125px);
+          padding-top: 35px;
+        }
+
+        .gallery-heading {
+          margin-bottom: 21px;
+        }
+
+        .viewer {
+          grid-template-columns: 36px auto 36px;
+          gap: 7px;
+          max-width: 100%;
+        }
+
+        .story-frame {
+          height: min(58svh, 620px);
+          max-width: calc(100vw - 100px);
+        }
+
+        .step-button {
+          width: 36px;
+          height: 36px;
+          min-height: 36px;
+        }
+      }
+
+      @media (max-height: 650px) {
+        main {
+          padding-top: 24px;
+        }
+
+        .gallery-heading {
+          margin-bottom: 15px;
+        }
+
+        .album-navigation {
+          margin-bottom: 14px;
+        }
+
+        .story-frame {
+          height: 52svh;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="shell topbar">
+      <a class="wordmark" href="index.html" aria-label="Portfolio home">
+        <span class="mark">AG</span>
+        <span>GAFURMP<span style="color: var(--lime)">.</span></span>
+      </a>
+      <nav class="topbar-links" aria-label="Page navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="curriculum-vitae.html">Curriculum Vitae</a>
+      </nav>
+    </header>
+
+    <main>
+      <header class="gallery-heading">
+        <p class="eyebrow">ALBUMS / MOMENTS IN MOTION</p>
+        <h1>Photo Gallery</h1>
+        <p class="intro">Runs, trails, and everything worth remembering along the way.</p>
+      </header>
+
+      <nav class="album-navigation" id="album-navigation" aria-label="Photo albums"></nav>
+
+      <section class="viewer" aria-label="Album photos">
+        <button class="step-button" id="previous-photo" type="button" aria-label="Previous photo">‹</button>
+        <div class="story-frame" id="story-frame" aria-live="polite"></div>
+        <button class="step-button" id="next-photo" type="button" aria-label="Next photo">›</button>
+      </section>
+      <p class="gallery-status" id="gallery-status" aria-live="polite"></p>
+    </main>
+
+    <footer class="shell gallery-footer">
+      <span>© 2026 ABDUL GAFOOR MANNOO PARAMBIL</span>
+      <a href="https://www.instagram.com/gafurmp/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
+    </footer>
+
+    <script src="albums/gallery.js"></script>
+    <script>
+      const albumNavigation = document.getElementById("album-navigation");
+      const storyFrame = document.getElementById("story-frame");
+      const galleryStatus = document.getElementById("gallery-status");
+      const previousButton = document.getElementById("previous-photo");
+      const nextButton = document.getElementById("next-photo");
+      let selectedAlbumIndex = 0;
+      let selectedPhotoIndex = 0;
+
+      function renderAlbums() {
+        albumNavigation.replaceChildren();
+
+        galleryAlbums.forEach((album, index) => {
+          const button = document.createElement("button");
+          button.className = "album-button";
+          button.type = "button";
+          button.setAttribute("aria-pressed", String(index === selectedAlbumIndex));
+          const photoCount = album.photos.length;
+          button.setAttribute("aria-label", `${album.title}, ${photoCount} ${photoCount === 1 ? "photo" : "photos"}`);
+          const title = document.createElement("span");
+          title.textContent = album.title;
+          const count = document.createElement("span");
+          count.className = "album-count";
+          count.textContent = String(album.photos.length).padStart(2, "0");
+          button.append(title, count);
+          button.addEventListener("click", () => {
+            selectedAlbumIndex = index;
+            selectedPhotoIndex = 0;
+            renderGallery();
+          });
+          albumNavigation.append(button);
+        });
+      }
+
+      function renderGallery() {
+        const album = galleryAlbums[selectedAlbumIndex];
+        const photo = album.photos[selectedPhotoIndex];
+        renderAlbums();
+        storyFrame.replaceChildren();
+
+        if (photo) {
+          const image = document.createElement("img");
+          image.className = "story-image";
+          image.src = photo.src;
+          image.alt = photo.alt;
+          image.draggable = false;
+          image.addEventListener("error", () => {
+            galleryStatus.textContent = `Unable to load photo: ${photo.src}`;
+          });
+          storyFrame.append(image);
+        } else {
+          const placeholder = document.createElement("div");
+          placeholder.className = "story-placeholder";
+          const icon = document.createElement("span");
+          icon.className = "placeholder-icon";
+          icon.setAttribute("aria-hidden", "true");
+          icon.textContent = "+";
+          const title = document.createElement("h2");
+          title.textContent = album.title;
+          const message = document.createElement("p");
+          message.textContent = "Add photos to this album to start building the collection.";
+          placeholder.append(icon, title, message);
+          storyFrame.append(placeholder);
+        }
+
+        previousButton.disabled = selectedPhotoIndex === 0;
+        nextButton.disabled = selectedPhotoIndex >= album.photos.length - 1;
+        galleryStatus.textContent = photo
+          ? `${album.title} / ${selectedPhotoIndex + 1} of ${album.photos.length}`
+          : `${album.title} / Album placeholder`;
+      }
+
+      previousButton.addEventListener("click", () => {
+        if (selectedPhotoIndex > 0) {
+          selectedPhotoIndex -= 1;
+          renderGallery();
+        }
+      });
+
+      nextButton.addEventListener("click", () => {
+        const photos = galleryAlbums[selectedAlbumIndex].photos;
+        if (selectedPhotoIndex < photos.length - 1) {
+          selectedPhotoIndex += 1;
+          renderGallery();
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") previousButton.click();
+        if (event.key === "ArrowRight") nextButton.click();
+      });
+
+      renderGallery();
+    </script>
+  </body>
+</html>
