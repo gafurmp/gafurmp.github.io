@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-01T09:48:08Z",
+  "generated_at": "2026-12-01T16:19:50Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-01T09:48:08Z",
+      "fetched_at": "2026-12-01T16:19:50Z",
       "ok": true
     },
     "arxiv": {
@@ -70,173 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-140263",
-        "title": "TOTOLINK X6000R shttpd cstecgi.cgi sub_4151C0 missing authentication",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T09:30:18Z",
+        "id": "CVE-2026-129715",
+        "title": "Authentication Bypass in Osalabs' phpMiniAdmin",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:25:25Z",
         "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140263",
+        "score": 9.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129715",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129107",
-        "title": "Hardcoded credentials for remote user account",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:09:14Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125615",
-        "title": "CVE-2026-125615",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:37:36Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-89611",
-        "title": "ntfs: validate non-resident attribute offsets",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:27:03Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89611",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-89610",
-        "title": "ntfs: verify run length exceeding volume boundary",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:27:02Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89610",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-72210",
-        "title": "ntfs: fix off-by-one in mapping pairs decoding bounds checks",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:27:00Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72210",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-114224",
-        "title": "Teltonika Command Injection in Package Manager",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T09:17:22Z",
+        "id": "CVE-2026-140407",
+        "title": "ZITADEL 4.0.0 before 4.20.3 Authentication Bypass via Login V1 OIDC Flow",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:27:31Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114224",
+        "score": 8.6,
+        "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-3985-45jm-558m",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-118964",
-        "title": "Frauscher Sensortechnik: FDS102 for FAdC/FAdCi R2 is vulnerable to Improper Neutralization of Special Elements used in an LDAP Query.",
+        "id": "CVE-2026-119002",
+        "title": "CVE-2026-119002",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:28:55Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119002",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136910",
+        "title": "POCO C++ Libraries through 1.15.4 Denial of Service via InflatingStreamBuf::reset()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:24:37Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136910",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-95792",
+        "title": "HPE IceWall MFA - Improper Authentication Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:08:26Z",
+        "date": "2026-12-01T15:26:58Z",
         "severity": "HIGH",
         "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118964",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95792",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-104616",
-        "title": "SUSE Rancher Fleet copies Secrets and ConfigMaps that a tenant cannot read to downstream clusters through Bundle downstreamResources",
+        "id": "CVE-2026-141173",
+        "title": "CVE-2026-141173",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:24:34Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0020.pdf",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-130473",
+        "title": "Foxit PDF Editor/Reader Arbitrary Code Execution via Unqualified PATH Lookup",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:25:56Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130473",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-130470",
+        "title": "Foxit PDF Editor/Reader Decryption of Password-Protected PDFs With Predictable Keys",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:31:46Z",
+        "date": "2026-12-01T15:26:27Z",
         "severity": "HIGH",
         "score": 7.7,
-        "url": "https://github.com/rancher/fleet/security/advisories/GHSA-v78r-6474-h7fm",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130470",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-110478",
-        "title": "SMS to root privilege escalation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:23:48Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110478",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-94082",
-        "title": "WordPress Quiz Cat plugin < = 3.1.1 - SQL Injection vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:39:46Z",
-        "severity": "HIGH",
-        "score": 7.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94082",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-140262",
-        "title": "ngzxing IntellectKindergarten_Managamenet_System forgetPasswordProcess.php sql injection",
+        "id": "CVE-2026-104017",
+        "title": "Unbounded byte[] allocation from Protobuf bytes length prefix in jackson-dataformat-protobuf",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T09:15:19Z",
+        "date": "2026-12-01T15:26:17Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140262",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104017",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-120194",
-        "title": "Json-glib: json-glib: infinite loop in json_path_query() with negative jsonpath slice step",
+        "id": "CVE-2026-104015",
+        "title": "Unbounded byte[] allocation from Avro bytes length prefix in jackson-dataformat-avro",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:47:41Z",
+        "date": "2026-12-01T15:25:30Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:104770",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104015",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-140257",
-        "title": "Campcodes Online Hotel Reservation System Admin Panel edit_query_room.php authorization",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:30:17Z",
+        "id": "CVE-2026-107132",
+        "title": "CVE-2026-107132",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:24:16Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140257",
+        "score": 7.2,
+        "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0020.pdf",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-140256",
-        "title": "Pharmacy POS Pharmacy System deletecustomer.php pq authorization",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:15:16Z",
+        "id": "CVE-2026-107133",
+        "title": "CVE-2026-107133",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-01T15:24:01Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140256",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-140255",
-        "title": "code-projects POS Pharmacy System login.php sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T08:00:20Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140255",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-140133",
-        "title": "mcp-use CodeExecutor code_executor.py _build_namespace code injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-01T07:30:20Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140133",
+        "score": 7.2,
+        "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0020.pdf",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -850,27 +800,7 @@
         "date": "2026-11-30T22:55:32Z",
         "url": "https://cirg.org/statements/1/",
         "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-        "score": 628,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50701252",
-        "title": "Cryptanalytic result from Anthropic: paper title leaked",
-        "summary": "",
-        "date": "2026-11-30T15:41:36Z",
-        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-        "discussion_url": "https://news.ycombinator.com/item?id=50701252",
-        "score": 548,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50701430",
-        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-        "summary": "",
-        "date": "2026-11-30T15:52:05Z",
-        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-        "discussion_url": "https://news.ycombinator.com/item?id=50701430",
-        "score": 159,
+        "score": 753,
         "source": "Hacker News"
       },
       {
@@ -880,21 +810,61 @@
         "date": "2026-12-01T01:34:31Z",
         "url": "https://blog.cloudflare.com/pq-is-still-safe/",
         "discussion_url": "https://news.ycombinator.com/item?id=50709585",
-        "score": 120,
+        "score": 199,
         "source": "Hacker News"
       },
       {
-        "id": "50703504",
-        "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+        "id": "50701430",
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
         "summary": "",
-        "date": "2026-11-30T18:08:05Z",
-        "url": "https://github.com/maam00/fujikit",
-        "discussion_url": "https://news.ycombinator.com/item?id=50703504",
-        "score": 111,
+        "date": "2026-11-30T15:52:05Z",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "discussion_url": "https://news.ycombinator.com/item?id=50701430",
+        "score": 164,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+        "date": "2026-12-01T15:40:23Z",
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+        "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+        "date": "2026-12-01T12:36:27Z",
+        "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+        "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+        "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
+        "date": "2026-12-01T11:33:30Z",
+        "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+        "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+        "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+        "date": "2026-12-01T10:23:27Z",
+        "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+        "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+        "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+        "date": "2026-12-01T09:37:01Z",
+        "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
         "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
@@ -918,49 +888,57 @@
         "date": "2026-12-01T06:20:22Z",
         "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-        "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-        "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-        "date": "2026-12-01T05:27:31Z",
-        "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-        "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-        "date": "2026-12-01T05:10:24Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-        "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-        "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-        "date": "2026-12-01T02:29:47Z",
-        "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-        "date": "2026-11-30T17:53:41Z",
-        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
-        "date": "2026-11-30T16:38:52Z",
-        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+        "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+        "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+        "date": "2026-12-01T16:10:33Z",
+        "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+        "title": "Why the Service Desk Must Rethink Identity Verification",
+        "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+        "date": "2026-12-01T15:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+        "title": "Japan's largest power company JERA hacked, operations unaffected",
+        "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+        "date": "2026-12-01T14:18:36Z",
+        "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+        "date": "2026-12-01T13:08:08Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+        "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+        "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+        "date": "2026-12-01T11:56:28Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+        "title": "CISA warns of hackers using AI tools to target federal agencies",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+        "date": "2026-12-01T10:47:28Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
         "title": "Xerox replacing UK printer QR labels after old domain serves porn",
@@ -975,54 +953,6 @@
         "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
         "date": "2026-11-30T23:16:29Z",
         "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-        "title": "Turnitin confirms student data exposed in education platform breach",
-        "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-        "date": "2026-11-30T21:26:26Z",
-        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-        "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-        "date": "2026-11-30T20:18:59Z",
-        "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-        "date": "2026-11-30T16:20:14Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-        "title": "AI agents can cut security corners—and you wouldn’t even notice",
-        "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-        "date": "2026-11-30T15:01:11Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-        "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-        "date": "2026-11-30T13:08:08Z",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-        "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-        "date": "2026-11-30T12:39:54Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
         "source": "BleepingComputer"
       }
     ],
@@ -1179,14 +1109,6 @@
         "summary": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any…",
         "date": "2026-11-27T12:02:49Z",
         "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-        "source": "Schneier on Security"
-      },
-      {
-        "id": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
-        "title": "France Is Blaming Iran for the Fridge Cyberattack",
-        "summary": "Interesting : U.S. intelligence agencies have recently reached a “low confidence” assessment that Iran was responsible for the attacks in France, according to three U.S. officials who spoke on the condition of anonymity to discuss sensitive intelligence. A “low confidence” assessment generally means that there is some intelligence that points in a certain direction but is fragmented, and that the assessment could change as more information is collected. The agencies’ judgment on the French incidents linked those…",
-        "date": "2026-11-19T03:15:04Z",
-        "url": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
         "source": "Schneier on Security"
       }
     ]
