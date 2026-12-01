@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "sources": [
     {
       "name": "AIMS",
@@ -1319,6 +1319,20 @@
       "location": "Italy",
       "registration_url": "https://www.riminimarathon.it",
       "source": "AIMS"
+    },
+    {
+      "name": "New Run Lviv Halfmarathon",
+      "date": "2028-05-07",
+      "location": "Ukraine",
+      "registration_url": "https://newrun.com.ua/en/",
+      "source": "AIMS"
+    },
+    {
+      "name": "Riesenbecker Sixdays",
+      "date": "2028-05-20",
+      "location": "Riesenbeck, Riesenbeck",
+      "registration_url": "https://germanroadraces.de/event/riesenbecker-sixdays-3/",
+      "source": "German Road Races"
     }
   ]
 }
