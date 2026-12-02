@@ -2,7 +2,7 @@ const galleryPhotoFiles = [
   "assets/abdul-running.jpg",
   "albums/68C8550B27B5.JPG",
   "albums/IMG_5629.jpg",
-  "albums/IMG_7039.JPG",
+  "albums/IMG_7039.jpg",
   "albums/IMG_4798.jpg",
   "albums/IMG_5008.jpg",
   "albums/IMG_5117.jpg",
