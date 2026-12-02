@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-02T16:04:51Z",
+  "generated_at": "2026-12-02T16:54:21Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-02T16:04:51Z",
+      "fetched_at": "2026-12-02T16:54:21Z",
       "ok": true
     },
     "arxiv": {
@@ -70,163 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-78114",
-        "title": "Apache JSPWiki: Session fixation in the login flow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:21:25Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://lists.apache.org/thread.html/n43zhkpnphlksm12w7ndx4d87s7wdffv",
+        "id": "CVE-2026-142065",
+        "title": "FOG Project before 1.5.10.2149 Root Command Injection via Multicast Image Path and Filenames",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-02T16:12:37Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142065",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-35224",
-        "title": "Joomla Extension - rsjoomla.com - Cross-site request forgery in backend tasks in RSForm!Pro extension < 3.5.0",
+        "id": "CVE-2026-81118",
+        "title": "CVE-2026-81118",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:19:58Z",
+        "date": "2026-12-02T16:06:38Z",
         "severity": "HIGH",
         "score": 8.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35224",
+        "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136507",
-        "title": "Connection string injection in SQLDriverConnect and the MSDTC XA open string",
+        "id": "CVE-2026-142136",
+        "title": "Keycloak-operator: keycloak-operator: plaintext credentials exposure in keycloakrealmimport custom resource",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:13:55Z",
+        "date": "2026-12-02T16:00:02Z",
         "severity": "HIGH",
         "score": 8.1,
-        "url": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-7638-f7xp-wv22",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142136",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-131827",
-        "title": "RustDesk Client for Windows reg_recovery Missing Authorization Local Privilege Escalation Vulnerability",
+        "id": "CVE-2026-131818",
+        "title": "ChargePoint Home Flex busybox Unnecessary Privileges Local Privilege Escalation Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:19:42Z",
+        "date": "2026-12-02T15:59:29Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://github.com/rustdesk/rustdesk/pull/17040",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136435",
-        "title": "DeepSpeed InferenceEngine Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:16:49Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136435",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-102957",
-        "title": "PWM capture syscall leaves callback armed on a dead kernel stack frame when called with K_NO_WAIT",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:20:36Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102957",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-61657",
-        "title": "zserio-runtime: Incomplete fix for GHSA-cwq5-8pvq-j65j — Array.read() bounds check skipped for variable-size element types (String, Object)",
+        "id": "CVE-2026-59433",
+        "title": "Spring Cloud Netflix Eureka Server Credential Leakage via Dashboard",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:17:03Z",
+        "date": "2026-12-02T16:12:14Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61657",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59433",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136505",
-        "title": "Unchecked sizes and counters overflow driver buffers",
+        "id": "CVE-2026-59435",
+        "title": "Spring Cloud Config Server Leaks Backend Git and SVN Credentials via Property Source Names",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:16:40Z",
+        "date": "2026-12-02T16:08:19Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-4g4f-phc4-3qh7",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59435",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136506",
-        "title": "SQL injection through names the driver puts into its own queries",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:15:53Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-63r4-gjcj-f69v",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-59444",
-        "title": "Spring Integration Redis Queue Unsafe Java Deserialization",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:15:11Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59444",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-136509",
-        "title": "Driver does not check that server replies match the queries it sent",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:11:35Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-98mx-57hv-xjpr",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-136512",
-        "title": "Buffer overflows when a converted value does not fit the application's buffer",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:10:35Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-c66p-8p63-p7mr",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-133445",
-        "title": "gdm3: Local privilege escalation via user-controlled PAM environment variables inherited by the root reauthentication worker",
+        "id": "CVE-2026-142087",
+        "title": "Netatalk 4.5.0 before 4.6.1 Root File Permission Change via Symlinked SQLite CNID Database",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:18:40Z",
+        "date": "2026-12-02T16:04:31Z",
         "severity": "HIGH",
         "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133445",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142087",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-133365",
-        "title": "WCMultiShipping < = 3.0.7 - Unauthenticated Stored Cross-Site Scripting via 'wms_pickup_info' Parameter",
+        "id": "CVE-2026-123879",
+        "title": "authd: SSH session with another account's UID via lost in-memory ID reservation after authd restart",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:13:41Z",
+        "date": "2026-12-02T16:04:00Z",
         "severity": "HIGH",
         "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133365",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123879",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136586",
-        "title": "Tilopay < = 3.1.3 - Unauthenticated Stored Cross-Site Scripting via 'description' Parameter",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:12:37Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136586",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-10840",
-        "title": "Openshift-pipelines-operator-rh: openshift-pipelines-operator: tekton-scheduler-rolebinding grants system:authenticated write access to kueue and cert-manager resources",
+        "id": "CVE-2026-81103",
+        "title": "CVE-2026-81103",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-02T15:10:57Z",
+        "date": "2026-12-02T16:11:04Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:36648",
+        "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-81108",
+        "title": "CVE-2026-81108",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-02T16:10:07Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-142085",
+        "title": "Netatalk 4.0.0 before 4.6.1 Stack Buffer Overflow via Malicious PAP Printer Status",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-02T16:04:25Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142085",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-142083",
+        "title": "Netatalk 4.0.0 before 4.6.1 Unauthenticated papd Crash via PAP Open and Status Requests",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-02T16:04:18Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142083",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -840,17 +800,7 @@
         "date": "2026-12-01T19:07:37Z",
         "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
         "discussion_url": "https://news.ycombinator.com/item?id=50719485",
-        "score": 380,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50723511",
-        "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-        "summary": "",
-        "date": "2026-12-02T00:52:21Z",
-        "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-        "score": 311,
+        "score": 386,
         "source": "Hacker News"
       },
       {
@@ -860,7 +810,27 @@
         "date": "2026-12-02T15:52:27Z",
         "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
         "discussion_url": "https://news.ycombinator.com/item?id=50730738",
-        "score": 17,
+        "score": 313,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50723511",
+        "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+        "summary": "",
+        "date": "2026-12-02T00:52:21Z",
+        "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50723511",
+        "score": 312,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50731275",
+        "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+        "summary": "",
+        "date": "2026-12-02T16:23:29Z",
+        "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+        "discussion_url": "https://news.ycombinator.com/item?id=50731275",
+        "score": 8,
         "source": "Hacker News"
       }
     ],
@@ -932,6 +902,14 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+        "title": "pCloud confirms hackers accessed encrypted password vaults",
+        "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+        "date": "2026-12-02T16:06:23Z",
+        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
         "title": "WhatsApp blocks logins on iPhones running older iOS versions",
         "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
@@ -985,14 +963,6 @@
         "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
         "date": "2026-12-01T19:59:41Z",
         "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-        "title": "Canada says AI-driven attack breached its export permit system",
-        "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-        "date": "2026-12-01T18:07:57Z",
-        "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
         "source": "BleepingComputer"
       }
     ],
