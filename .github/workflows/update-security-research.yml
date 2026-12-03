@@ -2,7 +2,7 @@ name: Update security research digest
 
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "40 */3 * * *"
   workflow_dispatch:
 
 permissions:
