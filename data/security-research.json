@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-04T10:47:57Z",
+  "generated_at": "2026-12-04T21:09:16Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-04T21:09:16Z",
       "ok": true
     },
     "arxiv": {
@@ -70,117 +70,167 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-81135",
-        "title": "CVE-2026-81135",
+        "id": "CVE-2026-139934",
+        "title": "Azure API Management Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:58:23Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-80326",
+        "title": "Improper Preservation of Permissions for Managed Object Fields",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:58:24Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-80325",
+        "title": "Incorrect Permission Assignment for Policy Objects",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:58:23Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-129978",
+        "title": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:53:27Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129978",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-109102",
+        "title": "CVE-2026-109102",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:07:45Z",
+        "date": "2026-12-04T20:46:00Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-118966",
-        "title": "Missing authentication in SR Linux SSH server allows unauthenticated command execution",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T08:48:11Z",
+        "id": "CVE-2026-125088",
+        "title": "CVE-2026-125088",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:58:40Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-118966/",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125088",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81137",
-        "title": "CVE-2026-81137",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:13:40Z",
+        "id": "CVE-2026-52896",
+        "title": "Security Advisory 0143",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:57:22Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 8.2,
+        "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24112-security-advisory-0143",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81133",
-        "title": "CVE-2026-81133",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:01:48Z",
+        "id": "CVE-2026-144420",
+        "title": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:48:20Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 7.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144420",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81138",
-        "title": "CVE-2026-81138",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:16:36Z",
+        "id": "CVE-2026-129974",
+        "title": "Apache Polaris: Incorrect authorization in table rename operation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:46:43Z",
         "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 7.7,
+        "url": "https://lists.apache.org/thread.html/hzp2jppq41jhc6hb0lco2srtzvlhx5s7",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81143",
-        "title": "CVE-2026-81143",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:32:17Z",
+        "id": "CVE-2026-129979",
+        "title": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:51:59Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129979",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81139",
-        "title": "CVE-2026-81139",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:19:51Z",
+        "id": "CVE-2026-144885",
+        "title": "SourceCodester Secured E-Voting System Voter Registration voter_signup.php unrestricted upload",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:45:25Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144885",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81136",
-        "title": "CVE-2026-81136",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:11:35Z",
+        "id": "CVE-2026-115980",
+        "title": "SSRF, role membership disclosure and token logging in REST APIs",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:44:11Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2",
+        "score": 7.4,
+        "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-91",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-126258",
-        "title": "CVE-2026-126258",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:08:41Z",
+        "id": "CVE-2026-144419",
+        "title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-04T20:41:59Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126258",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-138128",
-        "title": "WordPress Vertical News Scroller plugin < = 1.33 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:08:32Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138128",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-136044",
-        "title": "WordPress Responsive Filterable Portfolio plugin < = 1.0.28 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T09:08:32Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136044",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144419",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-80326",
+        "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
+        "date": "2026-12-04",
+        "due_date": "2026-12-07",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+        "vendor_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-80325",
+        "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
+        "date": "2026-12-04",
+        "due_date": "2026-12-07",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+        "vendor_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-139934",
+        "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
+        "date": "2026-12-04",
+        "due_date": "2026-12-07",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+        "vendor_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-87887",
         "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
@@ -750,57 +800,27 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-110447",
         "vendor_url": "https://help.nextcloud.com/t/to-collabora-built-in-user-update-asap/250516",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-96656",
-        "title": "Plex Media Server External Control of File Name or Path Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-10-23.",
-        "date": "2026-10-20",
-        "due_date": "2026-10-23",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96656",
-        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-96655",
-        "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-11-03.",
-        "date": "2026-10-20",
-        "due_date": "2026-11-03",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96655",
-        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-96654",
-        "title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-10-20. Review vendor guidance and apply mitigations by 2026-10-23.",
-        "date": "2026-10-20",
-        "due_date": "2026-10-23",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96654",
-        "vendor_url": "https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319",
-        "source": "CISA KEV"
       }
     ],
     "hacker_news": [
       {
-        "id": "50730738",
-        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "id": "50759957",
+        "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
         "summary": "",
-        "date": "2026-12-02T15:52:27Z",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50730738",
-        "score": 2736,
+        "date": "2026-12-04T12:37:52Z",
+        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+        "score": 574,
         "source": "Hacker News"
       },
       {
-        "id": "50744609",
-        "title": "Cloudflare will be fully post-quantum in 2027",
+        "id": "50762585",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
         "summary": "",
-        "date": "2026-12-03T12:26:38Z",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50744609",
-        "score": 857,
+        "date": "2026-12-04T16:00:11Z",
+        "url": "https://an.dywa.ng/ecc.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+        "score": 566,
         "source": "Hacker News"
       },
       {
@@ -810,41 +830,73 @@
         "date": "2026-12-03T18:29:02Z",
         "url": "https://tailscale.com/blog/pqc-key-exchange",
         "discussion_url": "https://news.ycombinator.com/item?id=50750276",
-        "score": 442,
+        "score": 499,
         "source": "Hacker News"
       },
       {
-        "id": "50754649",
-        "title": "The post-quantum right answers for December 2026",
+        "id": "50764475",
+        "title": "Claude still falls for old jailbreak exploits",
         "summary": "",
-        "date": "2026-12-04T00:33:40Z",
-        "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50754649",
-        "score": 40,
+        "date": "2026-12-04T18:03:19Z",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+        "score": 178,
         "source": "Hacker News"
       },
       {
-        "id": "50754944",
-        "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+        "id": "50764421",
+        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
         "summary": "",
-        "date": "2026-12-04T01:05:36Z",
-        "url": "https://ctlogs.dev/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50754944",
-        "score": 37,
+        "date": "2026-12-04T17:59:22Z",
+        "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+        "discussion_url": "https://news.ycombinator.com/item?id=50764421",
+        "score": 27,
         "source": "Hacker News"
       },
       {
-        "id": "50754468",
-        "title": "Is my website post-quantum?",
+        "id": "50765396",
+        "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
         "summary": "",
-        "date": "2026-12-04T00:14:43Z",
-        "url": "https://ismywebsitepostquantum.vercel.app/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50754468",
-        "score": 23,
+        "date": "2026-12-04T19:11:31Z",
+        "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
+        "discussion_url": "https://news.ycombinator.com/item?id=50765396",
+        "score": 19,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+        "date": "2026-12-04T16:16:11Z",
+        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+        "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+        "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+        "date": "2026-12-04T12:02:04Z",
+        "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+        "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+        "date": "2026-12-04T11:36:14Z",
+        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+        "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+        "date": "2026-12-04T11:01:47Z",
+        "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
         "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -876,41 +928,57 @@
         "date": "2026-12-04T04:19:14Z",
         "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-        "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-        "date": "2026-12-03T18:23:43Z",
-        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-        "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-        "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-        "date": "2026-12-03T17:45:35Z",
-        "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-        "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-        "date": "2026-12-03T17:43:10Z",
-        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-        "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-        "date": "2026-12-03T17:24:41Z",
-        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "date": "2026-12-04T19:18:19Z",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+        "date": "2026-12-04T18:09:49Z",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+        "date": "2026-12-04T15:00:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+        "date": "2026-12-04T14:15:23Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+        "date": "2026-12-04T13:05:24Z",
+        "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+        "date": "2026-12-04T10:50:25Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
         "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -925,54 +993,6 @@
         "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
         "date": "2026-12-04T08:38:40Z",
         "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-        "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-        "date": "2026-12-04T07:37:14Z",
-        "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-        "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-        "date": "2026-12-04T01:08:48Z",
-        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-        "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-        "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-        "date": "2026-12-03T22:14:03Z",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-        "title": "American Bar Association battles AI-powered cyberattack",
-        "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-        "date": "2026-12-03T21:39:06Z",
-        "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-        "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-        "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-        "date": "2026-12-03T21:04:26Z",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-        "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-        "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-        "date": "2026-12-03T19:21:39Z",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
         "source": "BleepingComputer"
       }
     ],
