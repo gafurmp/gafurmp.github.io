@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-04T21:09:16Z",
+  "generated_at": "2026-12-05T03:01:50Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-04T21:09:16Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-04T10:47:57Z",
+      "fetched_at": "2026-12-05T03:01:50Z",
       "ok": true
     }
   },
@@ -70,133 +70,13 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-139934",
-        "title": "Azure API Management Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:58:23Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-80326",
-        "title": "Improper Preservation of Permissions for Managed Object Fields",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:58:24Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-80325",
-        "title": "Incorrect Permission Assignment for Policy Objects",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:58:23Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-129978",
-        "title": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:53:27Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129978",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-109102",
-        "title": "CVE-2026-109102",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:46:00Z",
+        "id": "CVE-2026-145489",
+        "title": "tar-fs before 2.1.6 and 3.x before 3.1.4 Symlink Validation Bypass via Nested Symlinks",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-05T02:00:17Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125088",
-        "title": "CVE-2026-125088",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:58:40Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125088",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-52896",
-        "title": "Security Advisory 0143",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:57:22Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24112-security-advisory-0143",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144420",
-        "title": "Istio: istiod crash (DoS) when a ServiceEntry claims an IP-addressed waypoint's address",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:48:20Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144420",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-129974",
-        "title": "Apache Polaris: Incorrect authorization in table rename operation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:46:43Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://lists.apache.org/thread.html/hzp2jppq41jhc6hb0lco2srtzvlhx5s7",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-129979",
-        "title": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:51:59Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129979",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144885",
-        "title": "SourceCodester Secured E-Voting System Voter Registration voter_signup.php unrestricted upload",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:45:25Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144885",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-115980",
-        "title": "SSRF, role membership disclosure and token logging in REST APIs",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:44:11Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-91",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144419",
-        "title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-04T20:41:59Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144419",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145489",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -804,23 +684,13 @@
     ],
     "hacker_news": [
       {
-        "id": "50759957",
-        "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-        "summary": "",
-        "date": "2026-12-04T12:37:52Z",
-        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50759957",
-        "score": 574,
-        "source": "Hacker News"
-      },
-      {
         "id": "50762585",
         "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
         "summary": "",
         "date": "2026-12-04T16:00:11Z",
         "url": "https://an.dywa.ng/ecc.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50762585",
-        "score": 566,
+        "score": 792,
         "source": "Hacker News"
       },
       {
@@ -830,7 +700,7 @@
         "date": "2026-12-03T18:29:02Z",
         "url": "https://tailscale.com/blog/pqc-key-exchange",
         "discussion_url": "https://news.ycombinator.com/item?id=50750276",
-        "score": 499,
+        "score": 504,
         "source": "Hacker News"
       },
       {
@@ -840,27 +710,17 @@
         "date": "2026-12-04T18:03:19Z",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
         "discussion_url": "https://news.ycombinator.com/item?id=50764475",
-        "score": 178,
+        "score": 318,
         "source": "Hacker News"
       },
       {
-        "id": "50764421",
-        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+        "id": "50767154",
+        "title": "Post-Quantum GitHub SSH",
         "summary": "",
-        "date": "2026-12-04T17:59:22Z",
-        "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-        "discussion_url": "https://news.ycombinator.com/item?id=50764421",
-        "score": 27,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50765396",
-        "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
-        "summary": "",
-        "date": "2026-12-04T19:11:31Z",
-        "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
-        "discussion_url": "https://news.ycombinator.com/item?id=50765396",
-        "score": 19,
+        "date": "2026-12-04T21:29:43Z",
+        "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50767154",
+        "score": 39,
         "source": "Hacker News"
       }
     ],
@@ -932,6 +792,14 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+        "date": "2026-12-04T21:56:42Z",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
         "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
         "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
@@ -985,14 +853,6 @@
         "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
         "date": "2026-12-04T09:44:22Z",
         "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-        "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-        "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-        "date": "2026-12-04T08:38:40Z",
-        "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
         "source": "BleepingComputer"
       }
     ],
