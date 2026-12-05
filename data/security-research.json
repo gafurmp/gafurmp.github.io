@@ -1,28 +1,29 @@
 {
-  "generated_at": "2026-12-05T03:01:50Z",
+  "generated_at": "2026-12-05T12:33:24Z",
   "source_status": {
     "circl": {
       "fetched_at": "2026-12-05T03:01:50Z",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-05T12:33:24Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-05T12:33:24Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-05T12:33:24Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-05T12:33:24Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-05T12:33:24Z",
       "ok": true
     },
     "arxiv": {
@@ -690,17 +691,7 @@
         "date": "2026-12-04T16:00:11Z",
         "url": "https://an.dywa.ng/ecc.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50762585",
-        "score": 792,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50750276",
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "summary": "",
-        "date": "2026-12-03T18:29:02Z",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "discussion_url": "https://news.ycombinator.com/item?id=50750276",
-        "score": 504,
+        "score": 922,
         "source": "Hacker News"
       },
       {
@@ -710,21 +701,81 @@
         "date": "2026-12-04T18:03:19Z",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
         "discussion_url": "https://news.ycombinator.com/item?id=50764475",
-        "score": 318,
+        "score": 373,
         "source": "Hacker News"
       },
       {
-        "id": "50767154",
-        "title": "Post-Quantum GitHub SSH",
+        "id": "50770896",
+        "title": "NSA, NIST, and post-quantum cryptography",
         "summary": "",
-        "date": "2026-12-04T21:29:43Z",
-        "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50767154",
-        "score": 39,
+        "date": "2026-12-05T06:29:36Z",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50770896",
+        "score": 116,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50770684",
+        "title": "Pipedream Cybersecurity Incident",
+        "summary": "",
+        "date": "2026-12-05T05:43:42Z",
+        "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+        "discussion_url": "https://news.ycombinator.com/item?id=50770684",
+        "score": 31,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50772060",
+        "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+        "summary": "",
+        "date": "2026-12-05T10:19:11Z",
+        "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50772060",
+        "score": 6,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+        "date": "2026-12-05T11:17:01Z",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+        "title": "The State of Cybersecurity in the Age of AI",
+        "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+        "date": "2026-12-05T11:16:48Z",
+        "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+        "date": "2026-12-05T11:04:59Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+        "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+        "date": "2026-12-05T05:55:22Z",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+        "date": "2026-12-05T05:51:09Z",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
         "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -747,46 +798,6 @@
         "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
         "date": "2026-12-04T11:36:14Z",
         "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-        "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-        "date": "2026-12-04T11:01:47Z",
-        "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-        "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-        "date": "2026-12-04T09:56:39Z",
-        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-        "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
-        "date": "2026-12-04T07:26:58Z",
-        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-        "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-        "date": "2026-12-04T07:08:57Z",
-        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-        "date": "2026-12-04T04:19:14Z",
-        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "source": "The Hacker News"
       }
     ],
