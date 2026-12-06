@@ -1,32 +1,33 @@
 {
-  "generated_at": "2026-12-05T20:50:46Z",
+  "generated_at": "2026-12-06T02:42:03Z",
   "source_status": {
     "circl": {
       "fetched_at": "2026-12-05T20:50:46Z",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-05T20:50:46Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-05T20:50:46Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-05T20:50:46Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-05T20:50:46Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-05T20:50:46Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-05T03:01:50Z",
+      "fetched_at": "2026-12-06T02:42:03Z",
       "ok": true
     }
   },
@@ -804,33 +805,13 @@
     ],
     "hacker_news": [
       {
-        "id": "50762585",
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "summary": "",
-        "date": "2026-12-04T16:00:11Z",
-        "url": "https://an.dywa.ng/ecc.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50762585",
-        "score": 974,
-        "source": "Hacker News"
-      },
-      {
         "id": "50775641",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "summary": "",
         "date": "2026-12-05T17:22:31Z",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "discussion_url": "https://news.ycombinator.com/item?id=50775641",
-        "score": 545,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50773516",
-        "title": "Website where an animated cat generates your password",
-        "summary": "",
-        "date": "2026-12-05T13:49:49Z",
-        "url": "https://www.catpassword.com",
-        "discussion_url": "https://news.ycombinator.com/item?id=50773516",
-        "score": 195,
+        "score": 930,
         "source": "Hacker News"
       },
       {
@@ -840,17 +821,7 @@
         "date": "2026-12-05T06:29:36Z",
         "url": "https://blog.cr.yp.to/20220805-nsa.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50770896",
-        "score": 190,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50773867",
-        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-        "summary": "",
-        "date": "2026-12-05T14:23:49Z",
-        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-        "discussion_url": "https://news.ycombinator.com/item?id=50773867",
-        "score": 80,
+        "score": 198,
         "source": "Hacker News"
       },
       {
@@ -860,17 +831,27 @@
         "date": "2026-12-05T19:12:56Z",
         "url": "https://dreamstation.systems/personal/dkimdebian.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50776787",
-        "score": 78,
+        "score": 181,
         "source": "Hacker News"
       },
       {
-        "id": "50774533",
-        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "id": "50777765",
+        "title": "Cryptography rumors are getting more specific",
         "summary": "",
-        "date": "2026-12-05T15:34:07Z",
-        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50774533",
-        "score": 72,
+        "date": "2026-12-05T20:59:58Z",
+        "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50777765",
+        "score": 128,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50773867",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "summary": "",
+        "date": "2026-12-05T14:23:49Z",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "discussion_url": "https://news.ycombinator.com/item?id=50773867",
+        "score": 118,
         "source": "Hacker News"
       },
       {
@@ -880,37 +861,7 @@
         "date": "2026-12-05T12:50:49Z",
         "url": "https://github.com/microtun/microtun-boot",
         "discussion_url": "https://news.ycombinator.com/item?id=50772972",
-        "score": 72,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50772060",
-        "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-        "summary": "",
-        "date": "2026-12-05T10:19:11Z",
-        "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50772060",
-        "score": 41,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50772938",
-        "title": "I Have Post-Quantum Depression",
-        "summary": "",
-        "date": "2026-12-05T12:45:20Z",
-        "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
-        "discussion_url": "https://news.ycombinator.com/item?id=50772938",
-        "score": 35,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50776154",
-        "title": "Vagueposting Is Fueling Encryption Panic",
-        "summary": "",
-        "date": "2026-12-05T18:11:54Z",
-        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50776154",
-        "score": 16,
+        "score": 82,
         "source": "Hacker News"
       }
     ],
