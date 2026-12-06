@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-06T12:32:51Z",
+  "generated_at": "2026-12-06T20:53:40Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-06T12:32:51Z",
+      "fetched_at": "2026-12-06T20:53:40Z",
       "ok": true
     },
     "arxiv": {
@@ -70,113 +70,223 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-136376",
-        "title": "Joomla Extension - joomboost.com - SQL injection in search time filters in JoomRecipe extension 1.0.0-6.9.8",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T04:49:32Z",
+        "id": "CVE-2026-145810",
+        "title": "NebulaGraph through 3.8.0 Missing Authentication in metad User Management RPCs",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:26Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136376",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136369",
-        "title": "Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomInvoice extension 1.0.0-6.5.2",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T04:47:44Z",
+        "id": "CVE-2026-145825",
+        "title": "Memphis through 1.4.4 Default Root Password Authentication Bypass",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:08Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136369",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-145755",
-        "title": "CVE-2026-145755",
+        "id": "CVE-2026-111281",
+        "title": "Jooan JA-A12 and JA-A5B Unauthenticated Root RCE via SetDiagMode Hard-Coded Credentials",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:25:00Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111281",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145811",
+        "title": "Mycodo before 8.18.0 Missing Authentication on Pyro5 Daemon RPC Service",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:25Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145814",
+        "title": "MeterSphere 3.6.4-lts through 3.6.10-lts Authentication Bypass via ApiKeyHandler.getUser",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:21Z",
+        "severity": "CRITICAL",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145814",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145826",
+        "title": "Assinador Serpro before 4.6.0 Improper TLS Certificate Validation Enabling MITM",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T08:07:04Z",
+        "date": "2026-12-06T18:29:06Z",
         "severity": "CRITICAL",
         "score": 9.1,
-        "url": "https://shibboleth.net/community/advisories/secadv_20261130.txt",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145826",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136104",
-        "title": "WordPress All-in-One WP Migration plugin < 7.114 - PHP Object Injection vulnerability",
+        "id": "CVE-2026-145829",
+        "title": "Contrast through 1.28.1 Attestation Evidence Not Bound to TLS Handshake",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:03Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145829",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145831",
+        "title": "Tbed through 20240319 Path Traversal File Deletion via Upload Filename",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:00Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145805",
+        "title": "FiftyOne through 1.22.1 CSRF RCE via /operators/execute Endpoint",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T08:00:22Z",
+        "date": "2026-12-06T18:29:32Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136104",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145805",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136372",
-        "title": "Joomla Extension - joomboost.com - Invoice PDFs stored in publicly accessible folder in JoomInvoice extension 1.0.0-6.5.2",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T04:50:18Z",
+        "id": "CVE-2026-145832",
+        "title": "Team Fortress 2 before build 26876676 Heap Overflow via VScript NetProps.SetPropString",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:28:59Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136372",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145832",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136347",
-        "title": "Joomla Extension - joomshaper.com - SSRF and signature verification bypass in PayPal webhook in Easy Store extension 1.0.0-3.1.1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T04:47:41Z",
+        "id": "CVE-2026-145808",
+        "title": "Hugging Face Transformers before 5.25.0 Model Pin Bypass via /load_model",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:29Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136347",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136360",
-        "title": "Joomla Extension - joomboost.com - Exposure of secret code and API keys in JoomMedia extension 1.0.0-6.1.5",
+        "id": "CVE-2026-145813",
+        "title": "Aptos Go SDK through 1.14.0 and 2.3.0 MultiKey BCS Deserialization Memory Exhaustion",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:22Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145813",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145820",
+        "title": "Dragonfly through 2.1.0 Pre-Authentication Memory Exhaustion via RESP Bulk Length Header",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:14Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145820",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145822",
+        "title": "Red Star OS 3.0 OS Command Injection via imagemount Privilege Escalation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:11Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145822",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145823",
+        "title": "Red Star OS 3.0 OS Command Injection via duid Shared Memory",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:10Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145823",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145824",
+        "title": "Red Star OS 3.0 Local Privilege Escalation via securityd Socket",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:09Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145824",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145821",
+        "title": "Sim before 0.9.65 Path Traversal via /api/files/serve Public Prefix Check",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T04:45:37Z",
+        "date": "2026-12-06T18:29:12Z",
         "severity": "HIGH",
         "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136360",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145821",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145815",
+        "title": "xxl-job through 3.5.0 Missing Authorization via /jobinfo/update",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:20Z",
+        "severity": "HIGH",
+        "score": 7.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145815",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T11:21:17Z",
+        "date": "2026-12-06T17:21:25Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T11:21:16Z",
+        "id": "CVE-2026-145812",
+        "title": "Tencent WeKnora through 0.9.1 Cross-Tenant Data Read via database_query TABLESAMPLE",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:24Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145812",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-118083",
-        "title": "WordPress WP Crowdfunding plugin < = 2.2.2 - Sensitive Data Exposure vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T08:59:54Z",
+        "id": "CVE-2026-145816",
+        "title": "plv8 through 3.2.5 Denial of Service via Window Function Argument Accessors",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:19Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118083",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145816",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-16529",
-        "title": "Pcp: pcp: denial of service due to signed integer overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-06T06:24:53Z",
+        "id": "CVE-2026-145830",
+        "title": "Jupyter nbconvert 7.17.1 through 7.17.2 Arbitrary File Read via embed_images Symlink Bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-06T18:29:02Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:104861",
+        "score": 7.1,
+        "url": "https://github.com/jupyter/nbconvert/security/advisories/GHSA-7jqv-fw35-gmx9",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -790,17 +900,7 @@
         "date": "2026-12-05T17:22:31Z",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "discussion_url": "https://news.ycombinator.com/item?id=50775641",
-        "score": 1137,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50777765",
-        "title": "Cryptography rumors are getting more specific",
-        "summary": "",
-        "date": "2026-12-05T20:59:58Z",
-        "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50777765",
-        "score": 220,
+        "score": 1209,
         "source": "Hacker News"
       },
       {
@@ -810,27 +910,17 @@
         "date": "2026-12-05T19:12:56Z",
         "url": "https://dreamstation.systems/personal/dkimdebian.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50776787",
-        "score": 217,
+        "score": 235,
         "source": "Hacker News"
       },
       {
-        "id": "50773867",
-        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "id": "50787397",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
         "summary": "",
-        "date": "2026-12-05T14:23:49Z",
-        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-        "discussion_url": "https://news.ycombinator.com/item?id=50773867",
-        "score": 144,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50781441",
-        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-        "summary": "",
-        "date": "2026-12-06T06:12:48Z",
-        "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-        "discussion_url": "https://news.ycombinator.com/item?id=50781441",
-        "score": 27,
+        "date": "2026-12-06T20:29:13Z",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+        "score": 5,
         "source": "Hacker News"
       }
     ],
@@ -902,6 +992,30 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+        "date": "2026-12-06T18:36:49Z",
+        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+        "date": "2026-12-06T17:23:14Z",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "title": "Monash IVF data breach exposes fertility, patient data",
+        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "date": "2026-12-06T15:13:25Z",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
         "title": "Mixpanel discloses new security breach impacting customers",
         "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
@@ -939,30 +1053,6 @@
         "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
         "date": "2026-12-04T21:56:42Z",
         "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-        "date": "2026-12-04T19:18:19Z",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-        "date": "2026-12-04T18:09:49Z",
-        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-        "date": "2026-12-04T15:00:10Z",
-        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
         "source": "BleepingComputer"
       }
     ],
