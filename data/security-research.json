@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-07T02:51:30Z",
+  "generated_at": "2026-12-07T14:08:16Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-07T02:51:30Z",
+      "fetched_at": "2026-12-07T14:08:16Z",
       "ok": true
     },
     "arxiv": {
@@ -68,7 +68,198 @@
     }
   ],
   "items": {
-    "high_severity_cves": [],
+    "high_severity_cves": [
+      {
+        "id": "CVE-2026-145572",
+        "title": "Formie 1.4.22 before 1.7.0, 2.2.34, and 3.1.37 SSTI via Redirect URL",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:41:51Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://github.com/verbb/formie/security/advisories/GHSA-g66r-rqjj-3fr2",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145558",
+        "title": "WuKongIM 2.0.8-20241129 through 2.2.5-20260422 Manager API Authentication Bypass via Default JWT Secret",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:29:52Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145558",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-138024",
+        "title": "Pre-auth remote crash via `Content-Length` integer truncation in HTTP framer",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:28:42Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138024",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145563",
+        "title": "JaVers javers-persistence-sql 5.13.0 before 7.13.1 SQL Injection via withChangedProperty()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:47:00Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://github.com/javers/javers/security/advisories/GHSA-w3gf-93p4-vvhx",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137892",
+        "title": "WordPress Rufous theme < 1.0.92 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:47:42Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137892",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137983",
+        "title": "WordPress Teluro theme < 1.0.81 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:47:29Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137983",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136102",
+        "title": "WordPress Kubio AI Page Builder plugin < 1.0.121 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:47:16Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136102",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137891",
+        "title": "WordPress Mistify theme < 1.0.40 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:47:03Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137891",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-135978",
+        "title": "WordPress Quick Contact Form plugin < 8.2.8 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:46:50Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135978",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137890",
+        "title": "WordPress Vertice theme < 1.0.111 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:46:37Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137890",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-137984",
+        "title": "WordPress Silverstorm theme < 1.0.43 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:46:24Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137984",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144180",
+        "title": "WordPress Featured Image from URL (FIFU) Premium plugin < = 7.1.9 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:45:58Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144180",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144021",
+        "title": "WordPress Appsero Helper plugin < 1.3.7 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:45:45Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144021",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-141090",
+        "title": "WordPress Latest Post Shortcode plugin < = 14.3.0 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:45:31Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141090",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144002",
+        "title": "WordPress FluentCart plugin < 2.3.4 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:45:18Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144002",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144016",
+        "title": "WordPress Simple Product Options for WooCommerce plugin < 1.0.2 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:45:05Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144016",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-138323",
+        "title": "WordPress WPCafe plugin < 3.1.1 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:44:51Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138323",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144031",
+        "title": "WordPress Nexter Extension plugin < 4.9.4 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:44:39Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144031",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144030",
+        "title": "WordPress Nexter Extension plugin < 4.9.4 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-07T13:44:26Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144030",
+        "source": "CIRCL Vulnerability-Lookup"
+      }
+    ],
     "kev_additions": [
       {
         "id": "CVE-2026-80326",
@@ -673,37 +864,59 @@
     ],
     "hacker_news": [
       {
-        "id": "50775641",
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "summary": "",
-        "date": "2026-12-05T17:22:31Z",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "discussion_url": "https://news.ycombinator.com/item?id=50775641",
-        "score": 1222,
-        "source": "Hacker News"
-      },
-      {
         "id": "50787397",
         "title": "NSA weighing restrictions on AI-powered cryptography work",
         "summary": "",
         "date": "2026-12-06T20:29:13Z",
         "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
         "discussion_url": "https://news.ycombinator.com/item?id=50787397",
-        "score": 168,
+        "score": 392,
         "source": "Hacker News"
       },
       {
-        "id": "50790118",
-        "title": "LG Energy Halts Global Production After Cyberattack",
+        "id": "50793983",
+        "title": "RCE Exploit in TeamViewer",
         "summary": "",
-        "date": "2026-12-07T02:03:21Z",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-        "discussion_url": "https://news.ycombinator.com/item?id=50790118",
-        "score": 5,
+        "date": "2026-12-07T11:35:17Z",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50793983",
+        "score": 224,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+        "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+        "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+        "date": "2026-12-07T11:39:40Z",
+        "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+        "date": "2026-12-07T08:28:10Z",
+        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+        "date": "2026-12-07T06:16:21Z",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+        "date": "2026-12-07T05:42:14Z",
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
         "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -735,41 +948,41 @@
         "date": "2026-12-05T11:16:48Z",
         "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-        "date": "2026-12-05T11:04:59Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-        "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-        "date": "2026-12-05T05:55:22Z",
-        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-        "date": "2026-12-05T05:51:09Z",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-        "date": "2026-12-04T16:16:11Z",
-        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+        "date": "2026-12-07T12:21:42Z",
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+        "date": "2026-12-07T11:18:27Z",
+        "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+        "date": "2026-12-07T09:34:17Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+        "date": "2026-12-07T08:30:41Z",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
         "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -800,38 +1013,6 @@
         "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
         "date": "2026-12-06T17:23:14Z",
         "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-        "title": "Monash IVF data breach exposes fertility, patient data",
-        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-        "date": "2026-12-06T15:13:25Z",
-        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-        "title": "Mixpanel discloses new security breach impacting customers",
-        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-        "date": "2026-12-05T20:33:30Z",
-        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-        "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-        "date": "2026-12-05T19:29:11Z",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-        "title": "GL.iNet admits using reverse shells on routers during breach response",
-        "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-        "date": "2026-12-05T15:05:15Z",
-        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
         "source": "BleepingComputer"
       }
     ],
@@ -1039,6 +1220,14 @@
     ],
     "rss_2": [
       {
+        "id": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+        "title": "Privacy Violations in LLMs",
+        "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our…",
+        "date": "2026-12-07T12:03:26Z",
+        "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+        "source": "Schneier on Security"
+      },
+      {
         "id": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
         "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
         "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly…",
@@ -1052,14 +1241,6 @@
         "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result…",
         "date": "2026-12-01T02:01:25Z",
         "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-        "source": "Schneier on Security"
-      },
-      {
-        "id": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-        "title": "Recent Outages Have Economic Causes",
-        "summary": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any…",
-        "date": "2026-11-27T12:02:49Z",
-        "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
         "source": "Schneier on Security"
       }
     ]
