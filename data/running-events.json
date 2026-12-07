@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "sources": [
     {
       "name": "AIMS",
@@ -11,20 +11,6 @@
     }
   ],
   "events": [
-    {
-      "name": "itdesign Nikolauslauf Tübingen",
-      "date": "2026-12-06",
-      "location": "Tübingen, Tübingen",
-      "registration_url": "https://germanroadraces.de/event/itdesign-nikolauslauf-tuebingen-2/",
-      "source": "German Road Races"
-    },
-    {
-      "name": "Valencia Trinidad Alfonso Marathon",
-      "date": "2026-12-06",
-      "location": "Spain",
-      "registration_url": "https://www.valenciaciudaddelrunning.com",
-      "source": "AIMS"
-    },
     {
       "name": "Bitburger 0,0% Silvesterlauf Trier",
       "date": "2026-12-31",
