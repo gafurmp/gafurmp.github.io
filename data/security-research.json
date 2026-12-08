@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-08T04:35:43Z",
+  "generated_at": "2026-12-08T18:59:27Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-08T04:35:43Z",
+      "fetched_at": "2026-12-08T18:59:27Z",
       "ok": true
     },
     "arxiv": {
@@ -70,113 +70,163 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-66792",
-        "title": "Multicloud-operators-subscription: multicloud-operators-subscription: isclusteradmin() trusts user-settable annotations on managed clusters",
+        "id": "CVE-2026-44816",
+        "title": "Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T03:06:15Z",
+        "date": "2026-12-08T18:25:45Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://access.redhat.com/errata/RHSA-2026:60386",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-44816",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146732",
-        "title": "D-Link DCS-931L CIFS alphapd setSystemCIFS command injection",
+        "id": "CVE-2026-45493",
+        "title": "Microsoft Identity manager (MIM) Remote Code Execution Vulnerability",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T02:00:12Z",
+        "date": "2026-12-08T18:25:45Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45493",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146733",
-        "title": "D-Link DCS-931L alphapd setSystemUserModify os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T02:15:30Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146733",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-142372",
-        "title": "OAuth2 sign-in falls back to matching an account by its upsert identity when a user lookup returns nothing in AshAuthentication",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T02:24:04Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/team-alembic/ash_authentication/security/advisories/GHSA-w35m-cw7f-6fpm",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-142183",
-        "title": "fflate through 0.8.3 Denial of Service via ZIP64 Central Directory Entry Count",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T02:37:57Z",
+        "id": "CVE-2026-145335",
+        "title": "Remote Desktop Client Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:46Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142183",
+        "score": 8.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145335",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-71576",
-        "title": "Multicluster-global-hub: multicluster-global-hub: manager trusts self-asserted evt.source() for leaf-hub identity in all status handlers",
+        "id": "CVE-2026-45590",
+        "title": "Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:44Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45590",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-146836",
+        "title": "GitKraken Desktop before 12.7.1 Code Execution via core.fsmonitor Repository Config",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T03:10:33Z",
+        "date": "2026-12-08T18:27:08Z",
         "severity": "HIGH",
         "score": 8.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:67516",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146836",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-121876",
-        "title": "Sandboxed-containers: kernel: systemd-gpt-auto-generator: guest data leakage in confidential computing (sandboxed containers)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T03:42:58Z",
+        "id": "CVE-2026-145330",
+        "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:47Z",
         "severity": "HIGH",
-        "score": 7.9,
-        "url": "https://access.redhat.com/errata/RHSA-2026:102168",
+        "score": 8.2,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145330",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-143532",
-        "title": "tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket",
+        "id": "CVE-2026-145326",
+        "title": "Windows Error Reporting Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T03:06:16Z",
+        "date": "2026-12-08T18:25:47Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143532",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145326",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-120179",
-        "title": "Information Disclosure vulnerability in SAP NetWeaver (Message Server)",
+        "id": "CVE-2026-145331",
+        "title": "Windows exFAT File System Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:47Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145331",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-62804",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:44Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62804",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-63340",
+        "title": "eProsima Fast DDS: Remote DoS via Unchecked sampleSize in RTPS DATA_FRAG",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T01:50:00Z",
+        "date": "2026-12-08T18:26:07Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120179",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63340",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-120174",
-        "title": "Parsing/Deserialization vulnerability in SAP Extended Passport (EPP) Processing",
+        "id": "CVE-2026-145324",
+        "title": "Windows Remote POS Driver Remote Code Execution Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T01:49:21Z",
+        "date": "2026-12-08T18:25:48Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120174",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145324",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-135833",
-        "title": "Missing Authorization check in SAP NetWeaver Application Server ABAP (CCMS Monitoring)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-08T01:52:48Z",
+        "id": "CVE-2026-145327",
+        "title": "Windows Fax and Scan Service Information Disclosure Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:47Z",
         "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135833",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145327",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145328",
+        "title": "Windows Secure Kernel Mode Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:47Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145328",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-20961",
+        "title": "Microsoft Entra Connect Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:45Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-45477",
+        "title": "Microsoft Identity manager (MIM) Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:45Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45477",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145325",
+        "title": "Windows Link Layer Topology Discovery Protocol Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-08T18:25:48Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145325",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -774,33 +824,13 @@
     ],
     "hacker_news": [
       {
-        "id": "50795410",
-        "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+        "id": "50807594",
+        "title": "Security Update Regarding HashiCorp CI Systems",
         "summary": "",
-        "date": "2026-12-07T14:06:55Z",
-        "url": "https://news.ycombinator.com/item?id=50795410",
-        "discussion_url": "https://news.ycombinator.com/item?id=50795410",
-        "score": 537,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50793983",
-        "title": "Critical Vulnerability Chain in TeamViewer Clients",
-        "summary": "",
-        "date": "2026-12-07T11:35:17Z",
-        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50793983",
-        "score": 535,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50796259",
-        "title": "Lawmakers Probe Data Security at ID Verification Firms",
-        "summary": "",
-        "date": "2026-12-07T15:19:41Z",
-        "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50796259",
-        "score": 191,
+        "date": "2026-12-08T12:57:15Z",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+        "score": 682,
         "source": "Hacker News"
       },
       {
@@ -810,7 +840,7 @@
         "date": "2026-12-08T01:43:08Z",
         "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
         "discussion_url": "https://news.ycombinator.com/item?id=50803268",
-        "score": 105,
+        "score": 345,
         "source": "Hacker News"
       },
       {
@@ -820,139 +850,159 @@
         "date": "2026-12-08T01:32:55Z",
         "url": "https://mrbruh.com/zoom/",
         "discussion_url": "https://news.ycombinator.com/item?id=50803168",
-        "score": 51,
+        "score": 305,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50810882",
+        "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+        "summary": "",
+        "date": "2026-12-08T16:59:41Z",
+        "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+        "score": 195,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50779353",
+        "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+        "summary": "",
+        "date": "2026-12-05T23:57:52Z",
+        "url": "https://www.nature.com/articles/s43247-025-02904-y",
+        "discussion_url": "https://news.ycombinator.com/item?id=50779353",
+        "score": 61,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
       {
-        "id": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-        "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
-        "date": "2026-12-07T17:50:04Z",
-        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+        "date": "2026-12-08T16:41:03Z",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-        "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
-        "date": "2026-12-07T16:12:42Z",
-        "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+        "date": "2026-12-08T13:31:48Z",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-        "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-        "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-        "date": "2026-12-07T13:44:30Z",
-        "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+        "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+        "date": "2026-12-08T12:50:20Z",
+        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-        "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-        "date": "2026-12-07T12:56:26Z",
-        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "id": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+        "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+        "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+        "date": "2026-12-08T11:39:46Z",
+        "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-        "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-        "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-        "date": "2026-12-07T11:39:40Z",
-        "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+        "id": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+        "date": "2026-12-08T11:20:18Z",
+        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-        "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-        "date": "2026-12-07T08:28:10Z",
-        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "id": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+        "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+        "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+        "date": "2026-12-08T10:49:13Z",
+        "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-        "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-        "date": "2026-12-07T06:16:21Z",
-        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+        "date": "2026-12-08T08:48:17Z",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-        "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
-        "date": "2026-12-07T05:42:14Z",
-        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+        "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+        "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+        "date": "2026-12-08T07:44:42Z",
+        "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
         "source": "The Hacker News"
       }
     ],
     "rss_1": [
       {
-        "id": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-        "title": "AARP takes systems offline over AI-related security concerns",
-        "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-        "date": "2026-12-08T01:25:53Z",
-        "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+        "id": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+        "title": "New macOS malware hides remote access behind virtual display",
+        "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+        "date": "2026-12-08T18:55:03Z",
+        "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-        "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-        "date": "2026-12-07T22:32:02Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "id": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+        "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+        "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+        "date": "2026-12-08T18:41:02Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-        "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-        "date": "2026-12-07T22:15:18Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+        "id": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+        "date": "2026-12-08T16:41:24Z",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-        "title": "LG Energy Solution cyberattack disrupts global production",
-        "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-        "date": "2026-12-07T20:30:40Z",
-        "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+        "id": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+        "date": "2026-12-08T15:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-        "title": "HashiCorp GitHub breach exposes keys used to publish software",
-        "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-        "date": "2026-12-07T18:25:28Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+        "date": "2026-12-08T11:35:20Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-        "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-        "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-        "date": "2026-12-07T15:00:10Z",
-        "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+        "id": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+        "date": "2026-12-08T09:57:06Z",
+        "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-        "title": "DoorDash hack allegedly exposed 274 million email addresses",
-        "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-        "date": "2026-12-07T14:51:42Z",
-        "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+        "id": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+        "date": "2026-12-08T08:38:40Z",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-        "title": "TeamViewer urges customers to patch max severity RCE chain",
-        "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-        "date": "2026-12-07T12:21:42Z",
-        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "id": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+        "date": "2026-12-08T07:36:09Z",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
         "source": "BleepingComputer"
       }
     ],
