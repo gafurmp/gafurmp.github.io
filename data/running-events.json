@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "sources": [
     {
       "name": "AIMS",
@@ -474,6 +474,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "Wolfsburg Run",
+      "date": "2027-04-25",
+      "location": "Germany",
+      "registration_url": "https://germanroadraces.de/event/wolfsburg-run-2/",
+      "source": "German Road Races"
+    },
+    {
       "name": "WVV Marathon Würzburg",
       "date": "2027-04-25",
       "location": "Congress Centrum Würzburg, Pleichertorstraße, Würzburg, 97070, Deutschland",
@@ -922,6 +929,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "Halfmarathon Altötting",
+      "date": "2027-09-12",
+      "location": "Altötting, Germany",
+      "registration_url": "https://www.halbmarathon.de",
+      "source": "AIMS"
+    },
+    {
       "name": "Internationalen Airport Race",
       "date": "2027-09-12",
       "location": "Hamburg, Hamburg",
@@ -1025,6 +1039,13 @@
       "location": "Kassel, Kassel",
       "registration_url": "https://germanroadraces.de/event/kassel-marathon-3/",
       "source": "German Road Races"
+    },
+    {
+      "name": "Trento Half Marathon",
+      "date": "2027-09-26",
+      "location": "Trento, Italy",
+      "registration_url": "https://www.trentorunningfestival.it",
+      "source": "AIMS"
     },
     {
       "name": "Tartu City Marathon",
@@ -1234,6 +1255,13 @@
       "date": "2027-11-14",
       "location": "Italy",
       "registration_url": "https://www.maratonadiravenna.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "10th “Olympic Day” Marathon Thessaloniki Greece",
+      "date": "2027-11-21",
+      "location": "Greece",
+      "registration_url": "https://olympicdayrun.gr",
       "source": "AIMS"
     },
     {
