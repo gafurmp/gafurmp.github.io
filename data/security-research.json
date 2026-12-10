@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-09T21:37:32Z",
+  "generated_at": "2026-12-10T09:56:43Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-09T21:37:32Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-09T06:05:02Z",
+      "fetched_at": "2026-12-10T09:56:43Z",
       "ok": true
     }
   },
@@ -70,33 +70,153 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-128173",
-        "title": "Microsoft Exchange Online Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-09T20:51:56Z",
+        "id": "CVE-2026-117551",
+        "title": "Joomla Extension - jdownloads.com - RCE through file upload in jDownloads < 4.1.8",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:53:54Z",
         "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117551",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-145709",
-        "title": "Windows Fax and Scan Service Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-09T20:51:56Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
+        "id": "CVE-2026-102785",
+        "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution in YOOtheme Pro 5.0.0-5.0.52",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:51:15Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102785",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-145698",
-        "title": "Windows Update Stack Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-09T20:51:56Z",
+        "id": "CVE-2026-141957",
+        "title": "Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0-1.7.11",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:50:52Z",
+        "severity": "CRITICAL",
+        "score": 9.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141957",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136772",
+        "title": "Joomla Extension - joomboost.com - Unrestricted file upload via grabbed files in JoomGrabber extension 1.0.0-6.1.7",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:50:51Z",
+        "severity": "CRITICAL",
+        "score": 9.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136772",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-141215",
+        "title": "Joomla Extension - joomunited.com - Unrestricted file upload in chunked upload handler in Dropfiles extension 1.0.0-6.5.15",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:50:10Z",
+        "severity": "CRITICAL",
+        "score": 9.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141215",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145513",
+        "title": "Joomla Extension - yootheme.com - Authenticated SQL injection in the Zoo Shortcode content plugin in Zoo < 4.1.69",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:53:48Z",
         "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145513",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145523",
+        "title": "Joomla Extension - kunena.org - Stored XSS via soundcloud BBCode tag in Kunena < 6.4.19, < 7.1.2",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:51:57Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145523",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-21631",
+        "title": "Joomla! Core - [20260303] - XSS vector in com_associations comparison view",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:53:46Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1029-20260303-core-xss-vector-in-com-associations-comparison-view.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-48951",
+        "title": "Joomla! Core - [20260705] - XSS in various modalreturn layouts",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:53:18Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1059-20260705-core-xss-in-various-modalreturn-layouts.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2025-63083",
+        "title": "Joomla! Core - [20260102] - XSS vector in the pagebreak plugin",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:53:09Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1017-20260102-core-xss-vector-in-the-pagebreak-plugin.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-92225",
+        "title": "Joomla! Core - [20260912] - Core - XSS in module list in Joomla 4.0.0-5.4.8, 6.0.0-6.1.3",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:52:46Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1092-20260912-core-xss-in-module-list.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-92232",
+        "title": "Joomla! Core - [20260916] - Core - XSS filter bypass in InputFilter via whitespace characters in HTML data URIs in Joomla 1.5.0-5.4.8, 6.0.0-6.1.3",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:52:00Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1096-20260916-core-xss-filter-bypass-in-inputfilter-via-whitespace-characters-in-html-data-uris.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-48953",
+        "title": "Joomla! Core - [20260707] - XSS in the generic image output layout",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:51:39Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1061-20260707-core-xss-in-the-generic-image-output-layout.html",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-133364",
+        "title": "Joomla Extension - nextendweb.com - Stored XSS in link action handlers in Smart Slider 3 extension 3.0.0-3.5.1.41",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:49:51Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133364",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-48949",
+        "title": "Joomla! Core - [20260703] - XSS in MFA method management",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-10T09:49:38Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://developer.joomla.org/security-centre/1057-20260703-core-xss-in-mfa-method-management.html",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -704,67 +824,69 @@
     ],
     "hacker_news": [
       {
-        "id": "50813672",
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "summary": "",
-        "date": "2026-12-08T19:57:30Z",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50813672",
-        "score": 484,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50771154",
-        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-        "summary": "",
-        "date": "2026-12-05T07:26:42Z",
-        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-        "discussion_url": "https://news.ycombinator.com/item?id=50771154",
-        "score": 246,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50825328",
-        "title": "Anthropic tries to block Claude from being used to crack security systems",
-        "summary": "",
-        "date": "2026-12-09T17:06:21Z",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "discussion_url": "https://news.ycombinator.com/item?id=50825328",
-        "score": 186,
-        "source": "Hacker News"
-      },
-      {
         "id": "50826435",
         "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
         "summary": "",
         "date": "2026-12-09T18:24:12Z",
         "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
         "discussion_url": "https://news.ycombinator.com/item?id=50826435",
-        "score": 177,
+        "score": 421,
         "source": "Hacker News"
       },
       {
-        "id": "50788503",
-        "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+        "id": "50831338",
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
         "summary": "",
-        "date": "2026-12-06T22:25:11Z",
-        "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50788503",
-        "score": 139,
+        "date": "2026-12-10T00:10:33Z",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "discussion_url": "https://news.ycombinator.com/item?id=50831338",
+        "score": 178,
         "source": "Hacker News"
       },
       {
-        "id": "50828392",
-        "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+        "id": "50831882",
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
         "summary": "",
-        "date": "2026-12-09T20:34:25Z",
-        "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50828392",
-        "score": 22,
+        "date": "2026-12-10T01:10:32Z",
+        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "discussion_url": "https://news.ycombinator.com/item?id=50831882",
+        "score": 170,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+        "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+        "date": "2026-12-10T07:27:01Z",
+        "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+        "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+        "date": "2026-12-10T06:41:22Z",
+        "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+        "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+        "date": "2026-12-10T06:25:53Z",
+        "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+        "date": "2026-12-10T06:20:08Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
         "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -796,41 +918,49 @@
         "date": "2026-12-09T12:40:00Z",
         "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-        "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-        "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
-        "date": "2026-12-09T11:30:00Z",
-        "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-        "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-        "date": "2026-12-09T11:26:24Z",
-        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-        "date": "2026-12-09T11:07:42Z",
-        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-        "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
-        "date": "2026-12-09T07:04:21Z",
-        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+        "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+        "date": "2026-12-10T09:44:22Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+        "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+        "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+        "date": "2026-12-10T08:40:20Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+        "date": "2026-12-10T08:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+        "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+        "date": "2026-12-10T07:35:31Z",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+        "date": "2026-12-09T23:05:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
         "title": "Bare metal host Latitude.sh breach led to customer server hacks",
@@ -854,49 +984,65 @@
         "date": "2026-12-09T15:52:58Z",
         "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
         "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-        "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-        "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-        "date": "2026-12-09T15:01:11Z",
-        "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-        "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-        "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-        "date": "2026-12-09T11:56:28Z",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-        "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-        "date": "2026-12-09T11:00:00Z",
-        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-        "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-        "date": "2026-12-09T10:50:25Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-        "title": "Microsoft fixes boot issues caused by recent Windows updates",
-        "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-        "date": "2026-12-09T09:44:22Z",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-        "source": "BleepingComputer"
       }
     ],
     "cryptography_papers": [
+      {
+        "id": "2612.15483v1",
+        "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC",
+        "summary": "We prove that every function $f:\\{0,1\\}^n\\to\\{0,1\\}$ admits a multiparty private simultaneous messages (PSM) protocol in which each party holds a single input bit, with communication and randomness $n^{O(\\log n)}$. Such protocols are also known as decomposable randomized encodings (DRE) or information-theoretic garbling schemes (Ishai and Kushilevitz, 2002; Applebaum, 2017). The previous general bound for both resources was $O(n^3 2^{n/2})$ (Beimel, Kushilevitz, and Nissim, 2018). The protocol splits evaluation…",
+        "date": "2026-12-09T18:57:30Z",
+        "url": "https://arxiv.org/abs/2612.15483v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14882v1",
+        "title": "Security of Key Distribution Systems Cloaked by Quantum Noise",
+        "summary": "This paper discusses fundamental differences between security key distribution systems using mesoscopic states of light as signal carriers and its digital counterpart, in which digital noise is added to the signals, intending to mimic the quantum noise in the light carrier of the optical system. Statistical cryptanalysis of the Digital Key Distribution System Cloaked by Quantum Noise is described and contrasted with the optical system.",
+        "date": "2026-12-09T12:24:40Z",
+        "url": "https://arxiv.org/abs/2612.14882v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14665v1",
+        "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
+        "summary": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Four domain-specific dialects preserve cryptographic semantics across algorithm expansion, module-lattice sampling, polynomial arithmetic, and SHA-3 computation.…",
+        "date": "2026-12-09T09:48:58Z",
+        "url": "https://arxiv.org/abs/2612.14665v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14634v1",
+        "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
+        "summary": "Race conditions are traditionally viewed as unreliable, stochastic vulnerabilities limited by network jitter and protocol state. In this paper, we demonstrate how race conditions in HTTP/3 and extensible priorities in RFC 9218 can become near-deterministic server-side vulnerabilities. To that end, we introduce two novel attack classes: Temporal Hijacking (TH) and Server-Side Race Orchestration (SSRO), comprising a total of nine variants that achieve timing control via the protocol's internal state, reducing…",
+        "date": "2026-12-09T09:26:50Z",
+        "url": "https://arxiv.org/abs/2612.14634v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14154v1",
+        "title": "Quantum Cryptography without Entanglement",
+        "summary": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs, non-interactive bit commitments, and multiparty computations. However, Haar random states are highly-entangled, and these quantum cryptographic applications require the…",
+        "date": "2026-12-09T01:25:32Z",
+        "url": "https://arxiv.org/abs/2612.14154v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14014v1",
+        "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+        "summary": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact LLM, an execution and verification engine that makes cross-hardware reproducibility an explicit contract. BitExact decomposes unmodified BFloat16 (BF16) weights…",
+        "date": "2026-12-08T21:51:35Z",
+        "url": "https://arxiv.org/abs/2612.14014v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.14013v1",
+        "title": "Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders",
+        "summary": "This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed using inductive thematic analysis. A ten-item state anxiety measure adapted from the State-Trait Anxiety Inventory was summarized descriptively. Knowledge of PQC was…",
+        "date": "2026-12-08T21:47:22Z",
+        "url": "https://arxiv.org/abs/2612.14013v1",
+        "source": "arXiv · cs.CR"
+      },
       {
         "id": "2612.13109v1",
         "title": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
@@ -1015,70 +1161,6 @@
         "summary": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census…",
         "date": "2026-12-08T16:28:22Z",
         "url": "https://arxiv.org/abs/2612.11354v2",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.11328v1",
-        "title": "Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference",
-        "summary": "Privacy-preserving Transformer inference seeks to protect both user inputs and proprietary model parameters while revealing only the prescribed output. Existing hybrid systems typically evaluate linear operators with homomorphic encryption (HE) and nonlinear operators with secure multiparty computation (MPC), but interactive nonlinear evaluation makes inference highly sensitive to network latency. We present Chameleon, a low-interaction hybrid framework that evaluates all Transformer operators in HE while…",
-        "date": "2026-12-07T15:44:51Z",
-        "url": "https://arxiv.org/abs/2612.11328v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.11211v1",
-        "title": "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",
-        "summary": "Moving an application to post-quantum cryptography requires changes to its code, key formats, protocols, and deployment. Large language models can help with this work, but a successful patch leaves important questions unanswered: were all relevant assets found, were their replacements used correctly, and will the changed system still satisfy its security requirements? We survey AI-assisted cryptographic asset discovery, migration, and verification through these questions. The scoping review covers 107 sources…",
-        "date": "2026-12-07T14:43:28Z",
-        "url": "https://arxiv.org/abs/2612.11211v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.11168v1",
-        "title": "The complexity of classical shadows and minimal quantum cryptography",
-        "summary": "We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly samplable distributions. Along the way, we also introduce a new state complexity measure (shadow complexity) that measures the typical mutual algorithmic information…",
-        "date": "2026-12-07T14:19:59Z",
-        "url": "https://arxiv.org/abs/2612.11168v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.10861v1",
-        "title": "Performance and Security Analysis of Noise-Aware Sequential Quantum Secret Sharing Using Single-Qudit Systems",
-        "summary": "Sequential quantum secret sharing (QSS) with a single $d$-level quantum system offers a scalable alternative to multipartite-entanglement-based constructions. This paper presents a reproducible simulation study of a noise-aware performance model for the single-qudit sequential protocol. We model the accumulated effect of independent depolarizing errors over the sequential quantum operations and evaluate the resulting quantum bit (dit) error rate as a function of qudit dimension, participant count, and…",
-        "date": "2026-12-07T11:24:32Z",
-        "url": "https://arxiv.org/abs/2612.10861v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.10400v1",
-        "title": "PQC Migration: End-to-End Performance Profiling of Quantum Cryptographic Algorithms in QUIC",
-        "summary": "Post-quantum signatures make the TLS 1.3 handshake several times larger, and QUIC limits what a server may send to an unvalidated client to three times the bytes it has received. We measure how this limit interacts with the ClientHello and with the certificate. We implement in aioquic, on the final FIPS 203 and FIPS 204 algorithms, three ClientHello key-share strategies, the four certificate-size reductions named in the IETF guidance for post-quantum TLS (cached information, compression, abridged certificates and…",
-        "date": "2026-12-07T06:01:07Z",
-        "url": "https://arxiv.org/abs/2612.10400v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.10319v1",
-        "title": "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP",
-        "summary": "Hybrid post-quantum key exchange (X25519MLKEM768) protects an SMTP hop against a passive adversary who records it now and decrypts it later, but only when the TLS handshake on that hop ends on it. Whether it does depends on the receiving server and the sender's offer; support counts do not tell who chooses. In this paper, we scan IPv4 mail-exchanger endpoints in 2026 and send ClientHellos that differ only in group order and key shares to every supporting endpoint. Support grew more than fivefold, half the gain…",
-        "date": "2026-12-07T04:33:10Z",
-        "url": "https://arxiv.org/abs/2612.10319v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.10316v1",
-        "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
-        "summary": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses are introduced. We…",
-        "date": "2026-12-07T04:32:14Z",
-        "url": "https://arxiv.org/abs/2612.10316v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.09968v1",
-        "title": "Coffer: Per-Tenant Key Control for Retained AI Data in Shared Lakehouse Tables",
-        "summary": "Services built on large language models retain prompts, chats and model outputs so customers can view and continue past sessions. Services also use these records for quality control and, with approval, model improvement. Enterprises require the records to be secure and private. Encrypting each tenant's data under its own key permits independent cryptographic control. Shared lakehouse tables suit large datasets read by many jobs. Customer-managed keys in lakehouses and data services generally cover a table or a…",
-        "date": "2026-12-06T19:35:42Z",
-        "url": "https://arxiv.org/abs/2612.09968v1",
         "source": "arXiv · cs.CR"
       }
     ],
