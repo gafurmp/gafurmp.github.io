@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-11T23:53:48Z",
+  "generated_at": "2026-12-12T15:02:40Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-11T23:53:48Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-11T06:07:22Z",
+      "fetched_at": "2026-12-12T15:02:40Z",
       "ok": true
     }
   },
@@ -70,193 +70,163 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-77279",
-        "title": "OpenDJ Unauthenticated SSRF, local file fetch and unbounded-read DoS in DSML gateway via xsd:anyURI value",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:23:24Z",
+        "id": "CVE-2026-150649",
+        "title": "Letta through 0.16.8 Default PostgreSQL Superuser Credentials Exposed via compose.yaml",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:44Z",
         "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77279",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150494",
-        "title": "Rhoai/odh-rhel9-operator: rhods-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "id": "CVE-2026-150674",
+        "title": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 Account Takeover via emailOTP",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:16Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://github.com/better-auth/better-auth/security/advisories/GHSA-2f9c-7xj7-gh55",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150675",
+        "title": "Better Auth Electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 2FA Bypass",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:15Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://github.com/better-auth/better-auth/security/advisories/GHSA-9p5w-h4pr-fcrc",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150669",
+        "title": "Nezha Dashboard 2.1.0 before 2.6.0 Incorrect Authorization via Cron Create and Update",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:18:03Z",
+        "date": "2026-12-12T14:16:22Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150494",
+        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150496",
-        "title": "Openshift-lightspeed/lightspeed-rhel9-operator: openshift-lightspeed/lightspeed-agentic-rhel9-operator: lightspeed-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:17:55Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-84980",
-        "title": "Hestia Control Panel: Systematic Second-Order Command Injection in Queue System Leading to Root RCE",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:12:25Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84980",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-84982",
-        "title": "Hestia Control Panel: Authenticated Admin Takeover",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:09:45Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84982",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150286",
-        "title": "Imou LC-TA4D RTSP OPTION Request resource consumption",
+        "id": "CVE-2026-150650",
+        "title": "openIMIS before 26.10.2 and 1.8.1 Path Traversal via reportbro/preview key Parameter",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:20:51Z",
+        "date": "2026-12-12T14:16:43Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150286",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150650",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102343",
-        "title": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+        "id": "CVE-2026-150652",
+        "title": "league/commonmark 0.6.0 before 2.9.1 ReDoS via FencedCodeStartParser Backtick Pattern",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:41Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/thephpleague/commonmark/security/advisories/GHSA-j8pm-gj4c-rq4x",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150653",
+        "title": "League CommonMark 2.6.0 before 2.9.1 DoS via Delimiter Processor Cache Keys",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:40Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/thephpleague/commonmark/security/advisories/GHSA-j8pm-gj4c-rq4x",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150671",
+        "title": "Nezha Dashboard before 2.6.0 Memory Exhaustion via NAT Request Buffering",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:20Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150677",
+        "title": "PdfPig through 0.1.16 Uncontrolled Recursion via GetOptionalContentsRecursively",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:13Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150677",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150663",
+        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 Code Execution via JsonConverter.json2object",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:29Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150664",
+        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 Insecure Deserialization RCE via load_layout_state",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:27Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150665",
+        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 RCE via ioxml eval",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-12T14:16:26Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150666",
+        "title": "OpenEMR 7.0.1 before 8.4.0 OneTimeAuth Token Replay via service_auth",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:27:31Z",
+        "date": "2026-12-12T14:16:25Z",
         "severity": "HIGH",
         "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343",
+        "url": "https://github.com/openemr/openemr/security/advisories/GHSA-xg3m-9pfq-c8r6",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-86021",
-        "title": "Receipt Wrangler: Arbitrary Directory Creation and Recursive Deletion via Unsanitized Group `name`",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:19:31Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86021",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-111051",
-        "title": "FOSSBilling: Stripe one-time payments can credit another client's invoice",
+        "id": "CVE-2026-150654",
+        "title": "WWBN AVideo through 29.14.0 Missing Authorization in NGINX /live HLS Origin",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:22:59Z",
+        "date": "2026-12-12T14:16:39Z",
         "severity": "HIGH",
         "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111051",
+        "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-7h6j-2gh9-h9rw",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102347",
-        "title": "NextCRM: RBAC Bypass in MCP Project Tools Allows Shared Users to Tamper with Project Boards and Tasks",
+        "id": "CVE-2026-150670",
+        "title": "Nezha Dashboard before 2.6.0 CSRF via OAuth2 Account Binding Callback",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:30:27Z",
+        "date": "2026-12-12T14:16:21Z",
         "severity": "HIGH",
         "score": 7.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347",
+        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102338",
-        "title": "uhttpd: pre-auth HTTP header-accumulation memory-exhaustion DoS",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:29:50Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102338",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:22:09Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:22:08Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-115756",
-        "title": "e107: Password-reset code (and other security tokens) generated with a non-cryptographic PRNG",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:28:04Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115756",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-96517",
-        "title": "Scap-security-guide: complianceascode/content: ansible remediation follows symlinks during recursive ownership changes in user home directories",
+        "id": "CVE-2026-150678",
+        "title": "Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:11:36Z",
+        "date": "2026-12-12T14:16:12Z",
         "severity": "HIGH",
         "score": 7.3,
-        "url": "https://access.redhat.com/errata/RHSA-2026:110999",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-62962",
-        "title": "FOSSBilling: Missing and incomplete authorization in extension config endpoints allows unauthorized module configuration access",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:22:01Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62962",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-103925",
-        "title": "FOSSBilling: Mass-assignment of hosting_plan_id in cart/add_item allows unauthorized provisioning of premium hosting plans",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:22:32Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103925",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150359",
-        "title": "freeDiameter 1.1.0 before 2.0.1 Stack Buffer Over-read via app_radgw auth_diam_ans()",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:15:54Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/freeDiameter/freeDiameter/security/advisories/GHSA-fcmv-wxqc-vf29",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-104878",
-        "title": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-11T23:29:09Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104878",
+        "url": "https://github.com/GitoxideLabs/gitoxide/security/advisories/GHSA-4c7q-gfc8-47vh",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -870,17 +840,7 @@
         "date": "2026-12-11T18:09:45Z",
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
         "discussion_url": "https://news.ycombinator.com/item?id=50856761",
-        "score": 445,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50852885",
-        "title": "HashiCorp hasn't updated about the breach since 44 hours",
-        "summary": "",
-        "date": "2026-12-11T13:44:03Z",
-        "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-        "discussion_url": "https://news.ycombinator.com/item?id=50852885",
-        "score": 362,
+        "score": 605,
         "source": "Hacker News"
       },
       {
@@ -890,11 +850,43 @@
         "date": "2026-12-11T13:13:34Z",
         "url": "https://cryptography-letter.ai",
         "discussion_url": "https://news.ycombinator.com/item?id=50852427",
-        "score": 323,
+        "score": 484,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+        "date": "2026-12-12T11:48:35Z",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+        "date": "2026-12-12T10:53:27Z",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+        "date": "2026-12-12T10:10:06Z",
+        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+        "date": "2026-12-12T09:44:28Z",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
         "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -926,41 +918,17 @@
         "date": "2026-12-11T12:00:03Z",
         "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-        "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-        "date": "2026-12-11T09:19:37Z",
-        "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-        "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-        "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-        "date": "2026-12-11T08:13:21Z",
-        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-        "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-        "date": "2026-12-11T07:19:57Z",
-        "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-        "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-        "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
-        "date": "2026-12-11T07:06:30Z",
-        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+        "date": "2026-12-12T14:10:19Z",
+        "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
         "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -1015,14 +983,6 @@
         "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
         "date": "2026-12-11T15:01:11Z",
         "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-        "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-        "date": "2026-12-11T10:58:58Z",
-        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
         "source": "BleepingComputer"
       }
     ],
