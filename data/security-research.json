@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-13T06:04:27Z",
+  "generated_at": "2026-12-13T22:10:31Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-13T22:10:31Z",
       "ok": true
     },
     "arxiv": {
@@ -70,123 +70,113 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-111176",
-        "title": "Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T04:59:26Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176",
+        "id": "CVE-2026-127925",
+        "title": "Rhacs-operator: rhacs-operator securedcluster/sensor cluster-wide privilege escalation through olm role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T21:07:58Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://access.redhat.com/errata/RHSA-2026:113879",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-130644",
-        "title": "Ansible-core: ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:56:34Z",
+        "id": "CVE-2026-151096",
+        "title": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 OS Command Injection via Voicemail CRLF",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:54:50Z",
         "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:111512",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151096",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "id": "CVE-2026-151097",
+        "title": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 Missing Authorization in DID Destination Context Enables Dialplan Injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:54:49Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151097",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-146431",
+        "title": "CVE-2026-146431",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T20:05:49Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://matt.ucc.asn.au/dropbear/CHANGES",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150746",
+        "title": "itsourcecode Laundry Management System manage_inv.php sql injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T05:22:21Z",
+        "date": "2026-12-13T19:15:16Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150746",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "id": "CVE-2026-150745",
+        "title": "hua1995116 webchat JWT Authentication jwt.js hard-coded key",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T05:22:19Z",
+        "date": "2026-12-13T19:00:23Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150745",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150618",
-        "title": "Jinher OA WorkFlat RssModulesMoreList.aspx sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T04:30:26Z",
+        "id": "CVE-2026-147720",
+        "title": "Error Log Viewer by BestWebSoft < = 1.1.8 - Unauthenticated Stored Cross-Site Scripting via PHP Error Log Content",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:41:11Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150618",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147720",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150616",
-        "title": "Orange View Limited DualSafe Password Manager & Digital Vault Extension postMessage-based bridge confirmhandle.js origin validation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T04:00:21Z",
+        "id": "CVE-2026-137118",
+        "title": "Easy SwipeBox < = 1.1.2 - Unauthenticated Stored Cross-Site Scripting via Comment Link 'href' Attribute",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:40:45Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150616",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137118",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151042",
-        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via dctdnoiz Filter Border Copy",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:47:27Z",
+        "id": "CVE-2026-149866",
+        "title": "Custom Checkout Fields for WooCommerce < = 1.9.7 - Unauthenticated Stored Cross-Site Scripting via Custom Checkout Field",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:40:32Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151042",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149866",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151041",
-        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via dctdnoiz Filter Narrow Video",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:47:23Z",
+        "id": "CVE-2026-144398",
+        "title": "워드프레스 결제 심플페이 < = 5.7.3 - Unauthenticated Stored Cross-Site Scripting via 'refund_bank_account' Parameter",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:39:53Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151041",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144398",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151040",
-        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via headphone Filter Multichannel HRIR",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:47:20Z",
+        "id": "CVE-2026-148655",
+        "title": "WordPress Custom Payment Gateways for WooCommerce plugin < 2.3.0 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T18:39:01Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151040",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-151036",
-        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via waveform Filter Graticule Labels",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:47:06Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151036",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-151035",
-        "title": "FFmpeg through 9.1 Invalid Free via removelogo Filter Mask Conversion Failure",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:47:01Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151035",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-151034",
-        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via showvolume Filter Vertical Labels",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T01:46:59Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151034",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148655",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -794,27 +784,55 @@
     ],
     "hacker_news": [
       {
-        "id": "50867211",
-        "title": "Critical security update in Home Assistant 2026.12.2",
+        "id": "50875702",
+        "title": "Apple's password reset was offline with error 503",
         "summary": "",
-        "date": "2026-12-12T17:04:55Z",
-        "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50867211",
-        "score": 206,
+        "date": "2026-12-13T12:37:27Z",
+        "url": "https://iforgot.apple.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50875702",
+        "score": 354,
         "source": "Hacker News"
       },
       {
-        "id": "50872453",
-        "title": "PGPony: Real PGP encryption, in your pocket",
+        "id": "50869724",
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
         "summary": "",
-        "date": "2026-12-13T03:06:42Z",
-        "url": "https://pgpony.app/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50872453",
-        "score": 7,
+        "date": "2026-12-12T21:18:38Z",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+        "score": 234,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50880412",
+        "title": "Global Azure Outage",
+        "summary": "",
+        "date": "2026-12-13T19:57:19Z",
+        "url": "https://azure.status.microsoft/en-us/status",
+        "discussion_url": "https://news.ycombinator.com/item?id=50880412",
+        "score": 79,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50810823",
+        "title": "TldrTLS: TLS in Plain English",
+        "summary": "",
+        "date": "2026-12-08T16:54:49Z",
+        "url": "https://tldrtls.com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50810823",
+        "score": 9,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+        "date": "2026-12-13T06:14:43Z",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
         "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -870,17 +888,17 @@
         "date": "2026-12-11T12:40:00Z",
         "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-        "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-        "date": "2026-12-11T12:00:03Z",
-        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+        "date": "2026-12-13T15:26:13Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
         "title": "EVE Online data breach exposes players' real-world identities",
@@ -935,14 +953,6 @@
         "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
         "date": "2026-12-11T17:48:35Z",
         "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-        "title": "FL Studio tells users 'please update' to fix code execution flaw",
-        "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-        "date": "2026-12-11T17:30:58Z",
-        "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
         "source": "BleepingComputer"
       }
     ],
