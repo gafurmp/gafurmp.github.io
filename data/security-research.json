@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12T15:02:40Z",
+  "generated_at": "2026-12-13T06:04:27Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-12T15:02:40Z",
+      "fetched_at": "2026-12-13T06:04:27Z",
       "ok": true
     }
   },
@@ -70,163 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-150649",
-        "title": "Letta through 0.16.8 Default PostgreSQL Superuser Credentials Exposed via compose.yaml",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:44Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150674",
-        "title": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 Account Takeover via emailOTP",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:16Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/better-auth/better-auth/security/advisories/GHSA-2f9c-7xj7-gh55",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150675",
-        "title": "Better Auth Electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 2FA Bypass",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:15Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/better-auth/better-auth/security/advisories/GHSA-9p5w-h4pr-fcrc",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150669",
-        "title": "Nezha Dashboard 2.1.0 before 2.6.0 Incorrect Authorization via Cron Create and Update",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:22Z",
+        "id": "CVE-2026-111176",
+        "title": "Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T04:59:26Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111176",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150650",
-        "title": "openIMIS before 26.10.2 and 1.8.1 Path Traversal via reportbro/preview key Parameter",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:43Z",
+        "id": "CVE-2026-130644",
+        "title": "Ansible-core: ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:56:34Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150650",
+        "score": 8.1,
+        "url": "https://access.redhat.com/errata/RHSA-2026:111512",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150652",
-        "title": "league/commonmark 0.6.0 before 2.9.1 ReDoS via FencedCodeStartParser Backtick Pattern",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:41Z",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T05:22:21Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/thephpleague/commonmark/security/advisories/GHSA-j8pm-gj4c-rq4x",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150653",
-        "title": "League CommonMark 2.6.0 before 2.9.1 DoS via Delimiter Processor Cache Keys",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:40Z",
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T05:22:19Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/thephpleague/commonmark/security/advisories/GHSA-j8pm-gj4c-rq4x",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150671",
-        "title": "Nezha Dashboard before 2.6.0 Memory Exhaustion via NAT Request Buffering",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:20Z",
+        "id": "CVE-2026-150618",
+        "title": "Jinher OA WorkFlat RssModulesMoreList.aspx sql injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T04:30:26Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150618",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150677",
-        "title": "PdfPig through 0.1.16 Uncontrolled Recursion via GetOptionalContentsRecursively",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:13Z",
+        "id": "CVE-2026-150616",
+        "title": "Orange View Limited DualSafe Password Manager & Digital Vault Extension postMessage-based bridge confirmhandle.js origin validation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T04:00:21Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150677",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150616",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150663",
-        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 Code Execution via JsonConverter.json2object",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:29Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150664",
-        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 Insecure Deserialization RCE via load_layout_state",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:27Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150665",
-        "title": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 RCE via ioxml eval",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:26Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150666",
-        "title": "OpenEMR 7.0.1 before 8.4.0 OneTimeAuth Token Replay via service_auth",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:25Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://github.com/openemr/openemr/security/advisories/GHSA-xg3m-9pfq-c8r6",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150654",
-        "title": "WWBN AVideo through 29.14.0 Missing Authorization in NGINX /live HLS Origin",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:39Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-7h6j-2gh9-h9rw",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150670",
-        "title": "Nezha Dashboard before 2.6.0 CSRF via OAuth2 Account Binding Callback",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:21Z",
-        "severity": "HIGH",
-        "score": 7.6,
-        "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-63mg-cxm4-98q3",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150678",
-        "title": "Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths",
+        "id": "CVE-2026-151042",
+        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via dctdnoiz Filter Border Copy",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-12T14:16:12Z",
+        "date": "2026-12-13T01:47:27Z",
         "severity": "HIGH",
         "score": 7.3,
-        "url": "https://github.com/GitoxideLabs/gitoxide/security/advisories/GHSA-4c7q-gfc8-47vh",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151042",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151041",
+        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via dctdnoiz Filter Narrow Video",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:47:23Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151041",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151040",
+        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via headphone Filter Multichannel HRIR",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:47:20Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151040",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151036",
+        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via waveform Filter Graticule Labels",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:47:06Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151036",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151035",
+        "title": "FFmpeg through 9.1 Invalid Free via removelogo Filter Mask Conversion Failure",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:47:01Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151035",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151034",
+        "title": "FFmpeg through 9.1 Heap Out-of-Bounds Write via showvolume Filter Vertical Labels",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-13T01:46:59Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151034",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -834,23 +794,23 @@
     ],
     "hacker_news": [
       {
-        "id": "50856761",
-        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+        "id": "50867211",
+        "title": "Critical security update in Home Assistant 2026.12.2",
         "summary": "",
-        "date": "2026-12-11T18:09:45Z",
-        "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50856761",
-        "score": 605,
+        "date": "2026-12-12T17:04:55Z",
+        "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+        "score": 206,
         "source": "Hacker News"
       },
       {
-        "id": "50852427",
-        "title": "A Statement from Cryptography Researchers",
+        "id": "50872453",
+        "title": "PGPony: Real PGP encryption, in your pocket",
         "summary": "",
-        "date": "2026-12-11T13:13:34Z",
-        "url": "https://cryptography-letter.ai",
-        "discussion_url": "https://news.ycombinator.com/item?id=50852427",
-        "score": 484,
+        "date": "2026-12-13T03:06:42Z",
+        "url": "https://pgpony.app/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50872453",
+        "score": 7,
         "source": "Hacker News"
       }
     ],
@@ -922,6 +882,22 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+        "date": "2026-12-12T17:50:56Z",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+        "date": "2026-12-12T15:16:54Z",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
         "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
         "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
@@ -967,22 +943,6 @@
         "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
         "date": "2026-12-11T17:30:58Z",
         "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-        "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-        "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-        "date": "2026-12-11T17:09:20Z",
-        "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-        "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-        "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-        "date": "2026-12-11T15:01:11Z",
-        "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
         "source": "BleepingComputer"
       }
     ],
