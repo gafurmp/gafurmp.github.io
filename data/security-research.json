@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-13T22:10:31Z",
+  "generated_at": "2026-12-14T14:50:21Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-13T22:10:31Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-13T06:04:27Z",
+      "fetched_at": "2026-12-14T14:50:21Z",
       "ok": true
     }
   },
@@ -70,113 +70,213 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-127925",
-        "title": "Rhacs-operator: rhacs-operator securedcluster/sensor cluster-wide privilege escalation through olm role aggregation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T21:07:58Z",
+        "id": "CVE-2026-130526",
+        "title": "ColdFusion | Improper Restriction of XML External Entity Reference ('XXE') (CWE-611)",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:38:14Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://access.redhat.com/errata/RHSA-2026:113879",
+        "score": 10.0,
+        "url": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151096",
-        "title": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 OS Command Injection via Voicemail CRLF",
+        "id": "CVE-2026-118285",
+        "title": "Azure Machine Learning Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:40:40Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118285",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-141110",
+        "title": "An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:32:20Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125943",
+        "title": "Valkey: Heap buffer overflow in the script debugger's print command after failed eval",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:54:50Z",
+        "date": "2026-12-14T14:41:36Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151096",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125943",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151097",
-        "title": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 Missing Authorization in DID Destination Context Enables Dialplan Injection",
+        "id": "CVE-2026-125941",
+        "title": "Valkey: Heap buffer overflow in the argument splitter on tokens over 4 GiB, reachable through FUNCTION RESTORE",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:54:49Z",
+        "date": "2026-12-14T14:41:36Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151097",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125941",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146431",
-        "title": "CVE-2026-146431",
+        "id": "CVE-2026-125940",
+        "title": "Valkey: Use-after-free via RESTORE of a hash with a duplicate expired field",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:41:35Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125940",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125939",
+        "title": "Valkey: Use-after-free of a freed client connection in the script debugger",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:41:34Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125939",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151497",
+        "title": "WWBN AVideo before 29.10.0 Improper Authentication via verifyToken.json.php Restreamer",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:22:13Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-m85x-4fv7-xcwp",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-123979",
+        "title": "HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T20:05:49Z",
+        "date": "2026-12-14T14:39:08Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://matt.ucc.asn.au/dropbear/CHANGES",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123979",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150746",
-        "title": "itsourcecode Laundry Management System manage_inv.php sql injection",
+        "id": "CVE-2026-151499",
+        "title": "Parse Server before 9.12.0-alpha.7 Denial of Service via Many-Key Object Writes",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:22:11Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/parse-community/parse-server/security/advisories/GHSA-624f-w3fx-xh48",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125944",
+        "title": "Valkey: Sentinel hello message discloses the primary's password and redirects monitoring to an attacker address",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:41:38Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125944",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-85997",
+        "title": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:39:56Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85997",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-62678",
+        "title": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:36:52Z",
+        "severity": "HIGH",
+        "score": 7.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62678",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125946",
+        "title": "Valkey: Integer overflow in the HSETEX field count leaks memory and corrupts the propagation vector",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:41:39Z",
+        "severity": "HIGH",
+        "score": 7.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125946",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-21611",
+        "title": "CVE-2026-21611",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:36:25Z",
+        "severity": "HIGH",
+        "score": 7.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21611",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125945",
+        "title": "Valkey: Sentinel configuration injection through a newline in the hello hostname",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T19:15:16Z",
+        "date": "2026-12-14T14:41:38Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150746",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125945",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150745",
-        "title": "hua1995116 webchat JWT Authentication jwt.js hard-coded key",
+        "id": "CVE-2026-84300",
+        "title": "FreeUnit: WebSocket frame handling: out-of-bounds read and cross-frame data disclosure",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T19:00:23Z",
+        "date": "2026-12-14T14:41:19Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150745",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84300",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-147720",
-        "title": "Error Log Viewer by BestWebSoft < = 1.1.8 - Unauthenticated Stored Cross-Site Scripting via PHP Error Log Content",
+        "id": "CVE-2026-142386",
+        "title": "CVE-2026-142386",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:35:54Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125947",
+        "title": "Valkey: Use-after-free of the running Lua state when a function calls CLUSTER REPLICATE NO ONE",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:41:11Z",
+        "date": "2026-12-14T14:41:40Z",
         "severity": "HIGH",
         "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147720",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125947",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-137118",
-        "title": "Easy SwipeBox < = 1.1.2 - Unauthenticated Stored Cross-Site Scripting via Comment Link 'href' Attribute",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:40:45Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137118",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-149866",
-        "title": "Custom Checkout Fields for WooCommerce < = 1.9.7 - Unauthenticated Stored Cross-Site Scripting via Custom Checkout Field",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:40:32Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149866",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144398",
-        "title": "워드프레스 결제 심플페이 < = 5.7.3 - Unauthenticated Stored Cross-Site Scripting via 'refund_bank_account' Parameter",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:39:53Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144398",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-148655",
-        "title": "WordPress Custom Payment Gateways for WooCommerce plugin < 2.3.0 - Cross Site Scripting (XSS) vulnerability",
+        "id": "CVE-2026-151496",
+        "title": "WWBN AVideo before 29.10.0 CSRF via plugin/API/kill.ffmpeg.json.php",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-13T18:39:01Z",
+        "date": "2026-12-14T14:22:14Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148655",
+        "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-f9pg-xxfp-ffvp",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-68621",
+        "title": "CVE-2026-68621",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-14T14:39:32Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68621",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -784,113 +884,143 @@
     ],
     "hacker_news": [
       {
-        "id": "50875702",
-        "title": "Apple's password reset was offline with error 503",
-        "summary": "",
-        "date": "2026-12-13T12:37:27Z",
-        "url": "https://iforgot.apple.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50875702",
-        "score": 354,
-        "source": "Hacker News"
-      },
-      {
         "id": "50869724",
         "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
         "summary": "",
         "date": "2026-12-12T21:18:38Z",
         "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
         "discussion_url": "https://news.ycombinator.com/item?id=50869724",
-        "score": 234,
+        "score": 671,
         "source": "Hacker News"
       },
       {
-        "id": "50880412",
-        "title": "Global Azure Outage",
+        "id": "50883369",
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
         "summary": "",
-        "date": "2026-12-13T19:57:19Z",
-        "url": "https://azure.status.microsoft/en-us/status",
-        "discussion_url": "https://news.ycombinator.com/item?id=50880412",
-        "score": 79,
+        "date": "2026-12-14T00:31:21Z",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "discussion_url": "https://news.ycombinator.com/item?id=50883369",
+        "score": 313,
         "source": "Hacker News"
       },
       {
-        "id": "50810823",
-        "title": "TldrTLS: TLS in Plain English",
+        "id": "50843049",
+        "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
         "summary": "",
-        "date": "2026-12-08T16:54:49Z",
-        "url": "https://tldrtls.com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50810823",
-        "score": 9,
+        "date": "2026-12-10T19:32:50Z",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "discussion_url": "https://news.ycombinator.com/item?id=50843049",
+        "score": 81,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
       {
-        "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-        "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-        "date": "2026-12-13T06:14:43Z",
-        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "id": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+        "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+        "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+        "date": "2026-12-14T13:16:33Z",
+        "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-        "date": "2026-12-12T11:48:35Z",
-        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "id": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+        "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+        "date": "2026-12-14T13:16:08Z",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-        "date": "2026-12-12T10:53:27Z",
-        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "id": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+        "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+        "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+        "date": "2026-12-14T11:40:03Z",
+        "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-        "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-        "date": "2026-12-12T10:10:06Z",
-        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "id": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+        "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+        "date": "2026-12-14T10:59:08Z",
+        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-        "date": "2026-12-12T09:44:28Z",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "id": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+        "date": "2026-12-14T10:03:00Z",
+        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-        "date": "2026-12-11T16:41:37Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "id": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+        "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+        "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+        "date": "2026-12-14T09:28:23Z",
+        "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-        "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-        "date": "2026-12-11T13:37:18Z",
-        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "id": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+        "date": "2026-12-14T07:57:25Z",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-        "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-        "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-        "date": "2026-12-11T12:40:00Z",
-        "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+        "id": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+        "date": "2026-12-14T07:48:35Z",
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
         "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+        "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+        "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+        "date": "2026-12-14T14:04:56Z",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+        "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+        "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+        "date": "2026-12-14T12:53:26Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+        "title": "Microsoft says December security updates may fail on some PCs",
+        "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+        "date": "2026-12-14T11:46:23Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+        "title": "Deloitte discloses data breach affecting employee payroll info",
+        "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+        "date": "2026-12-14T10:40:07Z",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+        "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+        "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+        "date": "2026-12-14T08:44:29Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
         "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -914,49 +1044,89 @@
         "date": "2026-12-12T15:16:54Z",
         "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
         "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-        "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-        "date": "2026-12-12T14:10:19Z",
-        "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-        "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-        "date": "2026-12-11T20:16:48Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-        "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-        "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-        "date": "2026-12-11T19:28:28Z",
-        "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-        "title": "Czech government shuts down IT systems to contain cyberattack",
-        "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-        "date": "2026-12-11T18:20:25Z",
-        "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-        "title": "Unpatched critical orjson Python library flaws allow code execution",
-        "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-        "date": "2026-12-11T17:48:35Z",
-        "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-        "source": "BleepingComputer"
       }
     ],
     "cryptography_papers": [
+      {
+        "id": "2612.19030v1",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and…",
+        "date": "2026-12-11T18:59:06Z",
+        "url": "https://arxiv.org/abs/2612.19030v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18866v1",
+        "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+        "summary": "Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond prescribed boundaries can be effectively contained. We show that in an LLM escape scenario this defense can break down without breaching sandbox permissions, using cryptographic encryption or statistical steganography…",
+        "date": "2026-12-11T17:18:31Z",
+        "url": "https://arxiv.org/abs/2612.18866v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18453v1",
+        "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+        "summary": "VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against \"harvest now, decrypt later\", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or…",
+        "date": "2026-12-11T12:51:53Z",
+        "url": "https://arxiv.org/abs/2612.18453v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18307v1",
+        "title": "Harvesting Private Keys at Internet Scale: A Ten Billion Signature Study of Weak Nonces in Digital Signatures",
+        "summary": "Commonly deployed elliptic curve signature schemes require a unique per-signature ephemeral secret, called a nonce, that must remain unpredictable to an attacker. Revealing or reusing a nonce directly exposes the private key, while partially predictable nonces or nonces with fixed bits can enable key recovery from only a few signatures. Standards warn of these dangers and prescribe randomness, deterministic generation from secret values, or a combination of both---but the mathematical constructions do not prevent…",
+        "date": "2026-12-11T10:37:30Z",
+        "url": "https://arxiv.org/abs/2612.18307v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18289v1",
+        "title": "Behind the Façade: Towards Automated Fingerprinting and Identification of TLS Server Libraries",
+        "summary": "Transport Layer Security (TLS) is the predominant protocol for ensuring the security of Internet communications. While numerous vulnerabilities are associated with the protocol, the majority of issues is caused by flaws in the implementation of TLS libraries. However, due to the unknown distribution of TLS libraries across the Internet, estimating the number of affected servers is challenging. Existing research in the area of TLS fingerprinting is directed towards application fingerprinting which provides little…",
+        "date": "2026-12-11T10:29:46Z",
+        "url": "https://arxiv.org/abs/2612.18289v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18282v1",
+        "title": "Version, fragment or shared content? Approximate matching tools judged against five forensic ground truths",
+        "summary": "Approximate matching tools are usually ranked as if similarity were a single notion. An examiner asks different questions: is this file a version of that one, does this fragment come from that file, do these documents share content? We measured eleven implementations and configurations of ssdeep, TLSH, sdhash, mrsh-v2, LZJD and FbHash-E on 4,680 originals drawn from govdocs1 and NapierOne, 205,465 generated versions and 1,113,357 pairs, judged by five ground truths: same lineage, direct descent, byte containment…",
+        "date": "2026-12-11T10:22:37Z",
+        "url": "https://arxiv.org/abs/2612.18282v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18194v1",
+        "title": "CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs",
+        "summary": "Applications built using fully homomorphic encryption (FHE) schemes present several challenges for developers attempting to understand their execution. Traditional profiling tools identify where execution time is spent, but generally do not capture semantic properties relevant to the correctness and efficiency of encrypted programs. Examples include whether multiple rotations operate on the same ciphertext, whether generated evaluation keys are subsequently used, and how much of the configured…",
+        "date": "2026-12-11T09:12:37Z",
+        "url": "https://arxiv.org/abs/2612.18194v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.18118v1",
+        "title": "PQ-DNS over QUIC: An Empirical Analysis",
+        "summary": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we…",
+        "date": "2026-12-11T08:00:20Z",
+        "url": "https://arxiv.org/abs/2612.18118v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.17936v1",
+        "title": "Rethinking Secure Patient Discovery: Matching Federation with Fine-Grained Consent",
+        "summary": "Electronic Health Records (EHRs) drive clinical care and medical research, yet hospitals, clinics, and research institutions routinely pool their records into central registries operated by a single party. Such centralization enlarges the attack surface, concentrates trust in the operator, and offers limited protection against misbehavior. Decentralized alternatives mitigate these risks but lack dynamic, fine-grained consent, and their multi-party protocols resist adaptation to this need. We present FeCaD, a…",
+        "date": "2026-12-11T03:48:12Z",
+        "url": "https://arxiv.org/abs/2612.17936v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.17780v1",
+        "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
+        "summary": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive. But where does that expense actually fall, on cryptographic computation, on baseline network latency, or on carrying the enlarged material across a constrained…",
+        "date": "2026-12-10T23:34:14Z",
+        "url": "https://arxiv.org/abs/2612.17780v1",
+        "source": "arXiv · cs.CR"
+      },
       {
         "id": "2612.17175v1",
         "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
@@ -1022,11 +1192,27 @@
         "source": "arXiv · cs.CR"
       },
       {
+        "id": "2612.17509v1",
+        "title": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+        "summary": "Certificate Transparency (CT) logs record every publicly trusted TLS certificate at issuance, exposing phishing infrastructure before reactive blocklists converge. Exploiting this surface requires classifiers whose measured accuracy reflects phishing signal rather than corpus assembly, yet standard evaluation corpora pair URL-derived phishing feeds with bare benign top-lists, letting string length, entropy, and top-level-domain (TLD) mix separate the classes before any semantics are involved. We present a…",
+        "date": "2026-12-10T10:54:33Z",
+        "url": "https://arxiv.org/abs/2612.17509v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
         "id": "2612.16294v1",
         "title": "Efficient Three-Party Function Secret Sharing for Secure Transformer Inference",
         "summary": "Deploying Large Language Models (LLMs) in regulated domains requires secure inference protocols to prevent the leakage of sensitive prompts and proprietary weights. However, the cryptographic overhead remains prohibitive at the Transformer scale. While Function Secret Sharing (FSS) reduces online costs in two-party computation (2PC), scaling it to three-party computation (3PC) faces structural bottlenecks. Existing constructions duplicate tree states, lack native Distributed Comparison Functions (DCF) and require…",
         "date": "2026-12-10T07:53:34Z",
         "url": "https://arxiv.org/abs/2612.16294v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.17500v1",
+        "title": "Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin",
+        "summary": "Quantum computers capable of breaking elliptic-curve signatures of Bitcoin are often viewed as a major security threat. However, cryptographic capability does not necessarily translate into economic incentives to attack. This paper develops an economic model of quantum on-spend attacks to examine how computation costs, transaction values, and network confirmation delays shape attack profitability. We demonstrate that, even when the Bitcoin supply is treated as the potential prize, the profitability window on an…",
+        "date": "2026-12-10T03:29:31Z",
+        "url": "https://arxiv.org/abs/2612.17500v1",
         "source": "arXiv · cs.CR"
       },
       {
@@ -1052,57 +1238,17 @@
         "date": "2026-12-09T18:57:30Z",
         "url": "https://arxiv.org/abs/2612.15483v1",
         "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14882v1",
-        "title": "Security of Key Distribution Systems Cloaked by Quantum Noise",
-        "summary": "This paper discusses fundamental differences between security key distribution systems using mesoscopic states of light as signal carriers and its digital counterpart, in which digital noise is added to the signals, intending to mimic the quantum noise in the light carrier of the optical system. Statistical cryptanalysis of the Digital Key Distribution System Cloaked by Quantum Noise is described and contrasted with the optical system.",
-        "date": "2026-12-09T12:24:40Z",
-        "url": "https://arxiv.org/abs/2612.14882v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14665v1",
-        "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
-        "summary": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Four domain-specific dialects preserve cryptographic semantics across algorithm expansion, module-lattice sampling, polynomial arithmetic, and SHA-3 computation.…",
-        "date": "2026-12-09T09:48:58Z",
-        "url": "https://arxiv.org/abs/2612.14665v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14634v1",
-        "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
-        "summary": "Race conditions are traditionally viewed as unreliable, stochastic vulnerabilities limited by network jitter and protocol state. In this paper, we demonstrate how race conditions in HTTP/3 and extensible priorities in RFC 9218 can become near-deterministic server-side vulnerabilities. To that end, we introduce two novel attack classes: Temporal Hijacking (TH) and Server-Side Race Orchestration (SSRO), comprising a total of nine variants that achieve timing control via the protocol's internal state, reducing…",
-        "date": "2026-12-09T09:26:50Z",
-        "url": "https://arxiv.org/abs/2612.14634v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14154v1",
-        "title": "Quantum Cryptography without Entanglement",
-        "summary": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs, non-interactive bit commitments, and multiparty computations. However, Haar random states are highly-entangled, and these quantum cryptographic applications require the…",
-        "date": "2026-12-09T01:25:32Z",
-        "url": "https://arxiv.org/abs/2612.14154v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14014v1",
-        "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
-        "summary": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact LLM, an execution and verification engine that makes cross-hardware reproducibility an explicit contract. BitExact decomposes unmodified BFloat16 (BF16) weights…",
-        "date": "2026-12-08T21:51:35Z",
-        "url": "https://arxiv.org/abs/2612.14014v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.14013v1",
-        "title": "Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders",
-        "summary": "This study examines post-quantum cryptography (PQC) awareness, threat perception and anxiety among higher education IT and cybersecurity leaders, whose understanding shapes institutional preparation for quantum cybersecurity risks. Semi-structured interviews with 13 leaders at US colleges and universities, conducted in Summer 2026, were analyzed using inductive thematic analysis. A ten-item state anxiety measure adapted from the State-Trait Anxiety Inventory was summarized descriptively. Knowledge of PQC was…",
-        "date": "2026-12-08T21:47:22Z",
-        "url": "https://arxiv.org/abs/2612.14013v1",
-        "source": "arXiv · cs.CR"
       }
     ],
     "rss_2": [
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+        "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+        "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly…",
+        "date": "2026-12-14T14:43:15Z",
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+        "source": "Schneier on Security"
+      },
       {
         "id": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
         "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
@@ -1117,14 +1263,6 @@
         "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our…",
         "date": "2026-12-07T12:03:26Z",
         "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-        "source": "Schneier on Security"
-      },
-      {
-        "id": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-        "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-        "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly…",
-        "date": "2026-12-03T17:10:39Z",
-        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
         "source": "Schneier on Security"
       }
     ]
