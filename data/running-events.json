@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "sources": [
     {
       "name": "AIMS",
@@ -341,6 +341,13 @@
       "source": "AIMS"
     },
     {
+      "name": "Moscow Half Marathon",
+      "date": "2027-04-17",
+      "location": "Moscow, Russia",
+      "registration_url": "https://moscowhalf.runc.run",
+      "source": "AIMS"
+    },
+    {
       "name": "Berlin Läuft S25",
       "date": "2027-04-18",
       "location": "Germany",
@@ -527,13 +534,6 @@
       "date": "2027-05-09",
       "location": "Switzerland",
       "registration_url": "https://www.generaligenevemarathon.com",
-      "source": "AIMS"
-    },
-    {
-      "name": "Moscow Half Marathon",
-      "date": "2027-05-09",
-      "location": "Moscow, Russia",
-      "registration_url": "https://moscowhalf.runc.run",
       "source": "AIMS"
     },
     {
@@ -768,6 +768,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "White Nights Marathon",
+      "date": "2027-07-10",
+      "location": "Russia",
+      "registration_url": "https://wnmarathon.runc.run",
+      "source": "AIMS"
+    },
+    {
       "name": "Adidas Runners City-Night",
       "date": "2027-07-31",
       "location": "Berlin, Berlin",
@@ -794,6 +801,13 @@
       "location": "Monschau, Monschau",
       "registration_url": "https://germanroadraces.de/event/monschau-marathon-3/",
       "source": "German Road Races"
+    },
+    {
+      "name": "SPB Half Marathon. The Northern Capital",
+      "date": "2027-08-08",
+      "location": "St Petersburg, Russia",
+      "registration_url": "https://spbhalf.runc.run",
+      "source": "AIMS"
     },
     {
       "name": "Paavo Nurmi Marathon, Half and 10k",
@@ -950,6 +964,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "Vilnius Marathon",
+      "date": "2027-09-12",
+      "location": "Lithuania",
+      "registration_url": "https://www.vilniusmarathon.lt",
+      "source": "AIMS"
+    },
+    {
       "name": "Volksbank-Münster-Marathon",
       "date": "2027-09-12",
       "location": "Münster, Münster",
@@ -996,6 +1017,13 @@
       "date": "2027-09-25",
       "location": "Vladivostok, Russia",
       "registration_url": "https://galaxymarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Moscow Marathon",
+      "date": "2027-09-25",
+      "location": "Russia",
+      "registration_url": "https://moscowmarathon.runc.run",
       "source": "AIMS"
     },
     {
@@ -1062,6 +1090,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "Silesia Marathon",
+      "date": "2027-10-03",
+      "location": "Poland",
+      "registration_url": "https://www.silesiamarathon.pl/en/",
+      "source": "AIMS"
+    },
+    {
       "name": "42nd SPAR Budapest Marathon",
       "date": "2027-10-09",
       "location": "Hungary",
@@ -1069,10 +1104,24 @@
       "source": "AIMS"
     },
     {
+      "name": "ASML Marathon Eindhoven",
+      "date": "2027-10-09",
+      "location": "Netherlands",
+      "registration_url": "https://www.asmlmarathoneindhoven.nl",
+      "source": "AIMS"
+    },
+    {
       "name": "EDP Lisbon Marathon",
       "date": "2027-10-09",
       "location": "Portugal",
       "registration_url": "https://www.maratonaclubedeportugal.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Wizz Air Sofia Marathon",
+      "date": "2027-10-09",
+      "location": "Sofia, Bulgaria",
+      "registration_url": "https://sofiamarathon.bg/en/",
       "source": "AIMS"
     },
     {
@@ -1174,6 +1223,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "26th LOTTO Poznań Marathon",
+      "date": "2027-10-24",
+      "location": "Poland",
+      "registration_url": "https://www.marathon.poznan.pl",
+      "source": "AIMS"
+    },
+    {
       "name": "Lausanne Marathon",
       "date": "2027-10-24",
       "location": "Switzerland",
@@ -1244,6 +1300,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "EDP Porto Marathon",
+      "date": "2027-11-07",
+      "location": "Portugal",
+      "registration_url": "https://www.maratonadoporto.com",
+      "source": "AIMS"
+    },
+    {
       "name": "French Riviera Marathon Nice-Cannes",
       "date": "2027-11-07",
       "location": "France",
@@ -1262,6 +1325,27 @@
       "date": "2027-11-21",
       "location": "Greece",
       "registration_url": "https://olympicdayrun.gr",
+      "source": "AIMS"
+    },
+    {
+      "name": "Radisson Hotels Larnaka Marathon",
+      "date": "2027-11-21",
+      "location": "Nicosia, Cyprus",
+      "registration_url": "https://www.larnakamarathon.com",
+      "source": "AIMS"
+    },
+    {
+      "name": "Verona Run Marathon",
+      "date": "2027-11-21",
+      "location": "Verona, Italy",
+      "registration_url": "https://www.veronarunmarathon.it/?lang=en",
+      "source": "AIMS"
+    },
+    {
+      "name": "Estra Firenze Marathon",
+      "date": "2027-11-28",
+      "location": "Italy",
+      "registration_url": "https://www.firenzemarathon.it",
       "source": "AIMS"
     },
     {
