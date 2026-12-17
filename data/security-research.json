@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-17T00:35:02Z",
+  "generated_at": "2026-12-17T06:31:13Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-17T00:35:02Z",
+      "fetched_at": "2026-12-17T06:31:13Z",
       "ok": true
     },
     "arxiv": {
@@ -70,90 +70,220 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-141957",
-        "title": "Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0-1.7.11",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:08:49Z",
+        "id": "CVE-2026-145679",
+        "title": "PgBouncer authentication bypass for replication connections with LDAP HBA rules",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:08Z",
         "severity": "CRITICAL",
-        "score": 9.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141957",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145679",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146805",
-        "title": "Joomla Extension - tzportfolio.com - Unauthenticated SQL injection in portfolio view in TZ Portfolio+ extension 2.2.5-2.7.3",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T22:30:28Z",
+        "id": "CVE-2026-145680",
+        "title": "PgBouncer SCRAM authentication accepts empty password",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:07Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146805",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145680",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149334",
-        "title": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9",
+        "id": "CVE-2026-153107",
+        "title": "CVE-2026-153107",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:03Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153107",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153271",
+        "title": "CVE-2026-153271",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:03Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153271",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153153",
+        "title": "CVE-2026-153153",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:01Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153153",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153255",
+        "title": "CVE-2026-153255",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:56Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153255",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153228",
+        "title": "CVE-2026-153228",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:55Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153228",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153105",
+        "title": "CVE-2026-153105",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:53Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153105",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153279",
+        "title": "CVE-2026-153279",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:50Z",
+        "severity": "CRITICAL",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153279",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151754",
+        "title": "Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:18:05Z",
+        "date": "2026-12-17T04:59:10Z",
         "severity": "CRITICAL",
         "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149334",
+        "url": "https://trust.barracuda.com/security/cve-2026-151754",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149330",
-        "title": "Joomla Extension - vi-solutions - Unauthenticated SQL injection in reload task through input placeholders in Visforms extension 1.0.0-5.6.6, 6.0.0-6.2.3, 6.3.0-6.3.0",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:07:55Z",
+        "id": "CVE-2026-154844",
+        "title": "CVE-2026-154844",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T05:23:44Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149330",
+        "score": 9.0,
+        "url": "https://security.openstack.org/ossa/OSSA-2026-059.html",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149327",
-        "title": "Joomla Extension - hikashop.com - Payment notification bypass through debug output in CardSave payment plugin in HikaShop extension < 6.8.5",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T22:29:57Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://www.hikashop.com/blog/hikashop-6-8-5",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-149331",
-        "title": "Joomla Extension - joomboost.com - Unauthenticated access to import and mail tasks in JoomCRM extension 1.0.0-6.4.9",
+        "id": "CVE-2026-145682",
+        "title": "PgBouncer client queries can run as auth_user",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:14:04Z",
+        "date": "2026-12-17T04:59:06Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149331",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145682",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149339",
-        "title": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:19:41Z",
+        "id": "CVE-2026-153103",
+        "title": "CVE-2026-153103",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:55Z",
         "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149339",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153103",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-141968",
-        "title": "Joomla Extension - astroidframe.work - Privileged stored XSS in article type fields in Astroid Template Framework extension 2.0.0-3.6.2",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:11:26Z",
+        "id": "CVE-2026-153104",
+        "title": "CVE-2026-153104",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:54Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141968",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153104",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153251",
+        "title": "CVE-2026-153251",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:57Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153251",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153116",
+        "title": "CVE-2026-153116",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:52Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153116",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153123",
+        "title": "CVE-2026-153123",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:51Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153123",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125645",
+        "title": "Authentication Bypass via Reverse DNS Spoofing in MOVEit Transfer",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:49Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153165",
+        "title": "CVE-2026-153165",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:04Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153165",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153159",
+        "title": "CVE-2026-153159",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:58Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153159",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-154641",
+        "title": "halo-dev halo Theme Preview path traversal",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T05:30:15Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154641",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:24:00Z",
+        "date": "2026-12-17T05:22:10Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -163,30 +293,70 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:23:58Z",
+        "date": "2026-12-17T05:22:08Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149332",
-        "title": "Joomla Extension - joomboost.com - Path traversal and unrestricted file upload in documents in JoomCRM extension 1.0.0-6.4.9",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:22:53Z",
+        "id": "CVE-2026-145705",
+        "title": "Windows HTTP.sys Information Disclosure Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:11Z",
         "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149332",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-141969",
-        "title": "Joomla Extension - phoca.cz - Authorisation bypass through user-controlled key (IDOR) in category view image actions in Phoca Gallery extension 4.0.0-6.1.7",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-16T23:10:30Z",
+        "id": "CVE-2026-153173",
+        "title": "CVE-2026-153173",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:05Z",
         "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://www.phoca.cz/news/1562-phoca-gallery-version-6-1-8-has-been-released",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153173",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-131525",
+        "title": "Cisco Secure Firewall ASA Software and Secure FTD Software Remote Access SSL VPN Authentication Bypass Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:58:59Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131525",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152905",
+        "title": "Incomplete list of approval-required options for trusted commands in Kiro CLI",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:13Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-221-aws/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-149930",
+        "title": "Command injection through alias arguments in AWS CLI on Windows",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:12Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-224-aws/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152995",
+        "title": "Docker Desktop ECI exposes sensitive VM devices",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T04:59:09Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152995",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -794,23 +964,33 @@
     ],
     "hacker_news": [
       {
+        "id": "50906571",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "summary": "",
+        "date": "2026-12-15T16:03:32Z",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+        "score": 2489,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50927980",
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "summary": "",
+        "date": "2026-12-16T23:44:46Z",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "discussion_url": "https://news.ycombinator.com/item?id=50927980",
+        "score": 1068,
+        "source": "Hacker News"
+      },
+      {
         "id": "50923985",
         "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
         "summary": "",
         "date": "2026-12-16T18:45:47Z",
         "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
         "discussion_url": "https://news.ycombinator.com/item?id=50923985",
-        "score": 239,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50924605",
-        "title": "Missouri governor declares state of emergency over escalating cyber threats",
-        "summary": "",
-        "date": "2026-12-16T19:22:42Z",
-        "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-        "discussion_url": "https://news.ycombinator.com/item?id=50924605",
-        "score": 123,
+        "score": 326,
         "source": "Hacker News"
       },
       {
@@ -820,7 +1000,17 @@
         "date": "2026-12-16T19:56:01Z",
         "url": "https://www.php.net/archive/2026.php",
         "discussion_url": "https://news.ycombinator.com/item?id=50925121",
-        "score": 66,
+        "score": 202,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50928992",
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "summary": "",
+        "date": "2026-12-17T01:12:08Z",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "discussion_url": "https://news.ycombinator.com/item?id=50928992",
+        "score": 123,
         "source": "Hacker News"
       },
       {
@@ -830,21 +1020,19 @@
         "date": "2026-12-13T03:06:42Z",
         "url": "https://pgpony.app/",
         "discussion_url": "https://news.ycombinator.com/item?id=50872453",
-        "score": 30,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50927980",
-        "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
-        "summary": "",
-        "date": "2026-12-16T23:44:46Z",
-        "url": "https://news.ycombinator.com/item?id=50927980",
-        "discussion_url": "https://news.ycombinator.com/item?id=50927980",
-        "score": 29,
+        "score": 39,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+        "date": "2026-12-17T05:16:22Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
         "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -900,17 +1088,17 @@
         "date": "2026-12-16T11:46:04Z",
         "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-        "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
-        "date": "2026-12-16T11:24:34Z",
-        "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+        "date": "2026-12-17T01:34:34Z",
+        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
         "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -965,14 +1153,6 @@
         "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
         "date": "2026-12-16T16:46:07Z",
         "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-        "date": "2026-12-16T15:28:51Z",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
         "source": "BleepingComputer"
       }
     ],
