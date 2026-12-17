@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-17T13:42:12Z",
+  "generated_at": "2026-12-17T19:55:42Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-17T13:42:12Z",
+      "fetched_at": "2026-12-17T19:55:42Z",
       "ok": true
     },
     "arxiv": {
@@ -70,127 +70,117 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-155010",
-        "title": "useSend before 1.11.0 Account Takeover via Email Sign-In Code Guessing",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:23Z",
+        "id": "CVE-2026-150239",
+        "title": "rsyncwrapper before 4.0.0 OS Command Injection via Shell-Interpreted rsync Options",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:06Z",
         "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/usesend/useSend/security/advisories/GHSA-3xfc-489w-pv9m",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155011",
-        "title": "Masuit.Tools.AspNetCore before 2026.4.7 XML Entity Expansion DoS via BodyOrDefaultBinderMiddleware",
+        "id": "CVE-2026-149929",
+        "title": "Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:03Z",
+        "severity": "HIGH",
+        "score": 8.9,
+        "url": "https://aws.amazon.com/security/security-bulletins/2026-228-aws/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-132168",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:06Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://www.ibm.com/support/pages/node/7299648",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151972",
+        "title": "ION-DTN through 4.2.1-a.2 Denial of Service via LTP Extension Parsing Memory Leak",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:22Z",
+        "date": "2026-12-17T19:41:51Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/ldqk/Masuit.Tools/security/advisories/GHSA-778j-9wmm-v6g8",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151972",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2023-54428",
-        "title": "Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:50Z",
+        "id": "CVE-2026-151760",
+        "title": "Kemal: Unlimited HTTP Range headers cause amplification denial of service",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:39:53Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54428",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151760",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-71483",
-        "title": "Graphviz before 14.1.3 Heap Out-of-Bounds Write via agstrcanon_bytes",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:48Z",
+        "id": "CVE-2026-138264",
+        "title": "CVE-2026-138264",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:07Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71483",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138264",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-71484",
-        "title": "Graphviz through 16.1.3 Heap Out-of-Bounds Write in TB_balance",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:47Z",
+        "id": "CVE-2026-82831",
+        "title": "CVE-2026-82831",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:06Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71484",
+        "score": 8.1,
+        "url": "https://www.ibm.com/support/pages/node/7299504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-71488",
-        "title": "Graphviz before 16.1.1 Use-After-Free via flat_limits in dot Flat Edge Processing",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:44Z",
+        "id": "CVE-2026-153324",
+        "title": "CVE-2026-153324",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:39:35Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71488",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153324",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-71490",
-        "title": "Graphviz before 14.1.4 Use-After-Free via dot_concentrate Failure in dot_position",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:41Z",
+        "id": "CVE-2026-153078",
+        "title": "Project restriction of API keys not applied to exports in Cyberwatch Vulnerability Manager and Compliance Manager",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-17T19:41:07Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71490",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-71493",
-        "title": "Graphviz through 16.1.3 Use-After-Free via collapse_sets in dotgen",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:37Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71493",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-71496",
-        "title": "Graphviz before 16.1.1 Heap Buffer Overflow via deriveClusters in attachPos",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:34Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71496",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-71499",
-        "title": "Graphviz before 16.1.1 Heap-based Buffer Overflow via make_aux_edge",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:30Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71499",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-71500",
-        "title": "Graphviz before 16.1.1 Heap-based Buffer Overflow via make_new_monotone_poly",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:29Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71500",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-71501",
-        "title": "Graphviz through 16.1.3 Heap-based Buffer Overflow via make_new_monotone_poly",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-17T12:32:28Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71501",
+        "score": 7.1,
+        "url": "https://security.cyberwatch.com/advisories/CBW-SA-2026-0010/",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-154269",
+        "title": "Drupal Core Missing Authorization Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-17. Review vendor guidance and apply mitigations by 2026-12-20.",
+        "date": "2026-12-17",
+        "due_date": "2026-12-20",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269",
+        "vendor_url": "https://www.drupal.org/sa-core-2026-020",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-151754",
+        "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-17. Review vendor guidance and apply mitigations by 2026-12-20.",
+        "date": "2026-12-17",
+        "due_date": "2026-12-20",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754",
+        "vendor_url": "https://trust.barracuda.com/security/cve-2026-151754",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-86934",
         "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
@@ -770,39 +760,9 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131914",
         "vendor_url": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-134624",
-        "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-23. Review vendor guidance and apply mitigations by 2026-11-26.",
-        "date": "2026-11-23",
-        "due_date": "2026-11-26",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-134624",
-        "vendor_url": "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-133968",
-        "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-23. Review vendor guidance and apply mitigations by 2026-11-26.",
-        "date": "2026-11-23",
-        "due_date": "2026-11-26",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133968",
-        "vendor_url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
-        "source": "CISA KEV"
       }
     ],
     "hacker_news": [
-      {
-        "id": "50906571",
-        "title": "Researcher releases iOS zero-day after no response from Apple",
-        "summary": "",
-        "date": "2026-12-15T16:03:32Z",
-        "url": "https://github.com/lostfnm/hotd0g",
-        "discussion_url": "https://news.ycombinator.com/item?id=50906571",
-        "score": 2499,
-        "source": "Hacker News"
-      },
       {
         "id": "50927980",
         "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
@@ -810,7 +770,7 @@
         "date": "2026-12-16T23:44:46Z",
         "url": "https://news.ycombinator.com/item?id=50927980",
         "discussion_url": "https://news.ycombinator.com/item?id=50927980",
-        "score": 1946,
+        "score": 2399,
         "source": "Hacker News"
       },
       {
@@ -820,7 +780,7 @@
         "date": "2026-12-16T18:45:47Z",
         "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
         "discussion_url": "https://news.ycombinator.com/item?id=50923985",
-        "score": 393,
+        "score": 418,
         "source": "Hacker News"
       },
       {
@@ -830,7 +790,7 @@
         "date": "2026-12-16T19:56:01Z",
         "url": "https://www.php.net/archive/2026.php",
         "discussion_url": "https://news.ycombinator.com/item?id=50925121",
-        "score": 328,
+        "score": 369,
         "source": "Hacker News"
       },
       {
@@ -840,21 +800,91 @@
         "date": "2026-12-17T01:12:08Z",
         "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
         "discussion_url": "https://news.ycombinator.com/item?id=50928992",
-        "score": 239,
+        "score": 284,
         "source": "Hacker News"
       },
       {
-        "id": "50933620",
-        "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+        "id": "50936130",
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
         "summary": "",
-        "date": "2026-12-17T10:19:50Z",
-        "url": "https://news.ycombinator.com/item?id=50933620",
-        "discussion_url": "https://news.ycombinator.com/item?id=50933620",
-        "score": 121,
+        "date": "2026-12-17T14:22:02Z",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "discussion_url": "https://news.ycombinator.com/item?id=50936130",
+        "score": 191,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50939388",
+        "title": "Technical analysis of the November 2026 security incident",
+        "summary": "",
+        "date": "2026-12-17T17:40:40Z",
+        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "discussion_url": "https://news.ycombinator.com/item?id=50939388",
+        "score": 136,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50939439",
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "summary": "",
+        "date": "2026-12-17T17:43:42Z",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "discussion_url": "https://news.ycombinator.com/item?id=50939439",
+        "score": 97,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50940790",
+        "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+        "summary": "",
+        "date": "2026-12-17T19:02:47Z",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "discussion_url": "https://news.ycombinator.com/item?id=50940790",
+        "score": 10,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+        "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+        "date": "2026-12-17T18:55:47Z",
+        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+        "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+        "date": "2026-12-17T14:55:00Z",
+        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+        "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+        "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+        "date": "2026-12-17T14:49:19Z",
+        "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+        "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+        "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+        "date": "2026-12-17T14:24:20Z",
+        "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+        "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+        "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+        "date": "2026-12-17T13:51:19Z",
+        "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
         "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -878,49 +908,57 @@
         "date": "2026-12-17T11:30:39Z",
         "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-        "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
-        "date": "2026-12-17T08:47:35Z",
-        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-        "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-        "date": "2026-12-17T08:36:28Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-        "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-        "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-        "date": "2026-12-17T08:30:11Z",
-        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-        "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-        "date": "2026-12-17T08:01:26Z",
-        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-        "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-        "date": "2026-12-17T07:14:15Z",
-        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "title": "Redis suffers security breach exposing customer database backups",
+        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "date": "2026-12-17T19:24:00Z",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "title": "Germany sends Android device alerts to Keenadu malware victims",
+        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+        "date": "2026-12-17T17:32:37Z",
+        "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+        "date": "2026-12-17T16:38:25Z",
+        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+        "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+        "date": "2026-12-17T15:29:51Z",
+        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+        "date": "2026-12-17T15:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+        "date": "2026-12-17T14:27:54Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
         "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -935,54 +973,6 @@
         "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
         "date": "2026-12-17T12:21:42Z",
         "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-        "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-        "date": "2026-12-17T11:19:46Z",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-        "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-        "date": "2026-12-17T10:00:00Z",
-        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-        "date": "2026-12-17T01:34:34Z",
-        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-        "date": "2026-12-16T22:32:21Z",
-        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "title": "Hostelworld data breach exposes guest bookings, contact details",
-        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-        "date": "2026-12-16T21:37:40Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-        "title": "Resy dining reservation service taken offline after security incident",
-        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-        "date": "2026-12-16T20:46:03Z",
-        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
         "source": "BleepingComputer"
       }
     ],
@@ -1145,7 +1135,7 @@
         "id": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
         "title": "New Cryptanalytic Results Against ECC",
         "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than…",
-        "date": "2026-12-17T12:06:35Z",
+        "date": "2026-12-17T19:07:22Z",
         "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
         "source": "Schneier on Security"
       },
