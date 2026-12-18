@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-18T09:59:44Z",
+  "generated_at": "2026-12-18T17:51:14Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-18T09:59:44Z",
+      "fetched_at": "2026-12-18T17:51:14Z",
       "ok": true
     },
     "arxiv": {
@@ -70,173 +70,163 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-154903",
-        "title": "Bpfman/bpfman-rhel9-operator: bpfman-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "id": "CVE-2026-153053",
+        "title": "Improper authorization and certificate validation in authentication and access control in LXD",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:37:47Z",
+        "date": "2026-12-18T17:40:53Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154903",
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-wv58-grgp-4xjh",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-127227",
-        "title": "Keycloak: account takeover via reusable post-broker login completion state in identity brokering",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:35:58Z",
+        "id": "CVE-2026-153054",
+        "title": "Path traversal and symlink following in instance and volume imports in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
         "severity": "CRITICAL",
-        "score": 9.6,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-wg3h-2cvm-6756",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-142106",
-        "title": "Unintended file system operations on the server during report export in Progress Flowmon",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:40:00Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-142106",
+        "id": "CVE-2026-153033",
+        "title": "Incorrect permission assignment for critical resource in instance migration `rsync` receiver in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-vgqq-8mqx-j7j3",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-115335",
-        "title": "Unintended command execution during PDF generation in Progress Flowmon",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:24:17Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://community.progress.com/s/article/PAB-CVE-2026-115335",
+        "id": "CVE-2026-127164",
+        "title": "Host compromise in LXD via profile updates bypassing restricted project controls",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-rc2q-6638-4368",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155510",
-        "title": "XWiki Standard vulnerable to stored cross-site scripting via Live Data action confirmation messages",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:35:37Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4rxq-p924-rx48",
+        "id": "CVE-2026-153050",
+        "title": "Improper authorization in network device and NIC handling in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-124676",
-        "title": "Unauthorized access to sensitive data after an administrator performs certain configuration actions in Progress Flowmon",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:27:55Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://community.progress.com/s/article/PBA-CVE-2026-124676",
+        "id": "CVE-2026-153051",
+        "title": "Improper privilege management and symlink following in disk devices and ID mapping in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-cjjm-89w7-h7hc",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-133434",
-        "title": "Org.keycloak:keycloak-services: client registration accepts tokens after revocation",
+        "id": "CVE-2026-153034",
+        "title": "OS command injection in the `xtables` firewall driver in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-9423-rjr5-j2vw",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153056",
+        "title": "Improper authorization and race conditions in restricted projects in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-6vv6-2xcf-pj85",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-153047",
+        "title": "Improper authorization in OVN network configuration in LXD",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:52Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-5xhv-jp7g-fwpq",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150559",
+        "title": "WordPress Master Addons for Elementor plugin < 3.2.9 - Arbitrary File Upload vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:40:10Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150559",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-133427",
+        "title": "WP Steam Auth < = 0.6.4 - Unauthenticated Authentication Bypass",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:37:51Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-126719",
+        "title": "Quentn WP < = 1.2.16 - Unauthenticated Privilege Escalation via Account Takeover to Autologin Token Signature Boundary Ambiguity",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:36:32Z",
+        "date": "2026-12-18T17:36:49Z",
         "severity": "HIGH",
         "score": 8.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126719",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-114461",
-        "title": "Keycloak-services: keycloak-services: authentication bypass to account takeover in webauthn passwordless authenticator",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:35:36Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-124675",
-        "title": "Possibility of unintended actions or data access when a logged-in user visits a malicious web page in the Progress Flowmon web application",
+        "id": "CVE-2026-133879",
+        "title": "Kubevirt: containerized-data-importer: kubevirt/cdi: cross-namespace pvc clone authorization bypass via user-controlled checkstaticvolume datavolume annotation",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:34:50Z",
+        "date": "2026-12-18T17:35:14Z",
         "severity": "HIGH",
         "score": 7.7,
-        "url": "https://community.progress.com/s/article/PBA-CVE-2026-124675",
+        "url": "https://access.redhat.com/errata/RHSA-2026:117709",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-112206",
-        "title": "Keycloak-services: keycloak-services: unauthenticated heap exhaustion through pushed authorization requests",
+        "id": "CVE-2026-151082",
+        "title": "Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:35:30Z",
+        "date": "2026-12-18T17:38:45Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151082",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155277",
-        "title": "rishirajsinghjhelumi Restaurant-Management-Ordering-System Administrative PHP admin.html missing authentication",
+        "id": "CVE-2026-151081",
+        "title": "Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:15:11Z",
+        "date": "2026-12-18T17:37:39Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155277",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151081",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-133227",
-        "title": "Org.keycloak.services: password reset and required-action emails delivered to a different domain when the email domain contains a unicode character that idna2003 maps",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:36:18Z",
+        "id": "CVE-2026-151959",
+        "title": "VikAppointments Services Booking Calendar < = 1.2.24 - Unauthenticated SQL Injection via 'import_args[id_employee]' Parameter",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T17:33:31Z",
         "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-133222",
-        "title": "Org.keycloak.broker.provider: link-only idp bypass via token exchange",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:36:08Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-124677",
-        "title": "Unintended command execution during system configuration in Progress Flowmon",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:37:18Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://community.progress.com/s/article/PBA-CVE-2026-124677",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-135100",
-        "title": "Keycloak-services: keycloak-services: client registration endpoint allows disabling fine-grained admin permissions",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:36:40Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-133431",
-        "title": "Org.keycloak:keycloak-services: impersonation role escalation across realms (cve-2026-17526 bypass)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:36:25Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://access.redhat.com/errata/RHSA-2026:115616",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150886",
-        "title": "WordPress ACF Extended plugin < 0.9.3 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T09:09:17Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150886",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151959",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -850,17 +840,7 @@
         "date": "2026-12-17T17:43:42Z",
         "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
         "discussion_url": "https://news.ycombinator.com/item?id=50939439",
-        "score": 475,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50942394",
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "summary": "",
-        "date": "2026-12-17T20:44:55Z",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "discussion_url": "https://news.ycombinator.com/item?id=50942394",
-        "score": 376,
+        "score": 547,
         "source": "Hacker News"
       },
       {
@@ -870,17 +850,17 @@
         "date": "2026-12-17T20:30:57Z",
         "url": "https://blog.magnolia-ca.eu/hello/",
         "discussion_url": "https://news.ycombinator.com/item?id=50942178",
-        "score": 346,
+        "score": 471,
         "source": "Hacker News"
       },
       {
-        "id": "50936130",
-        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "id": "50942394",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
         "summary": "",
-        "date": "2026-12-17T14:22:02Z",
-        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-        "discussion_url": "https://news.ycombinator.com/item?id=50936130",
-        "score": 244,
+        "date": "2026-12-17T20:44:55Z",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "discussion_url": "https://news.ycombinator.com/item?id=50942394",
+        "score": 446,
         "source": "Hacker News"
       },
       {
@@ -890,21 +870,43 @@
         "date": "2026-12-18T02:53:49Z",
         "url": "https://arxiv.org/abs/2612.26424",
         "discussion_url": "https://news.ycombinator.com/item?id=50946331",
-        "score": 92,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50943225",
-        "title": "macOS securityd hands the System keychain master key to any process",
-        "summary": "",
-        "date": "2026-12-17T21:44:11Z",
-        "url": "https://seriot.ch/security/macos_securityd_system.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50943225",
-        "score": 71,
+        "score": 181,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+        "date": "2026-12-18T12:02:23Z",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+        "date": "2026-12-18T11:37:38Z",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+        "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+        "date": "2026-12-18T11:25:19Z",
+        "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+        "date": "2026-12-18T11:13:35Z",
+        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
         "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -936,41 +938,33 @@
         "date": "2026-12-18T05:21:43Z",
         "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-        "date": "2026-12-18T05:21:26Z",
-        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-        "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-        "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
-        "date": "2026-12-18T05:18:19Z",
-        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-        "date": "2026-12-17T19:48:21Z",
-        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-        "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-        "date": "2026-12-17T18:55:47Z",
-        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+        "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+        "date": "2026-12-18T15:00:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+        "date": "2026-12-18T11:24:48Z",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+        "date": "2026-12-18T10:20:40Z",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
         "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -1009,30 +1003,6 @@
         "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
         "date": "2026-12-17T17:32:37Z",
         "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-        "date": "2026-12-17T16:38:25Z",
-        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-        "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-        "date": "2026-12-17T15:29:51Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-        "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-        "date": "2026-12-17T15:01:11Z",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
         "source": "BleepingComputer"
       }
     ],
