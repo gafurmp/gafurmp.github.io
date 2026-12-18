@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-18T17:51:14Z",
+  "generated_at": "2026-12-18T22:23:47Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-18T17:51:14Z",
+      "fetched_at": "2026-12-18T22:23:47Z",
       "ok": true
     },
     "arxiv": {
@@ -70,167 +70,167 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-153053",
-        "title": "Improper authorization and certificate validation in authentication and access control in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-wv58-grgp-4xjh",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153054",
-        "title": "Path traversal and symlink following in instance and volume imports in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-wg3h-2cvm-6756",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153033",
-        "title": "Incorrect permission assignment for critical resource in instance migration `rsync` receiver in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-vgqq-8mqx-j7j3",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-127164",
-        "title": "Host compromise in LXD via profile updates bypassing restricted project controls",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-rc2q-6638-4368",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153050",
-        "title": "Improper authorization in network device and NIC handling in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-multiple-vulnerabilities-affecting-lxd/93377",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153051",
-        "title": "Improper privilege management and symlink following in disk devices and ID mapping in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-cjjm-89w7-h7hc",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153034",
-        "title": "OS command injection in the `xtables` firewall driver in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-9423-rjr5-j2vw",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153056",
-        "title": "Improper authorization and race conditions in restricted projects in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-6vv6-2xcf-pj85",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-153047",
-        "title": "Improper authorization in OVN network configuration in LXD",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:52Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://github.com/canonical/lxd/security/advisories/GHSA-5xhv-jp7g-fwpq",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150559",
-        "title": "WordPress Master Addons for Elementor plugin < 3.2.9 - Arbitrary File Upload vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:40:10Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150559",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-133427",
-        "title": "WP Steam Auth < = 0.6.4 - Unauthenticated Authentication Bypass",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:37:51Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-126719",
-        "title": "Quentn WP < = 1.2.16 - Unauthenticated Privilege Escalation via Account Takeover to Autologin Token Signature Boundary Ambiguity",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:36:49Z",
+        "id": "CVE-2026-151697",
+        "title": "Aap-gateway: incorrect privilege assignment and denial of access after aap upgrade due to unset object_ansible_id on imported role assignments",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T22:16:42Z",
         "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126719",
+        "score": 8.8,
+        "url": "https://access.redhat.com/errata/RHSA-2026:118913",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-133879",
-        "title": "Kubevirt: containerized-data-importer: kubevirt/cdi: cross-namespace pvc clone authorization bypass via user-controlled checkstaticvolume datavolume annotation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:35:14Z",
+        "id": "CVE-2026-155718",
+        "title": "CVE-2026-155718",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T21:36:13Z",
         "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://access.redhat.com/errata/RHSA-2026:117709",
+        "score": 8.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155718",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151082",
-        "title": "Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way",
+        "id": "CVE-2026-108472",
+        "title": "Xfsprogs: xfsprogs: local privilege escalation via command injection in xfs_admin",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-18T21:34:51Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://access.redhat.com/errata/RHSA-2026:104731",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-81624",
+        "title": "Undertow-core: undertow: websocketcontainer defaults for buffers and timeouts are infinite",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:38:45Z",
+        "date": "2026-12-18T22:11:46Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151082",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111330",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151081",
-        "title": "Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself",
+        "id": "CVE-2026-15565",
+        "title": "Undertow: undertow-websockets: undertow: pre-auth dos on websocket endpoint with @serverendpoint class with any @onmessage method",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:37:39Z",
+        "date": "2026-12-18T22:10:17Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151081",
+        "url": "https://access.redhat.com/errata/RHSA-2026:111330",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151959",
-        "title": "VikAppointments Services Booking Calendar < = 1.2.24 - Unauthenticated SQL Injection via 'import_args[id_employee]' Parameter",
+        "id": "CVE-2026-120194",
+        "title": "Json-glib: json-glib: infinite loop in json_path_query() with negative jsonpath slice step",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-18T17:33:31Z",
+        "date": "2026-12-18T21:35:33Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151959",
+        "url": "https://access.redhat.com/errata/RHSA-2026:104770",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-155117",
+        "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-155112",
+        "title": "Mitel MiCollab OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-155111",
+        "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-152079",
+        "title": "Acronis Backup OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-18",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+        "vendor_url": "https://security-advisory.acronis.com/advisories/SEC-12778",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-152070",
+        "title": "Acronis Backup Improper Authorization Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-18",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+        "vendor_url": "https://security-advisory.acronis.com/advisories/SEC-12765",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-146888",
+        "title": "Mitel MiCollab OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-146879",
+        "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-146868",
+        "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-146859",
+        "title": "Mitel MiCollab OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-146857",
+        "title": "Mitel MiCollab SQL Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-18. Review vendor guidance and apply mitigations by 2026-12-21.",
+        "date": "2026-12-18",
+        "due_date": "2026-12-21",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
+        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-154269",
         "title": "Drupal Core Missing Authorization Vulnerability",
@@ -622,26 +622,6 @@
         "source": "CISA KEV"
       },
       {
-        "id": "CVE-2026-80326",
-        "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
-        "date": "2026-12-04",
-        "due_date": "2026-12-07",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
-        "vendor_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-80325",
-        "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
-        "date": "2026-12-04",
-        "due_date": "2026-12-07",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
-        "vendor_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607",
-        "source": "CISA KEV"
-      },
-      {
         "id": "CVE-2026-139934",
         "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
         "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
@@ -750,99 +730,9 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133311",
         "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-133303",
-        "title": "Mitel MiCollab XML Injection Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133303",
-        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-133275",
-        "title": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133275",
-        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-103406",
-        "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-103406",
-        "vendor_url": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2025-41450",
-        "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-12-09.",
-        "date": "2026-11-25",
-        "due_date": "2026-12-09",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-41450",
-        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2023-25915",
-        "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-25915",
-        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2023-25914",
-        "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-25914",
-        "vendor_url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-132224",
-        "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-24. Review vendor guidance and apply mitigations by 2026-11-27.",
-        "date": "2026-11-24",
-        "due_date": "2026-11-27",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-132224",
-        "vendor_url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-132165",
-        "title": "Drupal Core Remote Code Execution Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-24. Review vendor guidance and apply mitigations by 2026-11-27.",
-        "date": "2026-11-24",
-        "due_date": "2026-11-27",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-132165",
-        "vendor_url": "https://www.drupal.org/sa-core-2026-017",
-        "source": "CISA KEV"
       }
     ],
     "hacker_news": [
-      {
-        "id": "50939439",
-        "title": "1Password autofill leaked name, email and partial card numbers",
-        "summary": "",
-        "date": "2026-12-17T17:43:42Z",
-        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "discussion_url": "https://news.ycombinator.com/item?id=50939439",
-        "score": 547,
-        "source": "Hacker News"
-      },
       {
         "id": "50942178",
         "title": "Magnolia, a free post-quantum CA operated in Europe",
@@ -850,7 +740,7 @@
         "date": "2026-12-17T20:30:57Z",
         "url": "https://blog.magnolia-ca.eu/hello/",
         "discussion_url": "https://news.ycombinator.com/item?id=50942178",
-        "score": 471,
+        "score": 523,
         "source": "Hacker News"
       },
       {
@@ -860,7 +750,7 @@
         "date": "2026-12-17T20:44:55Z",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
         "discussion_url": "https://news.ycombinator.com/item?id=50942394",
-        "score": 446,
+        "score": 464,
         "source": "Hacker News"
       },
       {
@@ -870,11 +760,37 @@
         "date": "2026-12-18T02:53:49Z",
         "url": "https://arxiv.org/abs/2612.26424",
         "discussion_url": "https://news.ycombinator.com/item?id=50946331",
-        "score": 181,
+        "score": 190,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50957204",
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "summary": "",
+        "date": "2026-12-18T20:56:56Z",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957204",
+        "score": 84,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+        "date": "2026-12-18T17:45:31Z",
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+        "date": "2026-12-18T17:44:35Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
         "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -922,25 +838,33 @@
         "date": "2026-12-18T06:04:58Z",
         "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-        "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-        "date": "2026-12-18T06:00:54Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-        "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-        "date": "2026-12-18T05:21:43Z",
-        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+        "date": "2026-12-18T21:11:31Z",
+        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+        "date": "2026-12-18T20:12:09Z",
+        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+        "date": "2026-12-18T19:54:51Z",
+        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
         "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -979,30 +903,6 @@
         "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
         "date": "2026-12-18T08:13:51Z",
         "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-        "title": "Booking.com warns of third-party breach exposing ID verification data",
-        "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-        "date": "2026-12-17T20:19:23Z",
-        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-        "title": "Redis suffers security breach exposing customer database backups",
-        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-        "date": "2026-12-17T19:24:00Z",
-        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-        "title": "Germany sends Android device alerts to Keenadu malware victims",
-        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-        "date": "2026-12-17T17:32:37Z",
-        "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
         "source": "BleepingComputer"
       }
     ],
@@ -1135,14 +1035,6 @@
         "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than…",
         "date": "2026-12-17T19:07:22Z",
         "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-        "source": "Schneier on Security"
-      },
-      {
-        "id": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-        "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-        "summary": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in…",
-        "date": "2026-12-09T12:03:33Z",
-        "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
         "source": "Schneier on Security"
       }
     ]
