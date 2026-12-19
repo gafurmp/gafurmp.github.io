@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T12:43:14Z",
+  "generated_at": "2026-12-19T19:15:40Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-19T12:43:14Z",
+      "fetched_at": "2026-12-19T19:15:40Z",
       "ok": true
     },
     "arxiv": {
@@ -70,133 +70,153 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-152378",
-        "title": "WordPress Fluent Connect – Connect ThriveCart with your WordPress and FluentCRM plugin < 0.4.1 - Cross Site Request Forgery (CSRF) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:26Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152378",
+        "id": "CVE-2026-152654",
+        "title": "CVE-2026-152654",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:30:39Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152377",
-        "title": "WordPress VidShop plugin < 1.11.0 - Cross Site Request Forgery (CSRF) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:26Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152377",
+        "id": "CVE-2026-125148",
+        "title": "Microsoft Purview Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:29:46Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152352",
-        "title": "WordPress Media Sweep – WordPress Media Cleaner plugin < 1.4.1 - Cross Site Request Forgery (CSRF) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:25Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152352",
+        "id": "CVE-2026-122186",
+        "title": "Microsoft Dataverse Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:30:14Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152368",
-        "title": "WordPress Easy Social Feed plugin < 7.0.1 - Cross Site Request Forgery (CSRF) vulnerability",
+        "id": "CVE-2027-20593",
+        "title": "CVE-2027-20593",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:24Z",
+        "date": "2026-12-19T18:33:05Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152368",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-20593",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-144639",
-        "title": "CVE-2026-144639",
+        "id": "CVE-2026-136664",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:30:51Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://www.ibm.com/support/pages/node/7300040",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128888",
+        "title": "IBM Netezza Appliance Incorrect Default Permissions",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:30:21Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://www.ibm.com/support/pages/node/7301139",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-132164",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T10:59:57Z",
+        "date": "2026-12-19T18:33:23Z",
         "severity": "HIGH",
         "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144639",
+        "url": "https://www.ibm.com/support/pages/node/7299648",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "id": "CVE-2026-136239",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:32:45Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://www.ibm.com/support/pages/node/7300040",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-124132",
+        "title": "M365 Copilot Information Disclosure Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:30:05Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-127175",
+        "title": "IBM® SDK, Java™ Technology Edition Out-of-bounds Write",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:34:03Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://www.ibm.com/support/pages/node/7300500",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-132193",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:33:10Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://www.ibm.com/support/pages/node/7299648",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125457",
+        "title": "M365 Copilot Information Disclosure Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:29:54Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136646",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:22:06Z",
+        "date": "2026-12-19T18:32:31Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "url": "https://www.ibm.com/support/pages/node/7300040",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:22:05Z",
+        "id": "CVE-2026-135900",
+        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T18:32:58Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "score": 7.4,
+        "url": "https://www.ibm.com/support/pages/node/7300040",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-144629",
-        "title": "CVE-2026-144629",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T10:59:46Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144629",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150972",
-        "title": "WordPress MC Woocommerce Wishlist plugin < 2.0.8 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:26Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150972",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152347",
-        "title": "WordPress Newsletters plugin < 4.18.4 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:25Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152347",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150926",
-        "title": "WordPress Business Directory plugin < 6.4.32 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T11:00:25Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150926",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144636",
-        "title": "CVE-2026-144636",
+        "id": "CVE-2026-154195",
+        "title": "Cryptsetup: cryptsetup: heap buffer overflow in opal activation via oversized opal_key_size",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T10:59:54Z",
+        "date": "2026-12-19T18:34:28Z",
         "severity": "HIGH",
         "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144636",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144631",
-        "title": "CVE-2026-144631",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T10:59:48Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144631",
+        "url": "https://access.redhat.com/errata/RHSA-2026:106931",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -804,23 +824,23 @@
     ],
     "hacker_news": [
       {
-        "id": "50957204",
-        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-        "summary": "",
-        "date": "2026-12-18T20:56:56Z",
-        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "discussion_url": "https://news.ycombinator.com/item?id=50957204",
-        "score": 299,
-        "source": "Hacker News"
-      },
-      {
         "id": "50960211",
         "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
         "summary": "",
         "date": "2026-12-19T01:31:44Z",
         "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50960211",
-        "score": 297,
+        "score": 397,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50957204",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "summary": "",
+        "date": "2026-12-18T20:56:56Z",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "discussion_url": "https://news.ycombinator.com/item?id=50957204",
+        "score": 344,
         "source": "Hacker News"
       },
       {
@@ -830,7 +850,7 @@
         "date": "2026-12-19T03:32:27Z",
         "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
         "discussion_url": "https://news.ycombinator.com/item?id=50961089",
-        "score": 138,
+        "score": 260,
         "source": "Hacker News"
       }
     ],
@@ -902,6 +922,22 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+        "date": "2026-12-19T15:26:32Z",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+        "date": "2026-12-19T15:17:34Z",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
         "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
         "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -947,22 +983,6 @@
         "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
         "date": "2026-12-18T11:24:48Z",
         "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-        "date": "2026-12-18T10:20:40Z",
-        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-        "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-        "date": "2026-12-18T09:16:32Z",
-        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
         "source": "BleepingComputer"
       }
     ],
