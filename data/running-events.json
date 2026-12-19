@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "sources": [
     {
       "name": "AIMS",
@@ -1090,6 +1090,13 @@
       "source": "German Road Races"
     },
     {
+      "name": "Košice Peace Marathon",
+      "date": "2027-10-03",
+      "location": "Slovakia",
+      "registration_url": "https://www.kosicemarathon.com",
+      "source": "AIMS"
+    },
+    {
       "name": "Silesia Marathon",
       "date": "2027-10-03",
       "location": "Poland",
@@ -1361,6 +1368,13 @@
       "location": "Tübingen, Tübingen",
       "registration_url": "https://germanroadraces.de/event/itdesign-nikolauslauf-tuebingen-3/",
       "source": "German Road Races"
+    },
+    {
+      "name": "Valencia Trinidad Alfonso Marathon",
+      "date": "2027-12-05",
+      "location": "Spain",
+      "registration_url": "https://www.valenciaciudaddelrunning.com",
+      "source": "AIMS"
     },
     {
       "name": "Bitburger 0,0% Silvesterlauf Trier",
