@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T05:41:19Z",
+  "generated_at": "2026-12-19T12:43:14Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-19T12:43:14Z",
       "ok": true
     },
     "arxiv": {
@@ -70,273 +70,133 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-146868",
-        "title": "CVE-2026-146868",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:28Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125148",
-        "title": "Microsoft Purview Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:22Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-122186",
-        "title": "Microsoft Dataverse Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:24Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-146888",
-        "title": "CVE-2026-146888",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:27Z",
-        "severity": "CRITICAL",
-        "score": 9.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152748",
-        "title": "CVE-2026-152748",
+        "id": "CVE-2026-152378",
+        "title": "WordPress Fluent Connect – Connect ThriveCart with your WordPress and FluentCRM plugin < 0.4.1 - Cross Site Request Forgery (CSRF) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:39Z",
+        "date": "2026-12-19T11:00:26Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152748",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152378",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155112",
-        "title": "CVE-2026-155112",
+        "id": "CVE-2026-152377",
+        "title": "WordPress VidShop plugin < 1.11.0 - Cross Site Request Forgery (CSRF) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:32Z",
+        "date": "2026-12-19T11:00:26Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152377",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152079",
-        "title": "CVE-2026-152079",
+        "id": "CVE-2026-152352",
+        "title": "WordPress Media Sweep – WordPress Media Cleaner plugin < 1.4.1 - Cross Site Request Forgery (CSRF) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:26Z",
+        "date": "2026-12-19T11:00:25Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://security-advisory.acronis.com/advisories/SEC-12778",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152352",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152070",
-        "title": "CVE-2026-152070",
+        "id": "CVE-2026-152368",
+        "title": "WordPress Easy Social Feed plugin < 7.0.1 - Cross Site Request Forgery (CSRF) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:26Z",
+        "date": "2026-12-19T11:00:24Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://security-advisory.acronis.com/advisories/SEC-12765",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152368",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-115335",
-        "title": "Unintended command execution during PDF generation in Progress Flowmon",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:22Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://community.progress.com/s/article/PAB-CVE-2026-115335",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152705",
-        "title": "CVE-2026-152705",
+        "id": "CVE-2026-144639",
+        "title": "CVE-2026-144639",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:35Z",
+        "date": "2026-12-19T10:59:57Z",
         "severity": "HIGH",
         "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152705",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144639",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-112711",
-        "title": "Local Privilege Escalation in NI-DAQmx Driver",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:36Z",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T11:22:06Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112711",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152680",
-        "title": "CVE-2026-152680",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:33Z",
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T11:22:05Z",
         "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152680",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152683",
-        "title": "CVE-2026-152683",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:32Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152683",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-124132",
-        "title": "M365 Copilot Information Disclosure Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:24Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155111",
-        "title": "CVE-2026-155111",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:31Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-109489",
-        "title": "Microsoft Entra ID Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:25Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125457",
-        "title": "M365 Copilot Information Disclosure Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:23Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152692",
-        "title": "CVE-2026-152692",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:38Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152692",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152687",
-        "title": "CVE-2026-152687",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:38Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152687",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152702",
-        "title": "CVE-2026-152702",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:37Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152702",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152690",
-        "title": "CVE-2026-152690",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:36Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152690",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152688",
-        "title": "CVE-2026-152688",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:34Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152688",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152686",
-        "title": "CVE-2026-152686",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:34Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152686",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155117",
-        "title": "CVE-2026-155117",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:30Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-146857",
-        "title": "CVE-2026-146857",
+        "id": "CVE-2026-144629",
+        "title": "CVE-2026-144629",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:30Z",
+        "date": "2026-12-19T10:59:46Z",
         "severity": "HIGH",
         "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144629",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146859",
-        "title": "CVE-2026-146859",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:29Z",
+        "id": "CVE-2026-150972",
+        "title": "WordPress MC Woocommerce Wishlist plugin < 2.0.8 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T11:00:26Z",
         "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150972",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152693",
-        "title": "CVE-2026-152693",
+        "id": "CVE-2026-152347",
+        "title": "WordPress Newsletters plugin < 4.18.4 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T11:00:25Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152347",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150926",
+        "title": "WordPress Business Directory plugin < 6.4.32 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T11:00:25Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150926",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144636",
+        "title": "CVE-2026-144636",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T04:55:40Z",
+        "date": "2026-12-19T10:59:54Z",
         "severity": "HIGH",
         "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152693",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144636",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-144631",
+        "title": "CVE-2026-144631",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T10:59:48Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144631",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -950,7 +810,7 @@
         "date": "2026-12-18T20:56:56Z",
         "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "discussion_url": "https://news.ycombinator.com/item?id=50957204",
-        "score": 222,
+        "score": 299,
         "source": "Hacker News"
       },
       {
@@ -960,7 +820,7 @@
         "date": "2026-12-19T01:31:44Z",
         "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50960211",
-        "score": 126,
+        "score": 297,
         "source": "Hacker News"
       },
       {
@@ -970,11 +830,35 @@
         "date": "2026-12-19T03:32:27Z",
         "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
         "discussion_url": "https://news.ycombinator.com/item?id=50961089",
-        "score": 6,
+        "score": 138,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+        "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+        "date": "2026-12-19T07:23:54Z",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+        "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+        "date": "2026-12-19T06:57:04Z",
+        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+        "date": "2026-12-19T06:49:06Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
         "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -1013,30 +897,6 @@
         "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
         "date": "2026-12-18T11:25:19Z",
         "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-        "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-        "date": "2026-12-18T11:13:35Z",
-        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-        "date": "2026-12-18T08:56:08Z",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-        "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
-        "date": "2026-12-18T06:04:58Z",
-        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
         "source": "The Hacker News"
       }
     ],
