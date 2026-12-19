@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T19:15:40Z",
+  "generated_at": "2026-12-19T23:58:50Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-19T19:15:40Z",
+      "fetched_at": "2026-12-19T23:58:50Z",
       "ok": true
     },
     "arxiv": {
@@ -70,93 +70,73 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-152654",
-        "title": "CVE-2026-152654",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:30:39Z",
+        "id": "CVE-2026-154329",
+        "title": "Openshift-logging/cluster-logging-rhel9-operator: cluster-logging-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T21:54:14Z",
         "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+        "score": 9.9,
+        "url": "https://access.redhat.com/errata/RHSA-2026:118845",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-125148",
-        "title": "Microsoft Purview Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:29:46Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-122186",
-        "title": "Microsoft Dataverse Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:30:14Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2027-20593",
-        "title": "CVE-2027-20593",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:33:05Z",
+        "id": "CVE-2026-85462",
+        "title": "Quay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:11:18Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-20593",
+        "score": 8.7,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136664",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:30:51Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://www.ibm.com/support/pages/node/7300040",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-128888",
-        "title": "IBM Netezza Appliance Incorrect Default Permissions",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:30:21Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://www.ibm.com/support/pages/node/7301139",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-132164",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "id": "CVE-2026-85472",
+        "title": "Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:33:23Z",
+        "date": "2026-12-19T22:11:49Z",
         "severity": "HIGH",
         "score": 8.6,
-        "url": "https://www.ibm.com/support/pages/node/7299648",
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136239",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "id": "CVE-2026-150192",
+        "title": "wolfSSL_clear() issue with ephemeral-key flag reset",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:32:45Z",
+        "date": "2026-12-19T21:46:50Z",
         "severity": "HIGH",
         "score": 8.3,
-        "url": "https://www.ibm.com/support/pages/node/7300040",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150192",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-124132",
-        "title": "M365 Copilot Information Disclosure Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:30:05Z",
+        "id": "CVE-2026-150191",
+        "title": "wolfSSL_X509_verify_cert() stale temporary CA",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T21:42:41Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150191",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125931",
+        "title": "Quay: red hat quay: scoped credentials can authorise an oauth application for any scope",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:12:50Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125930",
+        "title": "Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:12:42Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
@@ -170,43 +150,103 @@
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-132193",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:33:10Z",
+        "id": "CVE-2026-85466",
+        "title": "Quay-bridge-operator: quay-bridge-operator: cross-namespace imagestreamimport via user-controlled build annotation (confused deputy)",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:11:34Z",
         "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://www.ibm.com/support/pages/node/7299648",
+        "score": 7.7,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-125457",
-        "title": "M365 Copilot Information Disclosure Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:29:54Z",
+        "id": "CVE-2026-85463",
+        "title": "Quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator's cluster privilege",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:11:28Z",
         "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+        "score": 7.6,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-136646",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "id": "CVE-2026-85461",
+        "title": "Quay-builder: quay-builder: registration jwt logged at info level",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:32:31Z",
+        "date": "2026-12-19T22:11:02Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://www.ibm.com/support/pages/node/7300040",
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-135900",
-        "title": "Langflow OSS is affected by multiple vulnerabilities",
+        "id": "CVE-2026-146651",
+        "title": "LimeSurvey Community Edition 7.11.0 through 7.15.0 - Stored XSS in survey logic",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:32:58Z",
+        "date": "2026-12-19T20:51:17Z",
         "severity": "HIGH",
         "score": 7.4,
-        "url": "https://www.ibm.com/support/pages/node/7300040",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146651",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155377",
+        "title": "linuxkm pkcs1 sign stack buffer overflow via oversized digest length",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:55:31Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125962",
+        "title": "Quay: red hat quay: angularjs template injection in the oauth consent page allows session compromise",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:12:57Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125929",
+        "title": "Quay: red hat quay: upstream proxy forwards the browser session and returns upstream headers on the registry origin",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:12:35Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119316",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-149685",
+        "title": "LimeSurvey Community Edition 7.11.0 through 7.15.0 Stored XSS in CPDB JSON output",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T21:20:39Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149685",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-125928",
+        "title": "Quay: red hat quay: v1 image ids resolved without a repository check allow cross-repository tag writes",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:12:29Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-85470",
+        "title": "Quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes userdata, leaking ignition secrets to container logs",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T22:11:44Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
@@ -824,33 +864,33 @@
     ],
     "hacker_news": [
       {
-        "id": "50960211",
-        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-        "summary": "",
-        "date": "2026-12-19T01:31:44Z",
-        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=50960211",
-        "score": 397,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50957204",
-        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-        "summary": "",
-        "date": "2026-12-18T20:56:56Z",
-        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "discussion_url": "https://news.ycombinator.com/item?id=50957204",
-        "score": 344,
-        "source": "Hacker News"
-      },
-      {
         "id": "50961089",
         "title": "Gitlab.com now supports post-quantum SSH keys",
         "summary": "",
         "date": "2026-12-19T03:32:27Z",
         "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
         "discussion_url": "https://news.ycombinator.com/item?id=50961089",
-        "score": 260,
+        "score": 286,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50965782",
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "summary": "",
+        "date": "2026-12-19T15:15:45Z",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "discussion_url": "https://news.ycombinator.com/item?id=50965782",
+        "score": 230,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50969015",
+        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+        "summary": "",
+        "date": "2026-12-19T19:26:41Z",
+        "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50969015",
+        "score": 116,
         "source": "Hacker News"
       }
     ],
@@ -932,7 +972,7 @@
       {
         "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
         "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
         "date": "2026-12-19T15:17:34Z",
         "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
         "source": "BleepingComputer"
