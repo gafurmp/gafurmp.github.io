@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-19T23:58:50Z",
+  "generated_at": "2026-12-20T05:35:08Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-19T23:58:50Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-19T05:41:19Z",
+      "fetched_at": "2026-12-20T05:35:08Z",
       "ok": true
     }
   },
@@ -70,193 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-154329",
-        "title": "Openshift-logging/cluster-logging-rhel9-operator: cluster-logging-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "id": "CVE-2026-155970",
+        "title": "MitraStar GPT-2741GNAC minihttpd_root mhs_diagnose.cgi os command injection",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T21:54:14Z",
+        "date": "2026-12-20T03:15:11Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://access.redhat.com/errata/RHSA-2026:118845",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-85462",
-        "title": "Quay-operator: quay-operator: cluster-wide wildcard verbs on secrets, pods, serviceaccounts, roles/rolebindings via olm allnamespaces install",
+        "id": "CVE-2026-155969",
+        "title": "DrayTek Vigor2960 Switch Management mainfunction.cgi setSWMOption command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T03:00:14Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155969",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155968",
+        "title": "DrayTek Vigor2960 mainfunction.cgi delete_wlan_profile os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T02:45:10Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155967",
+        "title": "DrayTek Vigor2960 AP Map Deletion mainfunction.cgi delete_map_profile os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T02:15:11Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155966",
+        "title": "DrayTek Vigor2960 mainfunction.cgi set_ap_map_config os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T01:45:12Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155971",
+        "title": "EIPStackGroup OpENer encap.c RemoveSocketTimerFromList infinite loop",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:18Z",
+        "date": "2026-12-20T04:00:14Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155971",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-85472",
-        "title": "Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:49Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150192",
-        "title": "wolfSSL_clear() issue with ephemeral-key flag reset",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T21:46:50Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150192",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150191",
-        "title": "wolfSSL_X509_verify_cert() stale temporary CA",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T21:42:41Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150191",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125931",
-        "title": "Quay: red hat quay: scoped credentials can authorise an oauth application for any scope",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:12:50Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125930",
-        "title": "Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:12:42Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-127175",
-        "title": "IBM® SDK, Java™ Technology Edition Out-of-bounds Write",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:34:03Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://www.ibm.com/support/pages/node/7300500",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-85466",
-        "title": "Quay-bridge-operator: quay-bridge-operator: cross-namespace imagestreamimport via user-controlled build annotation (confused deputy)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:34Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-85463",
-        "title": "Quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator's cluster privilege",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:28Z",
-        "severity": "HIGH",
-        "score": 7.6,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-85461",
-        "title": "Quay-builder: quay-builder: registration jwt logged at info level",
+        "id": "CVE-2026-155963",
+        "title": "DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:02Z",
+        "date": "2026-12-20T00:15:16Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155963",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146651",
-        "title": "LimeSurvey Community Edition 7.11.0 through 7.15.0 - Stored XSS in survey logic",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T20:51:17Z",
+        "id": "CVE-2026-155962",
+        "title": "IrfanView TXT File List Import i_view64.exe stack-based overflow",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T00:00:11Z",
         "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146651",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155962",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155377",
-        "title": "linuxkm pkcs1 sign stack buffer overflow via oversized digest length",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T23:21:09Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-19T23:21:08Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156263",
+        "title": "CVE-2026-156263",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:55:31Z",
+        "date": "2026-12-20T00:39:44Z",
         "severity": "HIGH",
         "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156263",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-125962",
-        "title": "Quay: red hat quay: angularjs template injection in the oauth consent page allows session compromise",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:12:57Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125929",
-        "title": "Quay: red hat quay: upstream proxy forwards the browser session and returns upstream headers on the registry origin",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:12:35Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119316",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-149685",
-        "title": "LimeSurvey Community Edition 7.11.0 through 7.15.0 Stored XSS in CPDB JSON output",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T21:20:39Z",
-        "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149685",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-125928",
-        "title": "Quay: red hat quay: v1 image ids resolved without a repository check allow cross-repository tag writes",
+        "id": "CVE-2026-154579",
+        "title": "Rhacm2/multiclusterhub-rhel9: red hat advanced cluster management: privilege escalation via improper rbac aggregation",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:12:29Z",
+        "date": "2026-12-20T01:55:57Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-85470",
-        "title": "Quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes userdata, leaking ignition secrets to container logs",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T22:11:44Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119309",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-154195",
-        "title": "Cryptsetup: cryptsetup: heap buffer overflow in opal activation via oversized opal_key_size",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T18:34:28Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://access.redhat.com/errata/RHSA-2026:106931",
+        "url": "https://access.redhat.com/errata/RHSA-2026:119534",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -864,23 +794,23 @@
     ],
     "hacker_news": [
       {
-        "id": "50961089",
-        "title": "Gitlab.com now supports post-quantum SSH keys",
-        "summary": "",
-        "date": "2026-12-19T03:32:27Z",
-        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50961089",
-        "score": 286,
-        "source": "Hacker News"
-      },
-      {
         "id": "50965782",
         "title": "1Password to stop using Linux devices after fake job interview led to breach",
         "summary": "",
         "date": "2026-12-19T15:15:45Z",
         "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
         "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-        "score": 230,
+        "score": 326,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50961089",
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "summary": "",
+        "date": "2026-12-19T03:32:27Z",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50961089",
+        "score": 293,
         "source": "Hacker News"
       },
       {
@@ -890,7 +820,17 @@
         "date": "2026-12-19T19:26:41Z",
         "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
         "discussion_url": "https://news.ycombinator.com/item?id=50969015",
-        "score": 116,
+        "score": 145,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50971585",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "summary": "",
+        "date": "2026-12-19T23:40:53Z",
+        "url": "https://mrbruh.com/zoom/#exploitation",
+        "discussion_url": "https://news.ycombinator.com/item?id=50971585",
+        "score": 30,
         "source": "Hacker News"
       }
     ],
