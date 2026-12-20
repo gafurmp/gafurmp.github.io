@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-20T05:35:08Z",
+  "generated_at": "2026-12-20T12:48:20Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-20T12:48:20Z",
       "ok": true
     },
     "arxiv": {
@@ -70,90 +70,120 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-155970",
-        "title": "MitraStar GPT-2741GNAC minihttpd_root mhs_diagnose.cgi os command injection",
+        "id": "CVE-2026-156191",
+        "title": "Symetrix Edge Audio DSP arc_mix_cgi IsUserAuthenticated stack-based overflow",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T11:45:09Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156191",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156190",
+        "title": "Symetrix Edge Audio DSP arc_mix_cgi os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T11:30:10Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155991",
+        "title": "Linksys MR6350 Firmware Update fwcc verify_linksys_header signature verification",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:30:11Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155989",
+        "title": "Linksys MR6350 sct_server os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:00:14Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155989",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155988",
+        "title": "Linksys MR6350 offline-notifier.cron os command injection",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T03:15:11Z",
+        "date": "2026-12-20T08:45:10Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155988",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155969",
-        "title": "DrayTek Vigor2960 Switch Management mainfunction.cgi setSWMOption command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T03:00:14Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155969",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155968",
-        "title": "DrayTek Vigor2960 mainfunction.cgi delete_wlan_profile os command injection",
+        "id": "CVE-2026-155990",
+        "title": "Linksys MR6350 JNAP btsmartconnect BTRequestGetSmartConnectStatus os command injection",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T02:45:10Z",
+        "date": "2026-12-20T09:15:09Z",
         "severity": "CRITICAL",
         "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155990",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155967",
-        "title": "DrayTek Vigor2960 AP Map Deletion mainfunction.cgi delete_map_profile os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T02:15:11Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155966",
-        "title": "DrayTek Vigor2960 mainfunction.cgi set_ap_map_config os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T01:45:12Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155971",
-        "title": "EIPStackGroup OpENer encap.c RemoveSocketTimerFromList infinite loop",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T04:00:14Z",
+        "id": "CVE-2026-152457",
+        "title": "WordPress WZ Followed Posts - Display what visitors are reading plugin < 3.4.6 - PHP Object Injection vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:15Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155971",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152457",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155963",
-        "title": "DataLinkDC dinky WebSocket Endpoint SqlGateway.java onOpen code injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T00:15:16Z",
+        "id": "CVE-2026-152464",
+        "title": "WordPress KiviCare plugin < 4.5.7 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:14Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155963",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152464",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155962",
-        "title": "IrfanView TXT File List Import i_view64.exe stack-based overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T00:00:11Z",
+        "id": "CVE-2026-152428",
+        "title": "WordPress MailerPress plugin < 2.2.4 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:14Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155962",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152428",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152395",
+        "title": "WordPress Magazine Blocks plugin < 1.8.13 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:09:36Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152395",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152427",
+        "title": "WordPress Best Payments Plugin for WP plugin < 4.6.30 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:09:35Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152427",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T23:21:09Z",
+        "date": "2026-12-20T11:21:59Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -163,30 +193,110 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-19T23:21:08Z",
+        "date": "2026-12-20T11:21:58Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156263",
-        "title": "CVE-2026-156263",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T00:39:44Z",
+        "id": "CVE-2026-155996",
+        "title": "ExpressLRS ExpressLRS-Configurator Serial Monitor API SerialMonitor.resolver.ts connectToSerialDevice missing authentication",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:45:11Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156263",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155996",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-154579",
-        "title": "Rhacm2/multiclusterhub-rhel9: red hat advanced cluster management: privilege escalation via improper rbac aggregation",
+        "id": "CVE-2026-155994",
+        "title": "ExpressLRS ExpressLRS-Configurator Build Flash Firmware platformio.ini buildFlashFirmware code injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:15:11Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155994",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155993",
+        "title": "ExpressLRS ExpressLRS-Configurator API Server index.ts build os command injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:13Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155993",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155992",
+        "title": "Linksys MR6350 Credential Registration smcdb_auth sql injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:45:09Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155992",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152460",
+        "title": "WordPress User Submitted Posts plugin < 20261217 - Cross Site Scripting (XSS) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T01:55:57Z",
+        "date": "2026-12-20T10:00:15Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119534",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152460",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152429",
+        "title": "WordPress Orderable plugin < 1.21.3 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:15Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152429",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152430",
+        "title": "WordPress Mihdan: No External Links plugin < 6.0.0 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:15Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152430",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152454",
+        "title": "WordPress Form Maker by 10Web plugin < 1.15.54 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T10:00:14Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152454",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152426",
+        "title": "WordPress Lottie Player block - Implement Lottie animations. plugin < 1.5.0 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:09:36Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152426",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152399",
+        "title": "WordPress BlockArt Blocks plugin < 2.4.7 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T09:09:35Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152399",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -800,7 +910,7 @@
         "date": "2026-12-19T15:15:45Z",
         "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
         "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-        "score": 326,
+        "score": 394,
         "source": "Hacker News"
       },
       {
@@ -810,27 +920,7 @@
         "date": "2026-12-19T03:32:27Z",
         "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
         "discussion_url": "https://news.ycombinator.com/item?id=50961089",
-        "score": 293,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50969015",
-        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-        "summary": "",
-        "date": "2026-12-19T19:26:41Z",
-        "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50969015",
-        "score": 145,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50971585",
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "summary": "",
-        "date": "2026-12-19T23:40:53Z",
-        "url": "https://mrbruh.com/zoom/#exploitation",
-        "discussion_url": "https://news.ycombinator.com/item?id=50971585",
-        "score": 30,
+        "score": 304,
         "source": "Hacker News"
       }
     ],
