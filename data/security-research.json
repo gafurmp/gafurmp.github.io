@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-20T19:33:01Z",
+  "generated_at": "2026-12-21T00:40:59Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-20T19:33:01Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-20T05:35:08Z",
+      "fetched_at": "2026-12-21T00:40:59Z",
       "ok": true
     }
   },
@@ -70,120 +70,50 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156226",
-        "title": "Netis NC63 netis.cgi FUN_00402f84 stack-based overflow",
+        "id": "CVE-2026-156245",
+        "title": "TRENDnet TEW-921DAP Action Dispatcher ssi missing authentication",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T19:00:13Z",
+        "date": "2026-12-20T23:30:09Z",
         "severity": "CRITICAL",
         "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156218",
-        "title": "Linksys WRT320N httpd get_merge_ipaddr stack-based overflow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:00:13Z",
+        "id": "CVE-2026-144471",
+        "title": "dcm4che through 5.35.2 Arbitrary File Write via StoreSCP SOP Instance UID Path Traversal",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:29:10Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218",
+        "score": 9.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156219",
-        "title": "Linksys WRT320N Single Port Forwarding Validator apply.cgi validate_forward_single buffer overflow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:15:12Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156219",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156225",
-        "title": "Edimax BR-6208AC PPPoE Configuration form_wan.cgi formPPPoESetup stack-based overflow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:45:07Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156225",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-154918",
-        "title": "CVE-2026-154918",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:53:55Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/security/advisories/GHSA-5j7h-5248-vqpc",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-151683",
-        "title": "CVE-2026-151683",
+        "id": "CVE-2026-149145",
+        "title": "Child-org administrator can impersonate an org admin and take over the root org",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:56:16Z",
+        "date": "2026-12-20T23:30:20Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-hx7x-932h-mq5h",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149145",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151685",
-        "title": "CVE-2026-151685",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:57:43Z",
+        "id": "CVE-2026-156414",
+        "title": "FFmpeg 5.0 through 9.1 Heap Out-of-Bounds Access via morpho Filter Oversized Structure Input",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:19:21Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-822q-9r9r-ppgj",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155500",
-        "title": "CVE-2026-155500",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:01:18Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-9vrp-8pg4-7wmm",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156223",
-        "title": "rishirajsinghjhelumi Restaurant-Management-Ordering-System Management add_menu.php add_menu_items sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:15:09Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156223",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156222",
-        "title": "rishirajsinghjhelumi Restaurant-Management-Ordering-System Customer Contact Lookup ask_contact_dine.php check_booking_contact sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:00:15Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156222",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156221",
-        "title": "code-projects Shoes Store In PHP storeClass.php getInfoById sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:45:11Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156221",
+        "score": 8.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156414",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:22:14Z",
+        "date": "2026-12-20T23:22:48Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -193,70 +123,100 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:22:13Z",
+        "date": "2026-12-20T23:22:47Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-144629",
-        "title": "CVE-2026-144629",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T16:59:57Z",
+        "id": "CVE-2026-156417",
+        "title": "FFmpeg 8.0 through 9.1 Heap Buffer Overflow via whisper Filter Oversized Audio Frames",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:19:34Z",
         "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144629",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156417",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-142001",
-        "title": "CVE-2026-142001",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:09:44Z",
+        "id": "CVE-2026-156416",
+        "title": "FFmpeg 5.1 through 9.1 Heap Out-of-Bounds Write via blurdetect Filter Chroma Block Count",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:19:28Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/eclipse-inception/inception/security/advisories/GHSA-wqjh-66mq-3fwh",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156416",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152786",
-        "title": "CVE-2026-152786",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:05:32Z",
+        "id": "CVE-2026-156410",
+        "title": "FFmpeg 5.0 through 9.1 Heap Buffer Overflow via asoftclip Filter Oversampled Frame Size",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:19:10Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-mcj6-qw43-r7w3",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156410",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155502",
-        "title": "CVE-2026-155502",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T18:03:47Z",
+        "id": "CVE-2026-156408",
+        "title": "FFmpeg 4.1 through 9.1 Heap Buffer Overflow via lensfun Filter Width Height Overflow",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:19:03Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-g29x-g22f-q87r",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156408",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152212",
-        "title": "CVE-2026-152212",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:58:51Z",
+        "id": "CVE-2026-156405",
+        "title": "FFmpeg through 9.1 Heap Buffer Overflow via afir Filter Partition Buffer Size Overflow",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:18:53Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-jq5h-3q3j-82mf",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156405",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156220",
-        "title": "Linksys WRT320N httpd find_proto null pointer dereference",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T17:30:11Z",
+        "id": "CVE-2026-156404",
+        "title": "FFmpeg 5.1 through 9.1 Heap Buffer Overflow via siti Filter Buffer Size Overflow on 32-bit Builds",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:18:50Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156220",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156404",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156402",
+        "title": "FFmpeg 5.1 through 9.1 Heap Buffer Overflow via avsynctest Source Low Frame Rate",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:18:43Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156402",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156401",
+        "title": "FFmpeg 5.1 through 9.1 Stack Buffer Overflow via chromakey_cuda Filter Alpha Plane Texture",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:18:40Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156401",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156398",
+        "title": "FFmpeg 4.3 through 9.1 Free of Uninitialized Pointer via deshake_opencl Filter Low Frame Rate",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-20T23:18:28Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156398",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -870,7 +830,7 @@
         "date": "2026-12-19T15:15:45Z",
         "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
         "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-        "score": 452,
+        "score": 462,
         "source": "Hacker News"
       }
     ],
