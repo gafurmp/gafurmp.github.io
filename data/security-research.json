@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-21T11:07:38Z",
+  "generated_at": "2026-12-21T21:16:23Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-21T11:07:38Z",
+      "fetched_at": "2026-12-21T21:16:23Z",
       "ok": true
     },
     "arxiv": {
@@ -70,83 +70,203 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-140900",
-        "title": "Potential denial of service and information disclosure vulnerability in HCL Commerce",
+        "id": "CVE-2026-76466",
+        "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:03:59Z",
+        "date": "2026-12-21T20:30:50Z",
         "severity": "CRITICAL",
         "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140900",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156489",
-        "title": "Message template injection in the MCP integration",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:32:09Z",
+        "id": "CVE-2026-50522",
+        "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:30:11Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
+        "score": 9.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50522",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156488",
-        "title": "Message template injection in the logging, Loguru and structlog integrations",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:32:08Z",
+        "id": "CVE-2026-55040",
+        "title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:30:24Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-jr2p-9px8-3rhq",
+        "score": 9.1,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55040",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155750",
-        "title": "XWiki Platform Live Data Macro vulnerable to stored cross-site scripting via the data-config-content-trusted attribute",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:31:32Z",
+        "id": "CVE-2026-154392",
+        "title": "Nexus Repository 3 - Bearer Tokens Not Revoked on User Deletion",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:17:15Z",
+        "severity": "CRITICAL",
+        "score": 9.1,
+        "url": "https://support.sonatype.com/hc/en-us/articles/58676340610963/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155412",
+        "title": "CVE-2026-155412",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:55:31Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-g885-2vv5-38gf",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155412",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-99996",
-        "title": "ntfs: hold the runlist lock while expanding a non-resident attribute",
+        "id": "CVE-2026-155413",
+        "title": "CVE-2026-155413",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:53:41Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155413",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-104935",
+        "title": "CVE-2026-104935",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:32:59Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104935",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150029",
+        "title": "Unrestricted Memory Write via Factory Command Allows Transient Remote Code Execution on KM4 Core",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:18:21Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://www.tp-link.com/us/support/faq/5443/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-119752",
+        "title": "NASA Trick through 25.2.0 Stack-based Buffer Overflow in JSON Variable Server parse_request()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:29:19Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119752",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-97695",
+        "title": "Scrumboy: Broken access control in temporary board claim endpoint allows any authenticated user to permanently hijack another user's board and lock out the original creator",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:58:58Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97695",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-105519",
+        "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:33:12Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-52910",
+        "title": "bpf: Free reuseport cBPF prog after RCU grace period.",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:02:18Z",
+        "date": "2026-12-21T20:31:03Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99996",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-99990",
-        "title": "ALSA: emux: Stop voices before freeing zones in all cases",
+        "id": "CVE-2025-39964",
+        "title": "crypto: af_alg - Disallow concurrent writes in af_alg_sendmsg",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:02:12Z",
+        "date": "2026-12-21T20:30:37Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99990",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39964",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-99986",
-        "title": "drm/amdkfd: fix doorbell allocation race creating duplicate allocations",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:02:08Z",
+        "id": "CVE-2026-155758",
+        "title": "AngularJS XSS via ' ' link URL sanitization bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:18:32Z",
         "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99986",
+        "score": 7.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155758",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-154848",
-        "title": "CVE-2026-154848",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T09:43:26Z",
+        "id": "CVE-2026-94552",
+        "title": "nfdump: Unauthenticated IPFIX Options Template length wrap leads to remote SIGFPE in nfcapd",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:42:15Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154848",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94552",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-145705",
+        "title": "Windows HTTP.sys Information Disclosure Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:33:27Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156819",
+        "title": "CVE-2026-156819",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:17:49Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156819",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156818",
+        "title": "CVE-2026-156818",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:17:40Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156818",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156817",
+        "title": "CVE-2026-156817",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:17:32Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156817",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156816",
+        "title": "CVE-2026-156816",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T20:17:22Z",
+        "severity": "HIGH",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156816",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -754,165 +874,155 @@
     ],
     "hacker_news": [
       {
-        "id": "50984976",
-        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-        "summary": "",
-        "date": "2026-12-21T03:14:44Z",
-        "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-        "discussion_url": "https://news.ycombinator.com/item?id=50984976",
-        "score": 114,
-        "source": "Hacker News"
-      },
-      {
         "id": "50984249",
         "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
         "summary": "",
         "date": "2026-12-21T01:59:29Z",
         "url": "https://words.filippo.io/yubikey-agent-pqc/",
         "discussion_url": "https://news.ycombinator.com/item?id=50984249",
-        "score": 83,
+        "score": 205,
         "source": "Hacker News"
       },
       {
-        "id": "50987826",
-        "title": "Volvo sites hacked to serve iOS exploits",
+        "id": "50996845",
+        "title": "Members of 'ShinyHunters' Hacking Group and Founders of BreachForums Indicted",
         "summary": "",
-        "date": "2026-12-21T08:59:46Z",
-        "url": "https://twitter.com/Scott_Helme/status/2134585459745366241",
-        "discussion_url": "https://news.ycombinator.com/item?id=50987826",
-        "score": 9,
+        "date": "2026-12-21T20:31:58Z",
+        "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+        "discussion_url": "https://news.ycombinator.com/item?id=50996845",
+        "score": 5,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
       {
-        "id": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-        "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
-        "date": "2026-12-21T07:27:23Z",
-        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "id": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+        "date": "2026-12-21T18:53:31Z",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-        "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-        "date": "2026-12-19T07:23:54Z",
-        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "id": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+        "date": "2026-12-21T18:33:29Z",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-        "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-        "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
-        "date": "2026-12-19T06:57:04Z",
-        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "id": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+        "date": "2026-12-21T18:09:44Z",
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
-        "date": "2026-12-19T06:49:06Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "id": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+        "date": "2026-12-21T17:56:57Z",
+        "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-        "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-        "date": "2026-12-18T17:45:31Z",
-        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+        "date": "2026-12-21T15:10:41Z",
+        "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-        "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-        "date": "2026-12-18T17:44:35Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+        "date": "2026-12-21T12:29:54Z",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-        "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
-        "date": "2026-12-18T12:02:23Z",
-        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+        "date": "2026-12-21T12:21:36Z",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-        "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-        "date": "2026-12-18T11:37:38Z",
-        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+        "date": "2026-12-21T11:30:25Z",
+        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
         "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+        "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+        "date": "2026-12-21T21:02:55Z",
+        "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+        "date": "2026-12-21T19:02:59Z",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "title": "LastPass warns of new phishing attacks targeting master passwords",
+        "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+        "date": "2026-12-21T16:01:21Z",
+        "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+        "date": "2026-12-21T15:26:55Z",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+        "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+        "date": "2026-12-21T15:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "title": "Nestlé data breach exposed information of 1 million accounts",
+        "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+        "date": "2026-12-21T12:56:24Z",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "title": "European railway operator Eurostar discloses data breach",
+        "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+        "date": "2026-12-21T11:38:02Z",
+        "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
         "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
         "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
         "date": "2026-12-21T03:53:54Z",
         "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-        "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-        "date": "2026-12-20T15:26:44Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-        "date": "2026-12-19T15:26:32Z",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-        "date": "2026-12-19T15:17:34Z",
-        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-        "date": "2026-12-18T22:41:27Z",
-        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-        "title": "FreshBooks takes accounting platform offline after security threat",
-        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-        "date": "2026-12-18T21:11:31Z",
-        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-        "date": "2026-12-18T20:12:09Z",
-        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-        "title": "Side-channel attack could leak 1Password vault data to any site",
-        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-        "date": "2026-12-18T19:54:51Z",
-        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
         "source": "BleepingComputer"
       }
     ],
