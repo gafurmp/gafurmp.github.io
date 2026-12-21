@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-21T00:40:59Z",
+  "generated_at": "2026-12-21T11:07:38Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-21T00:40:59Z",
+      "fetched_at": "2026-12-21T11:07:38Z",
       "ok": true
     },
     "arxiv": {
@@ -70,153 +70,83 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156245",
-        "title": "TRENDnet TEW-921DAP Action Dispatcher ssi missing authentication",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:30:09Z",
+        "id": "CVE-2026-140900",
+        "title": "Potential denial of service and information disclosure vulnerability in HCL Commerce",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:03:59Z",
         "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140900",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-144471",
-        "title": "dcm4che through 5.35.2 Arbitrary File Write via StoreSCP SOP Instance UID Path Traversal",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:29:10Z",
+        "id": "CVE-2026-156489",
+        "title": "Message template injection in the MCP integration",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:32:09Z",
         "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471",
+        "score": 9.2,
+        "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149145",
-        "title": "Child-org administrator can impersonate an org admin and take over the root org",
+        "id": "CVE-2026-156488",
+        "title": "Message template injection in the logging, Loguru and structlog integrations",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:32:08Z",
+        "severity": "CRITICAL",
+        "score": 9.2,
+        "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-jr2p-9px8-3rhq",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155750",
+        "title": "XWiki Platform Live Data Macro vulnerable to stored cross-site scripting via the data-config-content-trusted attribute",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:30:20Z",
+        "date": "2026-12-21T09:31:32Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149145",
+        "url": "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-g885-2vv5-38gf",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156414",
-        "title": "FFmpeg 5.0 through 9.1 Heap Out-of-Bounds Access via morpho Filter Oversized Structure Input",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:19:21Z",
+        "id": "CVE-2026-99996",
+        "title": "ntfs: hold the runlist lock while expanding a non-resident attribute",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:02:18Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156414",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99996",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:22:48Z",
+        "id": "CVE-2026-99990",
+        "title": "ALSA: emux: Stop voices before freeing zones in all cases",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:02:12Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99990",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:22:47Z",
+        "id": "CVE-2026-99986",
+        "title": "drm/amdkfd: fix doorbell allocation race creating duplicate allocations",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:02:08Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99986",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156417",
-        "title": "FFmpeg 8.0 through 9.1 Heap Buffer Overflow via whisper Filter Oversized Audio Frames",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:19:34Z",
+        "id": "CVE-2026-154848",
+        "title": "CVE-2026-154848",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-21T09:43:26Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156417",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156416",
-        "title": "FFmpeg 5.1 through 9.1 Heap Out-of-Bounds Write via blurdetect Filter Chroma Block Count",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:19:28Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156416",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156410",
-        "title": "FFmpeg 5.0 through 9.1 Heap Buffer Overflow via asoftclip Filter Oversampled Frame Size",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:19:10Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156410",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156408",
-        "title": "FFmpeg 4.1 through 9.1 Heap Buffer Overflow via lensfun Filter Width Height Overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:19:03Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156408",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156405",
-        "title": "FFmpeg through 9.1 Heap Buffer Overflow via afir Filter Partition Buffer Size Overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:18:53Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156405",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156404",
-        "title": "FFmpeg 5.1 through 9.1 Heap Buffer Overflow via siti Filter Buffer Size Overflow on 32-bit Builds",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:18:50Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156404",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156402",
-        "title": "FFmpeg 5.1 through 9.1 Heap Buffer Overflow via avsynctest Source Low Frame Rate",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:18:43Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156402",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156401",
-        "title": "FFmpeg 5.1 through 9.1 Stack Buffer Overflow via chromakey_cuda Filter Alpha Plane Texture",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:18:40Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156401",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156398",
-        "title": "FFmpeg 4.3 through 9.1 Free of Uninitialized Pointer via deshake_opencl Filter Low Frame Rate",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-20T23:18:28Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156398",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154848",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -824,17 +754,45 @@
     ],
     "hacker_news": [
       {
-        "id": "50965782",
-        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "id": "50984976",
+        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
         "summary": "",
-        "date": "2026-12-19T15:15:45Z",
-        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-        "discussion_url": "https://news.ycombinator.com/item?id=50965782",
-        "score": 462,
+        "date": "2026-12-21T03:14:44Z",
+        "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984976",
+        "score": 114,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50984249",
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "summary": "",
+        "date": "2026-12-21T01:59:29Z",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+        "score": 83,
+        "source": "Hacker News"
+      },
+      {
+        "id": "50987826",
+        "title": "Volvo sites hacked to serve iOS exploits",
+        "summary": "",
+        "date": "2026-12-21T08:59:46Z",
+        "url": "https://twitter.com/Scott_Helme/status/2134585459745366241",
+        "discussion_url": "https://news.ycombinator.com/item?id=50987826",
+        "score": 9,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+        "date": "2026-12-21T07:27:23Z",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
         "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -890,17 +848,17 @@
         "date": "2026-12-18T11:37:38Z",
         "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-        "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-        "date": "2026-12-18T11:25:19Z",
-        "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+        "date": "2026-12-21T03:53:54Z",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
         "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -955,14 +913,6 @@
         "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
         "date": "2026-12-18T19:54:51Z",
         "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-        "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-        "date": "2026-12-18T15:00:10Z",
-        "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
         "source": "BleepingComputer"
       }
     ],
