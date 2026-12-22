@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-22T02:51:22Z",
+  "generated_at": "2026-12-22T10:42:49Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-22T02:51:22Z",
+      "fetched_at": "2026-12-22T10:42:49Z",
       "ok": true
     },
     "arxiv": {
@@ -70,203 +70,113 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156590",
-        "title": "D-Link DIR-868L DS-Lite DHCPv6 AFTR Configuration Scripts IPV4.DSLITE.php os command injection",
+        "id": "CVE-2026-156833",
+        "title": "D-Link DIR-882 TR-069 CWMP Client tr069 stun_udp_conn_req_handle stack-based overflow",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T01:15:11Z",
+        "date": "2026-12-22T09:30:22Z",
         "severity": "CRITICAL",
         "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156833",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156589",
-        "title": "TRENDnet TV-IP751WIC lanconfig landap_authentication stack-based overflow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T01:00:15Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156589",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156588",
-        "title": "TRENDnet TEW-751DR UPnP Event cgibin genacgi_main os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:45:14Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156588",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156587",
-        "title": "TRENDnet TV-IP121W hard-coded credentials",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:30:15Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156587",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156591",
-        "title": "D-Link DCS-1100/DCS-1130L Web infMain.sh doIt os command injection",
+        "id": "CVE-2026-155066",
+        "title": "Openshift4/o-cloud-manager-rhel9-operator: openshift5/o-cloud-manager-rhel9-operator: oran-o2ims: potential privilege escalation due to olmv0 rbac role aggregation",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T01:30:15Z",
+        "date": "2026-12-22T10:25:38Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156591",
+        "url": "https://access.redhat.com/errata/RHSA-2026:118192",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156586",
-        "title": "TOTOLINK A3700R cstecgi.cgi setWiFiScheduleCfg stack-based overflow",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:15:14Z",
+        "id": "CVE-2026-85269",
+        "title": "Remote Code Execution in Dataproc Metastore via Unsafe Kryo Deserialization",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-22T09:03:22Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156586",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85269",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156584",
-        "title": "TOTOLINK A3700R cstecgi.cgi mac_del_split out-of-bounds write",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T23:45:13Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156584",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-123004",
-        "title": "CyberPower Systems PowerPanel Business Edition (PPBE) Path Traversal",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:25:09Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123004",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-118856",
-        "title": "AirLink OS trusts a compromised root certificate",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T01:53:31Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118856",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-138610",
-        "title": "Unauthenticated Arbitrary File Read via URL Scheme Injection in AbstractResourcesServlet",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:10:57Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rh4q-96rx-w55f",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155917",
-        "title": "ComfyUI-Easy-Use 1.3.6 through 1.4.2 Code Injection via Simple Math Node Formula",
+        "id": "CVE-2026-155128",
+        "title": "Oadp-non-admin: velero: velero-plugin-for-aws: oadp-non-admin: tenant-controlled aws shared-config allows command execution in velero",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:55:15Z",
+        "date": "2026-12-22T10:25:41Z",
         "severity": "HIGH",
         "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155917",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155128",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-120972",
-        "title": "Samba: smb reauthentication can change the user of an existing session",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T02:08:00Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119884",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150192",
-        "title": "wolfSSL_clear() issue with ephemeral-key flag reset",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T23:57:22Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150192",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-120992",
-        "title": "CyberPower Systems PowerPanel Business Edition (PPBE) Unrestricted Upload of File with Dangerous Type",
+        "id": "CVE-2026-137688",
+        "title": "Qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:24:17Z",
+        "date": "2026-12-22T09:29:46Z",
         "severity": "HIGH",
         "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120992",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137688",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-43500",
-        "title": "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present",
+        "id": "CVE-2026-114015",
+        "title": "CVE-2026-114015",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-22T10:06:37Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114015",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-85041",
+        "title": "Insights-core: insights-core: local privilege escalation due to insufficient validation of executable paths derived from running processes",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T23:32:56Z",
+        "date": "2026-12-22T09:21:42Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43500",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85041",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-39896",
-        "title": "accel/ivpu: Prevent recovery work from being queued during device removal",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-21T23:32:43Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39896",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156585",
-        "title": "TOTOLINK A3700R cstecgi.cgi getCrpcConfig missing authentication",
+        "id": "CVE-2026-145199",
+        "title": "Gstreamer1: gstreamer: uncontrolled recursion in caps/value and flv amf metadata parsing leading to stack exhaustion",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T00:00:22Z",
+        "date": "2026-12-22T10:01:08Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156585",
+        "url": "https://access.redhat.com/errata/RHSA-2026:119863",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-126983",
-        "title": "Samba: smb3_11 aes-128-gmac signing reuses nonces on session binds (multichannel), revealing the ghash key and allowing forged signatures on all channels of the session",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T02:03:35Z",
+        "id": "CVE-2026-107939",
+        "title": "An information disclosure vulnerability affects HCL Commerce",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-22T09:59:02Z",
         "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119884",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107939",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-138115",
-        "title": "AirLink OS in AMM mode does not authenticate LAN clients or AMM tunnel peer",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T02:00:18Z",
+        "id": "CVE-2026-146105",
+        "title": "nvme-auth: validate DH value length when reusing a group",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-22T09:05:42Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138115",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146105",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-137266",
-        "title": "Airlink OS ctrmgr symlink following enables out-of-volume writes",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-22T01:57:43Z",
+        "id": "CVE-2026-151236",
+        "title": "Libtalloc: talloc array functions truncate large element counts to 32 bits",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-22T08:55:37Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137266",
+        "score": 7.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:121381",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -874,37 +784,57 @@
     ],
     "hacker_news": [
       {
-        "id": "50997270",
-        "title": "Portugal's largest bank shuts website and app after cyberattack",
-        "summary": "",
-        "date": "2026-12-21T20:57:27Z",
-        "url": "https://www.cgd.pt/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50997270",
-        "score": 202,
-        "source": "Hacker News"
-      },
-      {
-        "id": "50997945",
-        "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-        "summary": "",
-        "date": "2026-12-21T21:46:34Z",
-        "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-        "discussion_url": "https://news.ycombinator.com/item?id=50997945",
-        "score": 54,
-        "source": "Hacker News"
-      },
-      {
         "id": "50998800",
         "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
         "summary": "",
         "date": "2026-12-21T22:56:11Z",
         "url": "https://iacr.org/policy/ai_statement.html",
         "discussion_url": "https://news.ycombinator.com/item?id=50998800",
-        "score": 48,
+        "score": 90,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+        "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+        "date": "2026-12-22T08:51:20Z",
+        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+        "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+        "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+        "date": "2026-12-22T07:33:08Z",
+        "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+        "date": "2026-12-22T02:39:40Z",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+        "date": "2026-12-22T02:28:11Z",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+        "date": "2026-12-22T02:26:28Z",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
         "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -928,49 +858,25 @@
         "date": "2026-12-21T18:09:44Z",
         "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-        "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-        "date": "2026-12-21T17:56:57Z",
-        "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-        "date": "2026-12-21T15:10:41Z",
-        "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-        "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-        "date": "2026-12-21T12:29:54Z",
-        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-        "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-        "date": "2026-12-21T12:21:36Z",
-        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-        "date": "2026-12-21T11:30:25Z",
-        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+        "date": "2026-12-22T10:05:05Z",
+        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+        "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+        "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+        "date": "2026-12-22T09:01:11Z",
+        "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
         "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -1017,22 +923,6 @@
         "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
         "date": "2026-12-21T15:01:11Z",
         "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-        "title": "Nestlé data breach exposed information of 1 million accounts",
-        "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-        "date": "2026-12-21T12:56:24Z",
-        "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-        "title": "European railway operator Eurostar discloses data breach",
-        "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-        "date": "2026-12-21T11:38:02Z",
-        "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
         "source": "BleepingComputer"
       }
     ],
