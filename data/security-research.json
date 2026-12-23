@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-23T01:42:23Z",
+  "generated_at": "2026-12-23T10:48:27Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-23T10:48:27Z",
       "ok": true
     },
     "arxiv": {
@@ -70,83 +70,73 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-134753",
-        "title": "dsniff through 2.5a2 Integer Underflow Out-of-Bounds Write via decode_sniffer()",
+        "id": "CVE-2026-154499",
+        "title": "Joomla Extension - icagenda.com - Authentication bypass via password hash used as login token in the Autologin plugin in iCagenda extension 3.2.0-4.0.18",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T10:17:13Z",
+        "severity": "CRITICAL",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154499",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-154712",
+        "title": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:04:02Z",
+        "date": "2026-12-23T10:27:38Z",
         "severity": "HIGH",
         "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134753",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154712",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-157172",
-        "title": "NASA CryptoLib TM Security Processing crypto_tm.c Crypto_TM_Do_Decrypt integer underflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:45:16Z",
+        "id": "CVE-2026-139082",
+        "title": "Bluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T09:50:51Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157172",
+        "score": 8.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139082",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-157171",
-        "title": "NASA CryptoLib crypto_aos.c Crypto_AOS_ProcessSecurity integer underflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:30:11Z",
+        "id": "CVE-2026-146303",
+        "title": "misc: fastrpc: avoid duplicate DMA mappings in fastrpc_create_maps()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T09:51:00Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157171",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146303",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-147424",
-        "title": "Io.netty/netty-buffer: netty: several unpooled numeric accessors skip the index bounds check, causing out-of-bounds native memory access on direct buffers",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:14:52Z",
+        "id": "CVE-2026-139085",
+        "title": "Bluetooth: L2CAP: fix race condition in l2cap_sock_shutdown()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T09:50:53Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:120604",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139085",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-147419",
-        "title": "Io.netty/netty-codec-http: netty: http request-line injection of control characters (htab, nul, vt, ff, del) via httputil.isencodingsafestartlinetoken (incomplete fix of cve-2025-67735)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:14:51Z",
+        "id": "CVE-2026-152760",
+        "title": "Org.jgroups:jgroups: jgroups x509token shared cipher race, token replay, and case-insensitive secret comparison",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T10:18:30Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:120604",
+        "score": 7.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152760",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-147407",
-        "title": "Io.netty/netty-handler: netty: trustmanager(file/inputstream) ignores openssl trusted certificate restrictions, so rejected cas become trust anchors",
+        "id": "CVE-2026-158501",
+        "title": "Snappy-java: snappy-java: out-of-bounds write in bitshuffle.unshuffle(bytebuffer)",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:14:44Z",
+        "date": "2026-12-23T10:05:33Z",
         "severity": "HIGH",
         "score": 7.4,
-        "url": "https://access.redhat.com/errata/RHSA-2026:120604",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-147818",
-        "title": "Open-Generative-AI Desktop 2.1.0 DOM XSS via Wan2GP MCP Server",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:04:06Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-147409",
-        "title": "Io.netty/netty-buffer: netty: race in adaptivepoolingallocator can cause a buffer overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T00:14:50Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://access.redhat.com/errata/RHSA-2026:120604",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158501",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -752,29 +742,24 @@
         "source": "CISA KEV"
       }
     ],
-    "hacker_news": [
+    "hacker_news": [],
+    "rss_0": [
       {
-        "id": "51006467",
-        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-        "summary": "",
-        "date": "2026-12-22T13:37:05Z",
-        "url": "https://lwn.net/Articles/1115634/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51006467",
-        "score": 160,
-        "source": "Hacker News"
+        "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+        "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+        "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+        "date": "2026-12-23T08:21:46Z",
+        "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+        "source": "The Hacker News"
       },
       {
-        "id": "51009012",
-        "title": "W3C Security incident of 19–20 December 2026",
-        "summary": "",
-        "date": "2026-12-22T16:23:26Z",
-        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51009012",
-        "score": 75,
-        "source": "Hacker News"
-      }
-    ],
-    "rss_0": [
+        "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+        "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+        "date": "2026-12-23T08:06:55Z",
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
         "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -794,7 +779,7 @@
       {
         "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
         "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
         "date": "2026-12-22T14:53:38Z",
         "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
         "source": "The Hacker News"
@@ -822,25 +807,33 @@
         "date": "2026-12-22T08:51:20Z",
         "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-        "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-        "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-        "date": "2026-12-22T07:33:08Z",
-        "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-        "date": "2026-12-22T02:39:40Z",
-        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+        "date": "2026-12-23T10:40:05Z",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "date": "2026-12-23T09:34:17Z",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+        "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+        "date": "2026-12-23T08:30:49Z",
+        "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
         "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -879,30 +872,6 @@
         "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
         "date": "2026-12-22T15:36:47Z",
         "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-        "title": "Archetyp dark web marketplace admin gets nine years in prison",
-        "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-        "date": "2026-12-22T12:17:34Z",
-        "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-        "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-        "date": "2026-12-22T11:11:31Z",
-        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-        "date": "2026-12-22T10:05:05Z",
-        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
         "source": "BleepingComputer"
       }
     ],
