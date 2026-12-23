@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-23T10:48:27Z",
+  "generated_at": "2026-12-23T19:16:15Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-23T10:48:27Z",
+      "fetched_at": "2026-12-23T19:16:15Z",
       "ok": true
     },
     "arxiv": {
@@ -70,77 +70,217 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-154499",
-        "title": "Joomla Extension - icagenda.com - Authentication bypass via password hash used as login token in the Autologin plugin in iCagenda extension 3.2.0-4.0.18",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T10:17:13Z",
+        "id": "CVE-2026-158192",
+        "title": "Agent-sandbox/agent-sandbox-rhel9-operator: kubernetes-sigs-agent-sandbox: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:24:59Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154499",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-154712",
-        "title": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T10:27:38Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154712",
+        "id": "CVE-2026-158191",
+        "title": "Openshift-sandboxed-containers/osc-rhel9-operator: sandboxed-containers-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:24:59Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-139082",
-        "title": "Bluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T09:50:51Z",
-        "severity": "HIGH",
-        "score": 8.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139082",
+        "id": "CVE-2026-158189",
+        "title": "Multicluster-globalhub/multicluster-globalhub-rhel9-operator: multicluster-global-hub: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:24:53Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-146303",
-        "title": "misc: fastrpc: avoid duplicate DMA mappings in fastrpc_create_maps()",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T09:51:00Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146303",
+        "id": "CVE-2026-155139",
+        "title": "Kmm/kernel-module-management-rhel9-operator: kernel-module-management: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:44:41Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://access.redhat.com/errata/RHSA-2026:119803",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-139085",
-        "title": "Bluetooth: L2CAP: fix race condition in l2cap_sock_shutdown()",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T09:50:53Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139085",
+        "id": "CVE-2026-155818",
+        "title": "Zbtlink WG3526 and Z8103AX webapi set_wifi_client Unauthenticated Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:28:33Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-152760",
-        "title": "Org.jgroups:jgroups: jgroups x509token shared cipher race, token replay, and case-insensitive secret comparison",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T10:18:30Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152760",
+        "id": "CVE-2026-154989",
+        "title": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:49:09Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154989",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158501",
-        "title": "Snappy-java: snappy-java: out-of-bounds write in bitshuffle.unshuffle(bytebuffer)",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T10:05:33Z",
+        "id": "CVE-2026-154967",
+        "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:45:00Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154967",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158196",
+        "title": "Openshift4-dev-preview-beta/openperouter-rhel9-operator: openperouter: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:04:22Z",
         "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158501",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158196",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158983",
+        "title": "Webmin through 2.680 Incorrect Authorization via Missing Sudo Check in miniserv",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:41:14Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158985",
+        "title": "AnQiCMS 3.5.2 before 3.8.1 Account Takeover via ApiResetUserPassword",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:41:11Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158985",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155490",
+        "title": "Migration-toolkit-virtualization/mtv-controller-rhel9: migration-toolkit-virtualization/mtv-rhel9-operator: migration toolkit for virtualization: privilege escalation via olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:18:31Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://access.redhat.com/errata/RHSA-2026:121558",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-102614",
+        "title": "Tcpreplay: Heap buffer overflow via sizeof(pointer) bounds-check bug in tcprewrite fragroute tcp_opt module",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:07:03Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102614",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-102749",
+        "title": "Tcpreplay: Heap buffer overflow in tcprewrite fragroute ip6_opt module when inserting IPv6 extension headers",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:45:58Z",
+        "severity": "HIGH",
+        "score": 8.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102749",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158552",
+        "title": "Xorux LPAR2RRD Upgrade upgrade.sh code download",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:30:13Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158552",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158194",
+        "title": "Rhcl-1/rhcl-rhel9-operator: kuadrant-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:30:00Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158194",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158193",
+        "title": "Rhbac-4/hawtio-rhel9-operator: rhbac-4/hawtio-operator-bundle: hawtio-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T18:29:52Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158193",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158981",
+        "title": "Apollo 3.0.0 through 3.1.0 Incorrect Authorization via User Access Token Namespace Scope",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-23T17:41:16Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158981",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-156442",
+        "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-23. Review vendor guidance and apply mitigations by 2026-12-26.",
+        "date": "2026-12-23",
+        "due_date": "2026-12-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+        "vendor_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-156441",
+        "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-23. Review vendor guidance and apply mitigations by 2026-12-26.",
+        "date": "2026-12-23",
+        "due_date": "2026-12-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+        "vendor_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-144980",
+        "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-23. Review vendor guidance and apply mitigations by 2026-12-26.",
+        "date": "2026-12-23",
+        "due_date": "2026-12-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
+        "vendor_url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-125615",
+        "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-23. Review vendor guidance and apply mitigations by 2026-12-26.",
+        "date": "2026-12-23",
+        "due_date": "2026-12-26",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+        "vendor_url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-145459",
         "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
@@ -700,116 +840,129 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
         "vendor_url": "https://www.drupal.org/sa-core-2026-019",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-129243",
-        "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
-        "date": "2026-11-27",
-        "due_date": "2026-11-30",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243",
-        "vendor_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-120705",
-        "title": "OSGeo GeoServer XML Injection Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
-        "date": "2026-11-27",
-        "due_date": "2026-11-30",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705",
-        "vendor_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-133469",
-        "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133469",
-        "vendor_url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-133324",
-        "title": "Mitel MiCollab Not Failing Securely Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-25. Review vendor guidance and apply mitigations by 2026-11-28.",
-        "date": "2026-11-25",
-        "due_date": "2026-11-28",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133324",
-        "vendor_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-        "source": "CISA KEV"
       }
     ],
-    "hacker_news": [],
+    "hacker_news": [
+      {
+        "id": "51026753",
+        "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+        "summary": "",
+        "date": "2026-12-23T18:20:05Z",
+        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51026753",
+        "score": 28,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51027277",
+        "title": "Apple appears to have ended iOS 26 security updates, forcing users toward iOS 27",
+        "summary": "",
+        "date": "2026-12-23T18:56:11Z",
+        "url": "https://macdailynews.com/2026/12/22/apple-appears-to-have-ended-ios-26-security-updates-forcing-older-devices-toward-ios-27/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51027277",
+        "score": 5,
+        "source": "Hacker News"
+      }
+    ],
     "rss_0": [
       {
-        "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-        "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-        "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
-        "date": "2026-12-23T08:21:46Z",
-        "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+        "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+        "date": "2026-12-23T16:50:51Z",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-        "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-        "date": "2026-12-23T08:06:55Z",
-        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "id": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+        "date": "2026-12-23T16:09:00Z",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-        "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-        "date": "2026-12-22T17:42:41Z",
-        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "id": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+        "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+        "date": "2026-12-23T15:43:25Z",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-        "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-        "date": "2026-12-22T17:31:20Z",
-        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "id": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+        "date": "2026-12-23T15:29:06Z",
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
-        "date": "2026-12-22T14:53:38Z",
-        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+        "date": "2026-12-23T12:56:04Z",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-        "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
-        "date": "2026-12-22T12:01:04Z",
-        "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+        "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+        "date": "2026-12-23T12:16:48Z",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-        "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-        "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-        "date": "2026-12-22T12:00:00Z",
-        "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+        "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+        "date": "2026-12-23T12:09:21Z",
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-        "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-        "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
-        "date": "2026-12-22T08:51:20Z",
-        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "id": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+        "title": "Why Helpdesk Verification Has to Work Both Ways",
+        "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+        "date": "2026-12-23T11:43:04Z",
+        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
         "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+        "date": "2026-12-23T18:33:14Z",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+        "date": "2026-12-23T17:40:49Z",
+        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+        "date": "2026-12-23T15:00:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+        "date": "2026-12-23T13:54:39Z",
+        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
         "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -840,38 +993,6 @@
         "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
         "date": "2026-12-22T22:32:06Z",
         "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-        "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-        "date": "2026-12-22T21:25:12Z",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-        "title": "German police investigate teen behind AI-built Prime Market drug platform",
-        "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-        "date": "2026-12-22T18:50:58Z",
-        "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-        "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-        "date": "2026-12-22T16:32:08Z",
-        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-        "date": "2026-12-22T15:36:47Z",
-        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
         "source": "BleepingComputer"
       }
     ],
