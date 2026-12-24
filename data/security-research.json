@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-24T10:53:09Z",
+  "generated_at": "2026-12-24T19:12:14Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-24T10:53:09Z",
+      "fetched_at": "2026-12-24T19:12:14Z",
       "ok": true
     },
     "arxiv": {
@@ -70,33 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156215",
-        "title": "D-Link DIR-1260 anweb action_traceroute os command injection",
+        "id": "CVE-2026-157897",
+        "title": "SeaDoc sdoc-server through 3.0.11 Prototype Pollution via update-document Operation Paths",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T09:43:07Z",
+        "date": "2026-12-24T16:02:26Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149298",
-        "title": "Foxit Admin Console Phee Message Bus Missing Authentication Cross-Tenant Authorization Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T08:32:14Z",
+        "id": "CVE-2026-159548",
+        "title": "Ptp-operator: ptp-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T18:05:04Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149298",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159548",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159327",
-        "title": "Pandora TAR extractor records unsanitized file paths enabling path traversal",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T09:32:18Z",
+        "id": "CVE-2026-159537",
+        "title": "Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 Stored XSS via Helm Chart Home URL",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T16:48:47Z",
         "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159327",
+        "score": 8.5,
+        "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-rxm8-qc6h-3c8h",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159272",
+        "title": "bensonarts GalleryCMS Session Authentication config.php hard-coded key",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T17:45:09Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159272",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159552",
+        "title": "CVE-2026-159552",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T17:26:33Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159552",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T17:23:27Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T17:23:25Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159271",
+        "title": "the-book-group_admin edu_mall_java_api edu-mall_orderField-sql-injection_EN.md sql injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T17:00:12Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159271",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159270",
+        "title": "alldatacenter alldata service-data-dts JobInfoController.java execute os command injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T16:45:11Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159270",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159269",
+        "title": "SepineTam mcp-for-stata stata_do do.py _execute_windows_with_monitors os command injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T16:15:11Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159269",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-116181",
+        "title": "vLLM 0.20.1 before 0.29.0 DoS and GPU Out-of-Bounds Write via stop_token_ids",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T16:02:24Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-w9r6-29q4-pvpr",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159163",
+        "title": "Docspell 0.38.0 through 0.44.0 Path Traversal via ZipImpl.unzipZipFile",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T15:47:46Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159163",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -705,6 +795,30 @@
     "hacker_news": [],
     "rss_0": [
       {
+        "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+        "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+        "date": "2026-12-24T16:02:30Z",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+        "date": "2026-12-24T14:09:37Z",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+        "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+        "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+        "date": "2026-12-24T14:06:20Z",
+        "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+        "source": "The Hacker News"
+      },
+      {
         "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
         "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
         "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
@@ -743,33 +857,33 @@
         "date": "2026-12-23T19:36:16Z",
         "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-        "date": "2026-12-23T16:50:51Z",
-        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-        "date": "2026-12-23T16:09:00Z",
-        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-        "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-        "date": "2026-12-23T15:43:25Z",
-        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "date": "2026-12-24T14:00:43Z",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "date": "2026-12-24T13:02:50Z",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+        "date": "2026-12-24T10:50:25Z",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
         "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -808,30 +922,6 @@
         "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
         "date": "2026-12-23T17:40:49Z",
         "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-        "date": "2026-12-23T15:00:10Z",
-        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-        "title": "Game marketplace itch.io discloses data breach affecting early users",
-        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-        "date": "2026-12-23T13:54:39Z",
-        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-        "title": "Financial services giant Voya discloses data breach affecting advisors",
-        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-        "date": "2026-12-23T10:40:05Z",
-        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
         "source": "BleepingComputer"
       }
     ],
@@ -926,6 +1016,14 @@
       }
     ],
     "rss_2": [
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+        "title": "Anthropic’s 222 Cryptography Research Results",
+        "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns…",
+        "date": "2026-12-24T12:07:47Z",
+        "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+        "source": "Schneier on Security"
+      },
       {
         "id": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
         "title": "New Cryptanalytic Results Against ECC",
