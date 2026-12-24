@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T19:16:15Z",
+  "generated_at": "2026-12-24T01:48:46Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-23T19:16:15Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-23T01:42:23Z",
+      "fetched_at": "2026-12-24T01:48:46Z",
       "ok": true
     }
   },
@@ -70,173 +70,123 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-158192",
-        "title": "Agent-sandbox/agent-sandbox-rhel9-operator: kubernetes-sigs-agent-sandbox: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:24:59Z",
+        "id": "CVE-2026-155099",
+        "title": "Potential Memory-Safety Issue in Bundled Third-Party Java Runtime Base64 Decoding Affects MongoDB Ops Manager",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:50:35Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
+        "score": 9.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158191",
-        "title": "Openshift-sandboxed-containers/osc-rhel9-operator: sandboxed-containers-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:24:59Z",
+        "id": "CVE-2026-102883",
+        "title": "esm.sh: Path traversal via package.json main field reads arbitrary host files",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:38:17Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102883",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158189",
-        "title": "Multicluster-globalhub/multicluster-globalhub-rhel9-operator: multicluster-global-hub: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:24:53Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155139",
-        "title": "Kmm/kernel-module-management-rhel9-operator: kernel-module-management: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:44:41Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119803",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155818",
-        "title": "Zbtlink WG3526 and Z8103AX webapi set_wifi_client Unauthenticated Command Injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:28:33Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-154989",
-        "title": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:49:09Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154989",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-154967",
-        "title": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:45:00Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154967",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158196",
-        "title": "Openshift4-dev-preview-beta/openperouter-rhel9-operator: openperouter: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:04:22Z",
+        "id": "CVE-2026-102545",
+        "title": "esm.sh: Private npm registry credentials are forwarded to cross-origin tarball URLs",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:51:24Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158196",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102545",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158983",
-        "title": "Webmin through 2.680 Incorrect Authorization via Missing Sudo Check in miniserv",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:41:14Z",
+        "id": "CVE-2026-158803",
+        "title": "Gitolite 3.0 before 3.6.16 Access Rule Bypass via Non-Canonical Repository Names",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:32:04Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158803",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158985",
-        "title": "AnQiCMS 3.5.2 before 3.8.1 Account Takeover via ApiResetUserPassword",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:41:11Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158985",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155490",
-        "title": "Migration-toolkit-virtualization/mtv-controller-rhel9: migration-toolkit-virtualization/mtv-rhel9-operator: migration toolkit for virtualization: privilege escalation via olmv0 rbac role aggregation",
+        "id": "CVE-2026-152213",
+        "title": "Openshift-serverless-1/logic-rhel9-operator: kogito-serverless-operator: potential privilege escalation due to olmv0 rbac role aggregation",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:18:31Z",
+        "date": "2026-12-24T00:24:37Z",
         "severity": "HIGH",
         "score": 8.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:121558",
+        "url": "https://access.redhat.com/errata/RHSA-2026:122503",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102614",
-        "title": "Tcpreplay: Heap buffer overflow via sizeof(pointer) bounds-check bug in tcprewrite fragroute tcp_opt module",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:07:03Z",
+        "id": "CVE-2026-102889",
+        "title": "Ferret Has SSRF via Insecure Default HTTP Policy",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:59:52Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102614",
+        "score": 7.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102889",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102749",
-        "title": "Tcpreplay: Heap buffer overflow in tcprewrite fragroute ip6_opt module when inserting IPv6 extension headers",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:45:58Z",
+        "id": "CVE-2026-138374",
+        "title": "AsyncSSH 2.7.0 before 2.24.2 Argument Injection via ProxyCommand Token Substitution",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:31:54Z",
         "severity": "HIGH",
-        "score": 8.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102749",
+        "score": 7.7,
+        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-54qj-68m2-5346",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158552",
-        "title": "Xorux LPAR2RRD Upgrade upgrade.sh code download",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:30:13Z",
+        "id": "CVE-2026-138377",
+        "title": "AsyncSSH 1.13.1 before 2.24.2 Improper Certificate Validation via known_client_hosts",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:31:58Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158552",
+        "score": 7.6,
+        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158194",
-        "title": "Rhcl-1/rhcl-rhel9-operator: kuadrant-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:30:00Z",
+        "id": "CVE-2026-151769",
+        "title": "AsyncSSH 1.13.1 before 2.24.2 Authentication Bypass via Host-Based Authentication",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:32:01Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158194",
+        "score": 7.4,
+        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-q4wc-j7xw-w4wp",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158193",
-        "title": "Rhbac-4/hawtio-rhel9-operator: rhbac-4/hawtio-operator-bundle: hawtio-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+        "id": "CVE-2026-138376",
+        "title": "AsyncSSH 1.13.1 before 2.24.2 Improper Authentication via Host-Based Auth Key Carry-Over",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:31:57Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158329",
+        "title": "Mage AI through 0.9.81 Missing Authentication via /api/events and /api/event_matchers",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T00:32:03Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158329",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-136453",
+        "title": "browser-use before 1.0.0 Allowlist Bypass via _is_url_match",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T18:29:52Z",
+        "date": "2026-12-24T00:31:53Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158193",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158981",
-        "title": "Apollo 3.0.0 through 3.1.0 Incorrect Authorization via User Access Token Namespace Scope",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-23T17:41:16Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158981",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -842,29 +792,16 @@
         "source": "CISA KEV"
       }
     ],
-    "hacker_news": [
-      {
-        "id": "51026753",
-        "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-        "summary": "",
-        "date": "2026-12-23T18:20:05Z",
-        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51026753",
-        "score": 28,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51027277",
-        "title": "Apple appears to have ended iOS 26 security updates, forcing users toward iOS 27",
-        "summary": "",
-        "date": "2026-12-23T18:56:11Z",
-        "url": "https://macdailynews.com/2026/12/22/apple-appears-to-have-ended-ios-26-security-updates-forcing-older-devices-toward-ios-27/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51027277",
-        "score": 5,
-        "source": "Hacker News"
-      }
-    ],
+    "hacker_news": [],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+        "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+        "date": "2026-12-23T19:36:16Z",
+        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
         "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -920,17 +857,25 @@
         "date": "2026-12-23T12:09:21Z",
         "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-        "title": "Why Helpdesk Verification Has to Work Both Ways",
-        "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
-        "date": "2026-12-23T11:43:04Z",
-        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+        "date": "2026-12-23T20:56:29Z",
+        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+        "date": "2026-12-23T20:19:22Z",
+        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
         "title": "W3C resets all account passwords after hackers breach its systems",
@@ -978,25 +923,57 @@
         "date": "2026-12-23T09:34:17Z",
         "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
         "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-        "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-        "date": "2026-12-23T08:30:49Z",
-        "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-        "date": "2026-12-22T22:32:06Z",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-        "source": "BleepingComputer"
       }
     ],
     "cryptography_papers": [
+      {
+        "id": "2612.37141v1",
+        "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
+        "summary": "Moving a fleet from ML-KEM to its code-based backup, HQC, can push its TLS gateways into metastable failure: devices abandon attempts the gateway keeps computing, and retries sustain the backlog. We measure this on nginx, Apache and bare-metal ARM gateways, model it and test remedies against predictions recorded and hashed before each test; later sessions were also third-party time-stamped. Work conservation gives a sufficient no-timeout deadline for an idealized single-core fluid gateway, and a second, one…",
+        "date": "2026-12-22T14:18:09Z",
+        "url": "https://arxiv.org/abs/2612.37141v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.36612v1",
+        "title": "Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark",
+        "summary": "We investigate automated malware family classification by applying supervised learning to static features from Windows Portable Executable (PE) binaries. Evaluating over 82,000 samples across 400+ families in the condensed MABEL v2.10 corpus, we address three literature challenges: experimental bias and leakage, label noise, and concept drift. First, we train and tune thirteen classifiers via Optuna's Tree-structured Parzen Estimator under a strict anti-leakage protocol; gradient-boosted trees lead, with XGBoost…",
+        "date": "2026-12-22T09:19:45Z",
+        "url": "https://arxiv.org/abs/2612.36612v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.36304v1",
+        "title": "Semi-Quantum Money from Trapdoor One-Way Permutations",
+        "summary": "The learning with errors (LWE) assumption underlies many quantum cryptographic primitives with classical communication. Recent work has established the post-quantum security of the NOVY statistically hiding commitment scheme (CRYPTO 1992) from trapdoor one-way permutations (TDOWPs). A coherent execution of NOVY provides a form of remote state preparation similar to that used in LWE-based constructions, but with more rounds of classical interaction. This suggests an alternative route to these quantum cryptographic…",
+        "date": "2026-12-22T05:18:51Z",
+        "url": "https://arxiv.org/abs/2612.36304v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.35946v1",
+        "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
+        "summary": "Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Errors (LWE) is a problem particularly well-suited to cryptography by identifying its source of hardness and thereby providing strong guarantees regarding its difficulty. Regev's framework has also proved to be useful in demonstrating quantum advantages. We extend Regev's reduction to a much more general context using objects from Delsarte's…",
+        "date": "2026-12-21T22:24:32Z",
+        "url": "https://arxiv.org/abs/2612.35946v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.35711v1",
+        "title": "CATA-KEY: Compromise-Aware Trust-Adaptive Authenticated Key Establishment Framework for Smart Grids",
+        "summary": "Smart grid deployments require authenticated key establishment for millions of field devices with varying computational capabilities and risks of compromise. Existing schemes commonly rely on fixed handshakes, imposing the same cryptographic cost on trusted and suspicious nodes while lacking independent authentication when identity credentials are compromised. This paper presents CATA-KEY, a compromise-aware, trust-adaptive authenticated key establishment framework for smart grids. The server evaluates node trust…",
+        "date": "2026-12-21T19:28:23Z",
+        "url": "https://arxiv.org/abs/2612.35711v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.35590v1",
+        "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+        "summary": "In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims to investigate and evaluate well-known assessment tools on an open testbed of 16 TLS, SSH, and MQTT server configurations with 108 predefined properties. It also measured the default key exchange of client applications along with merged network, certificate, and source-code scans into a Cryptography Bill of Materials (CBOM). Results indicated…",
+        "date": "2026-12-21T18:54:38Z",
+        "url": "https://arxiv.org/abs/2612.35590v1",
+        "source": "arXiv · cs.CR"
+      },
       {
         "id": "2612.35142v1",
         "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
@@ -1035,94 +1012,6 @@
         "summary": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular…",
         "date": "2026-12-20T15:15:43Z",
         "url": "https://arxiv.org/abs/2612.33376v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33342v1",
-        "title": "SD-JWCom: Efficient JSON Web Commitment for Selective Disclosure with Proof Non-Transferability",
-        "summary": "The IETF JOSE framework provides the classical security properties, Confidentiality, Authenticity and Non-repudiation for JSON-formatted data. However, it does not guarantee one arising and critical security requirement in practice, i.e., Selective Disclosure. This paper formalizes a cryptographic primitive, JSON Web Commitment (JWC), with the goal of protecting Selective Disclosure and Proof Non-transferability of JSON-formatted data, for extending the JOSE framework. We revisit existing related solutions…",
-        "date": "2026-12-20T14:49:25Z",
-        "url": "https://arxiv.org/abs/2612.33342v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33110v1",
-        "title": "Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study",
-        "summary": "Static security analyzers are the first automated line of defense for Model Context Protocol (MCP) servers, yet their value has not been measured against controlled ground truth. We present muMCP, a mutation-based framework in which a 30-operator catalog injects single-site security-property violations into MCP servers, a five-gate runtime Security Oracle proves each violation on an independent evidence channel, and a strict attribution protocol scores each analyzer on the same corpus. On a synthetic development…",
-        "date": "2026-12-20T10:36:49Z",
-        "url": "https://arxiv.org/abs/2612.33110v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33042v1",
-        "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
-        "summary": "Large language models now generate cryptographic code, and NIST has standardized the post-quantum ML-KEM as FIPS 203 and the lightweight Ascon as SP 800-232, replacing the round-three Kyber and Ascon v1.2 submissions. With CryptoCTBench, a benchmark for LLM-generated implementations of both standards, we ask whether models implement the superseded versions, whether their correct code is constant-time on the processors it targets, whether prompting helps, and whether a passing self-test can hide a broken cipher.…",
-        "date": "2026-12-20T09:07:01Z",
-        "url": "https://arxiv.org/abs/2612.33042v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.32948v1",
-        "title": "Multiplayer Lotteries Without Advanced Cryptography",
-        "summary": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no…",
-        "date": "2026-12-20T07:07:35Z",
-        "url": "https://arxiv.org/abs/2612.32948v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.32380v1",
-        "title": "Sniffing Large Language Models Over the Air",
-        "summary": "Recent works show that packet sizes and timing can reveal parts of a large language model (LLM) response or the topic of a conversation, even when the traffic is encrypted. Existing attacks operate on IP packets, on TLS records, or on the per-token timing of a stream. We propose TokenSniffer, a passive attack that detects LLM usage, identifies the model and the provider, and recognizes the task category from encrypted 802.11 frames, without access to the user's device or to the Wi-Fi credentials. Through…",
-        "date": "2026-12-19T16:33:00Z",
-        "url": "https://arxiv.org/abs/2612.32380v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.32281v1",
-        "title": "Compact Assumption-Robust Post-Quantum Signatures",
-        "summary": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response polynomial without either being transmitted. With matching framing, salt/tag length and response encoding, full recovery adds no bytes to the lattice signature format. We…",
-        "date": "2026-12-19T15:24:57Z",
-        "url": "https://arxiv.org/abs/2612.32281v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.31627v1",
-        "title": "One Miss Is All You Need: High Speed Continuous Key Agreement",
-        "summary": "Modern end-to-end encryption relies almost exclusively on public-key cryptography for key establishment, creating a single class of security assumptions threatened by quantum computing, cryptanalysis, and compromised trust. To hedge against these threats, we advocate complementary key establishment under diverse security assumptions by combining multipath transmission with high-speed continuous key agreement. Rather than assuming a permanently unobserved path, this approach expands an adversary's interception…",
-        "date": "2026-12-18T20:39:56Z",
-        "url": "https://arxiv.org/abs/2612.31627v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.31358v1",
-        "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
-        "summary": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four.…",
-        "date": "2026-12-18T18:58:44Z",
-        "url": "https://arxiv.org/abs/2612.31358v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.31308v1",
-        "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-        "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access…",
-        "date": "2026-12-18T18:37:45Z",
-        "url": "https://arxiv.org/abs/2612.31308v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.31216v1",
-        "title": "Coverage Illusion: Measuring Android TLS Instrumentation Gaps",
-        "summary": "TLS encryption provides much-needed privacy and security for Internet traffic. However, it also renders transmitted data opaque to users and researchers, creating conditions in which privacy harms can occur undetected. On desktop browsers and iOS, platform-enforced constraints centralize TLS handling within a single inspectable TLS stack, enabling tractable traffic analysis. In contrast, Android permits apps to bundle arbitrary TLS libraries, making traffic instrumentation a persistent challenge. While previous…",
-        "date": "2026-12-18T17:44:24Z",
-        "url": "https://arxiv.org/abs/2612.31216v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.31188v1",
-        "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
-        "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1…",
-        "date": "2026-12-18T17:22:49Z",
-        "url": "https://arxiv.org/abs/2612.31188v1",
         "source": "arXiv · cs.CR"
       }
     ],
