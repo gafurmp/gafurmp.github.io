@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-24T01:48:46Z",
+  "generated_at": "2026-12-24T10:53:09Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-24T10:53:09Z",
       "ok": true
     },
     "arxiv": {
@@ -70,123 +70,33 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-155099",
-        "title": "Potential Memory-Safety Issue in Bundled Third-Party Java Runtime Base64 Decoding Affects MongoDB Ops Manager",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:50:35Z",
+        "id": "CVE-2026-156215",
+        "title": "D-Link DIR-1260 anweb action_traceroute os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T09:43:07Z",
         "severity": "CRITICAL",
-        "score": 9.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-102883",
-        "title": "esm.sh: Path traversal via package.json main field reads arbitrary host files",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:38:17Z",
-        "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102883",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-102545",
-        "title": "esm.sh: Private npm registry credentials are forwarded to cross-origin tarball URLs",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:51:24Z",
+        "id": "CVE-2026-149298",
+        "title": "Foxit Admin Console Phee Message Bus Missing Authentication Cross-Tenant Authorization Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T08:32:14Z",
         "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102545",
+        "score": 8.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149298",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158803",
-        "title": "Gitolite 3.0 before 3.6.16 Access Rule Bypass via Non-Canonical Repository Names",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:32:04Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158803",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152213",
-        "title": "Openshift-serverless-1/logic-rhel9-operator: kogito-serverless-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:24:37Z",
-        "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://access.redhat.com/errata/RHSA-2026:122503",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-102889",
-        "title": "Ferret Has SSRF via Insecure Default HTTP Policy",
+        "id": "CVE-2026-159327",
+        "title": "Pandora TAR extractor records unsanitized file paths enabling path traversal",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:59:52Z",
+        "date": "2026-12-24T09:32:18Z",
         "severity": "HIGH",
         "score": 7.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102889",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-138374",
-        "title": "AsyncSSH 2.7.0 before 2.24.2 Argument Injection via ProxyCommand Token Substitution",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:31:54Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-54qj-68m2-5346",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-138377",
-        "title": "AsyncSSH 1.13.1 before 2.24.2 Improper Certificate Validation via known_client_hosts",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:31:58Z",
-        "severity": "HIGH",
-        "score": 7.6,
-        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-151769",
-        "title": "AsyncSSH 1.13.1 before 2.24.2 Authentication Bypass via Host-Based Authentication",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:32:01Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-q4wc-j7xw-w4wp",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-138376",
-        "title": "AsyncSSH 1.13.1 before 2.24.2 Improper Authentication via Host-Based Auth Key Carry-Over",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:31:57Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158329",
-        "title": "Mage AI through 0.9.81 Missing Authentication via /api/events and /api/event_matchers",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:32:03Z",
-        "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158329",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-136453",
-        "title": "browser-use before 1.0.0 Allowlist Bypass via _is_url_match",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T00:31:53Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159327",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -795,6 +705,38 @@
     "hacker_news": [],
     "rss_0": [
       {
+        "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+        "date": "2026-12-24T09:24:19Z",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+        "date": "2026-12-24T09:24:16Z",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+        "date": "2026-12-24T06:32:03Z",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+        "date": "2026-12-24T05:48:28Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "source": "The Hacker News"
+      },
+      {
         "id": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
         "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
         "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
@@ -825,41 +767,17 @@
         "date": "2026-12-23T15:43:25Z",
         "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-        "date": "2026-12-23T15:29:06Z",
-        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-        "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-        "date": "2026-12-23T12:56:04Z",
-        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-        "date": "2026-12-23T12:16:48Z",
-        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-        "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
-        "date": "2026-12-23T12:09:21Z",
-        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+        "date": "2026-12-24T09:49:51Z",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -914,14 +832,6 @@
         "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
         "date": "2026-12-23T10:40:05Z",
         "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-        "date": "2026-12-23T09:34:17Z",
-        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
         "source": "BleepingComputer"
       }
     ],
