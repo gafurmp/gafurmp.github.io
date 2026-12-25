@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-25T11:00:35Z",
+  "generated_at": "2026-12-25T18:57:36Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-25T11:00:35Z",
+      "fetched_at": "2026-12-25T18:57:36Z",
       "ok": true
     },
     "arxiv": {
@@ -70,63 +70,193 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-159657",
-        "title": "OpenAirInterface oai-cn5g-smf Nsmf_EventExposure Subscriptions API smf-http2-server.cpp uncaught exception",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T10:00:09Z",
+        "id": "CVE-2026-160039",
+        "title": "CVE-2026-160039",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T17:14:22Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159657",
+        "score": 8.8,
+        "url": "https://github.com/HexaCluster/pg_dbms_job/releases/tag/v2.2",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159545",
-        "title": "D-Link DIR-X3000Z BusyBox backup urldecode algorithmic complexity",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T08:45:13Z",
+        "id": "CVE-2026-160023",
+        "title": "Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:07Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159545",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160023",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-94234",
-        "title": "CVE-2026-94234",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T08:29:13Z",
+        "id": "CVE-2026-160024",
+        "title": "Websoft9 before 2.4.7 Missing Authentication via apphub API Key Skip List",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:06Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94234",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160024",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159543",
-        "title": "D-Link DIR-1260 anweb recursion",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T08:15:24Z",
+        "id": "CVE-2026-160025",
+        "title": "Websoft9 before 2.4.7 Hard-coded API Key in apphub Control-Plane API",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:05Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159543",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160025",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-150432",
-        "title": "OutSystems Ultimate PDF/UltimatePDF_ExternalLogic PrintPDF_ToRest/PrintPDF_ToS3/ScreenshotPNG UrlUtils.cs IsValidHttpsUri server-side request forgery",
+        "id": "CVE-2026-157153",
+        "title": "WordPress LeadConnector plugin < 4.0.10 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:41Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157153",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152469",
+        "title": "WordPress Abandoned Cart Lite for WooCommerce plugin < 7.0.1 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:41Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152469",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160021",
+        "title": "Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:09Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-584c-cjmv-mg24",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160020",
+        "title": "ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:10Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://github.com/akitaonrails/ai-jail/security/advisories/GHSA-xhv7-ff72-4jx9",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160022",
+        "title": "Taskosaur before 0.1.4 Cross-Tenant Authorization Bypass via organizationId in RolesGuard",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:08Z",
+        "severity": "HIGH",
+        "score": 7.6,
+        "url": "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-29c7-fmfw-v3v3",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T08:15:44Z",
+        "date": "2026-12-25T17:22:59Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150432",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T17:22:58Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160027",
+        "title": "FastapiAdmin before 3.5.3 Authorization Bypass via ids in CRUDBase.delete",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:03Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160027",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-157196",
+        "title": "WordPress WPMobile.App plugin < 11.100 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:10:50Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157196",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152578",
+        "title": "WordPress Webba Booking plugin < 6.5.14 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:42Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152578",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-157142",
+        "title": "WordPress Automatic Domain Changer plugin < 3.0.2 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:42Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157142",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152561",
+        "title": "WordPress Flexible Subscriptions plugin < 1.8.15 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:41Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152561",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-157189",
+        "title": "WordPress Conversios.io plugin < 7.2.31 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T14:00:41Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157189",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-159651",
         "title": "CVE-2026-159651",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T08:15:02Z",
+        "date": "2026-12-25T17:45:07Z",
         "severity": "HIGH",
         "score": 7.0,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160028",
+        "title": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 Out-of-Bounds Write via usb_parse_config()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T15:31:02Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://github.com/barebox/barebox/security/advisories/GHSA-c7qr-8rm7-6ch6",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -734,13 +864,13 @@
     ],
     "hacker_news": [
       {
-        "id": "51043148",
-        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "id": "51048325",
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
         "summary": "",
-        "date": "2026-12-24T21:42:31Z",
-        "url": "https://calif.io/research/airdrop",
-        "discussion_url": "https://news.ycombinator.com/item?id=51043148",
-        "score": 327,
+        "date": "2026-12-25T11:12:12Z",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "discussion_url": "https://news.ycombinator.com/item?id=51048325",
+        "score": 197,
         "source": "Hacker News"
       },
       {
@@ -750,21 +880,75 @@
         "date": "2026-12-25T02:49:27Z",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
         "discussion_url": "https://news.ycombinator.com/item?id=51045551",
-        "score": 122,
+        "score": 183,
         "source": "Hacker News"
       },
       {
-        "id": "51045685",
-        "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+        "id": "51049698",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
         "summary": "",
-        "date": "2026-12-25T03:09:24Z",
-        "url": "https://github.com/Ionavel/WPSplinter-askey",
-        "discussion_url": "https://news.ycombinator.com/item?id=51045685",
-        "score": 24,
+        "date": "2026-12-25T14:05:26Z",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+        "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+        "score": 57,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51050386",
+        "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+        "summary": "",
+        "date": "2026-12-25T15:19:36Z",
+        "url": "https://news.ycombinator.com/item?id=51050386",
+        "discussion_url": "https://news.ycombinator.com/item?id=51050386",
+        "score": 47,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51052163",
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "summary": "",
+        "date": "2026-12-25T18:11:04Z",
+        "url": "https://news.ycombinator.com/item?id=51052163",
+        "discussion_url": "https://news.ycombinator.com/item?id=51052163",
+        "score": 6,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51051727",
+        "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "summary": "",
+        "date": "2026-12-25T17:35:19Z",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51051727",
+        "score": 6,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+        "date": "2026-12-25T18:28:52Z",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+        "date": "2026-12-25T17:19:21Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+        "date": "2026-12-25T15:53:47Z",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
         "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -804,33 +988,17 @@
         "date": "2026-12-25T05:46:28Z",
         "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-        "date": "2026-12-24T16:02:30Z",
-        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-        "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-        "date": "2026-12-24T14:09:37Z",
-        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-        "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-        "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-        "date": "2026-12-24T14:06:20Z",
-        "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "date": "2026-12-25T15:21:32Z",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
         "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -885,14 +1053,6 @@
         "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
         "date": "2026-12-23T20:19:22Z",
         "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-        "title": "W3C resets all account passwords after hackers breach its systems",
-        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-        "date": "2026-12-23T18:33:14Z",
-        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
         "source": "BleepingComputer"
       }
     ],
