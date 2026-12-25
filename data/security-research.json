@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24T19:12:14Z",
+  "generated_at": "2026-12-25T01:43:01Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-24T19:12:14Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-24T01:48:46Z",
+      "fetched_at": "2026-12-25T01:43:01Z",
       "ok": true
     }
   },
@@ -70,60 +70,60 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-157897",
-        "title": "SeaDoc sdoc-server through 3.0.11 Prototype Pollution via update-document Operation Paths",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T16:02:26Z",
+        "id": "CVE-2026-159612",
+        "title": "Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T22:15:35Z",
         "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897",
+        "score": 9.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159612",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159548",
-        "title": "Ptp-operator: ptp-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T18:05:04Z",
+        "id": "CVE-2026-159296",
+        "title": "Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-24T22:30:08Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159548",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159296",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159537",
-        "title": "Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 Stored XSS via Helm Chart Home URL",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T16:48:47Z",
+        "id": "CVE-2026-159334",
+        "title": "HarnessRouter Console selfhost-auth.ts default credentials",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T00:00:36Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-rxm8-qc6h-3c8h",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159334",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159272",
-        "title": "bensonarts GalleryCMS Session Authentication config.php hard-coded key",
+        "id": "CVE-2026-159341",
+        "title": "PENTAMIS MIS-Final-Project project_file.php sql injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T17:45:09Z",
+        "date": "2026-12-25T01:30:09Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159272",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159341",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159552",
-        "title": "CVE-2026-159552",
+        "id": "CVE-2026-159336",
+        "title": "itsourcecode Stock Management System core.php missing authentication",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T17:26:33Z",
+        "date": "2026-12-25T00:30:17Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159552",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159336",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T17:23:27Z",
+        "date": "2026-12-24T23:20:58Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -133,60 +133,50 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T17:23:25Z",
+        "date": "2026-12-24T23:20:57Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159271",
-        "title": "the-book-group_admin edu_mall_java_api edu-mall_orderField-sql-injection_EN.md sql injection",
+        "id": "CVE-2026-159331",
+        "title": "Securo-Finance Securo JWT Authentication config.py hard-coded key",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T17:00:12Z",
+        "date": "2026-12-24T23:15:13Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159271",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159331",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159270",
-        "title": "alldatacenter alldata service-data-dts JobInfoController.java execute os command injection",
+        "id": "CVE-2026-159295",
+        "title": "D-Link DIR-1260 anweb cpe_end_point missing authentication",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T16:45:11Z",
+        "date": "2026-12-24T22:15:09Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159270",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159295",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159269",
-        "title": "SepineTam mcp-for-stata stata_do do.py _execute_windows_with_monitors os command injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T16:15:11Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159269",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-116181",
-        "title": "vLLM 0.20.1 before 0.29.0 DoS and GPU Out-of-Bounds Write via stop_token_ids",
+        "id": "CVE-2026-134923",
+        "title": "Self-node-remediation: self-node-remediation: namespace editors can reboot nodes and delete pods in other namespaces via selfnoderemediation cr",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T16:02:24Z",
+        "date": "2026-12-24T23:45:59Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-w9r6-29q4-pvpr",
+        "url": "https://access.redhat.com/errata/RHSA-2026:119820",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159163",
-        "title": "Docspell 0.38.0 through 0.44.0 Path Traversal via ZipImpl.unzipZipFile",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T15:47:46Z",
+        "id": "CVE-2026-159651",
+        "title": "CVE-2026-159651",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T01:04:06Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159163",
+        "score": 7.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -792,12 +782,23 @@
         "source": "CISA KEV"
       }
     ],
-    "hacker_news": [],
+    "hacker_news": [
+      {
+        "id": "51043148",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "summary": "",
+        "date": "2026-12-24T21:42:31Z",
+        "url": "https://calif.io/research/airdrop",
+        "discussion_url": "https://news.ycombinator.com/item?id=51043148",
+        "score": 127,
+        "source": "Hacker News"
+      }
+    ],
     "rss_0": [
       {
         "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-        "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
         "date": "2026-12-24T16:02:30Z",
         "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
         "source": "The Hacker News"
@@ -861,6 +862,14 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "date": "2026-12-24T20:35:45Z",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
@@ -915,23 +924,95 @@
         "date": "2026-12-23T18:33:14Z",
         "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
         "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-        "date": "2026-12-23T17:40:49Z",
-        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "source": "BleepingComputer"
       }
     ],
     "cryptography_papers": [
+      {
+        "id": "2612.39540v1",
+        "title": "Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques",
+        "summary": "Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU against a malicious sender in the standard one-way setting remains notoriously challenging. Existing constructions rely heavily on expensive public-key operations to extract the sender's effective input and enforce consistency across protocol phases, creating substantial performance bottlenecks. In this paper, we present the first linear ($O(n)$) one-way PSU protocol secure…",
+        "date": "2026-12-23T17:15:49Z",
+        "url": "https://arxiv.org/abs/2612.39540v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.39344v1",
+        "title": "Beyond the Handshake: Unsupervised C2 Detection in TLS 1.3",
+        "summary": "The increasing adoption of TLS 1.3 severely limits the plaintext information available for network inspection, making the detection of Command and Control (C2) communications particularly challenging. C2 denotes the encrypted channels through which an adversary maintains remote control over an already compromised host, issuing commands to it and collecting data in return. Existing approaches either rely on handshake fields that are progressively encrypted (fingerprinting), require active interaction with the…",
+        "date": "2026-12-23T15:27:13Z",
+        "url": "https://arxiv.org/abs/2612.39344v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.39335v1",
+        "title": "Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography",
+        "summary": "We study the circuit size needed to distinguish a uniform list of $n$ strings of $m$ bits each from one with a planted $k$-XOR or $k$-SUM solution. We choose $k$ positions uniformly at random and sample the list uniformly subject to the chosen entries having zero XOR or zero sum modulo $2^m$, respectively. For every fixed depth $d$ and growing $k=n^{o(1)}$, circuits of size at most $n^{c_d k}$ have advantage at most $n^{-c_d k}$ for some $c_d>0$. This holds for every $m$ and both parities of $k$. At $m=\\lceil…",
+        "date": "2026-12-23T15:22:49Z",
+        "url": "https://arxiv.org/abs/2612.39335v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.39024v1",
+        "title": "Continuous Authentication via Keystroke Biometrics with TempCharBERT",
+        "summary": "TempCharBERT combines a pre-trained language model with keystroke timing to verify users from natural free text, making it a strong candidate for continuous authentication. Deploying it requires both an evaluation protocol representative of a user population and a path from model scores to access decisions. We evaluate TempCharBERT across a 30-user cohort under a training regime with no duplicated or synthetic samples. A longer training budget reduces the average Equal Error Rate from 17% to 15%, and…",
+        "date": "2026-12-23T12:46:25Z",
+        "url": "https://arxiv.org/abs/2612.39024v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38844v1",
+        "title": "Program Synthesis from Hidden Test Suites",
+        "summary": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are…",
+        "date": "2026-12-23T11:09:41Z",
+        "url": "https://arxiv.org/abs/2612.38844v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38273v1",
+        "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+        "summary": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths. In the enumerated leaf language, no fixed policy both resists a joint break of…",
+        "date": "2026-12-23T04:02:02Z",
+        "url": "https://arxiv.org/abs/2612.38273v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38191v1",
+        "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
+        "summary": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice synchronized multi-signatures (Squirrel, Chipmunk, Lemur, Lemur+) certify only a list of keys, and the only lattice weighted threshold signature needs two signing…",
+        "date": "2026-12-23T02:34:22Z",
+        "url": "https://arxiv.org/abs/2612.38191v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38128v1",
+        "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+        "summary": "Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify that the disclosure was necessary, and a direct check would expose the provider's proprietary workflow. We present NeedProof, which makes disclosure necessity provable without revealing the workflow. The agent registers a commitment to its workflow graph once.…",
+        "date": "2026-12-23T01:19:28Z",
+        "url": "https://arxiv.org/abs/2612.38128v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38071v1",
+        "title": "Public-Key Cryptography in $\\mathsf{AC}^0$ against $\\mathsf{AC}^0$ from Circuit Lower Bounds",
+        "summary": "Can public-key encryption be computed by constant-depth circuits, the class AC0, and still be secure against every constant-depth adversary, with no computational assumption at all? Degwekar, Vaikuntanathan, and Vasudevan (CRYPTO 2016) built pseudorandom generators, secret-key encryption and collision-resistant hash functions in this unconditional AC0 setting, and they asked whether public-key encryption is possible there as well. We answer their question affirmatively, and our schemes are the first public-key…",
+        "date": "2026-12-23T00:04:06Z",
+        "url": "https://arxiv.org/abs/2612.38071v1",
+        "source": "arXiv · cs.CR"
+      },
       {
         "id": "2612.37141v1",
         "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
         "summary": "Moving a fleet from ML-KEM to its code-based backup, HQC, can push its TLS gateways into metastable failure: devices abandon attempts the gateway keeps computing, and retries sustain the backlog. We measure this on nginx, Apache and bare-metal ARM gateways, model it and test remedies against predictions recorded and hashed before each test; later sessions were also third-party time-stamped. Work conservation gives a sufficient no-timeout deadline for an idealized single-core fluid gateway, and a second, one…",
         "date": "2026-12-22T14:18:09Z",
         "url": "https://arxiv.org/abs/2612.37141v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.38117v1",
+        "title": "SMT-Guided Low-Rank Defense Against Data Poisoning in Vertical Federated Learning",
+        "summary": "Vertical federated learning (VFL) enables organi zations holding disjoint feature sets for common samples to train a joint model without exposing raw features. This feature partitioned protocol also creates a distinctive attack surface: a malicious client can poison its uploaded embeddings while preserving clean-test accuracy, implanting a backdoor in the server model. We propose SMT-LRGuard, an algorithm that detects and repairs poisoned client-sample embeddings during VFL training. Its premise is that a batch…",
+        "date": "2026-12-22T14:12:40Z",
+        "url": "https://arxiv.org/abs/2612.38117v1",
         "source": "arXiv · cs.CR"
       },
       {
@@ -980,38 +1061,6 @@
         "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result…",
         "date": "2026-12-21T16:29:59Z",
         "url": "https://arxiv.org/abs/2612.35142v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.34679v1",
-        "title": "Verifiable Information-Theoretic HSS over General Adversary Structures",
-        "summary": "Homomorphic secret sharing (HSS) is a cryptographic framework enabling clients to distribute private inputs among multiple servers. These servers subsequently evaluate a function over the shares without compromising the confidentiality of the underlying data. In an additive HSS scheme, the final result is reconstructed by summing the output shares provided by the servers. Although efficient, standard HSS assumes that servers follow the protocol honestly. Verifiable HSS (VHSS) adds a layer of security by requiring…",
-        "date": "2026-12-21T12:40:20Z",
-        "url": "https://arxiv.org/abs/2612.34679v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33652v1",
-        "title": "VIPER: Scalable Volume Tracking for Economic Safety and Accountability",
-        "summary": "Proof-of-Stake blockchains secure hundreds of billions of dollars. To protect these funds, they deter forks by slashing validators that sign conflicting blocks, yet each colluding validator risks only its own stake. Since a fork can double-spend far more, recent protocols cap the value that can be safely finalized within an attack window, measured as the gross sum of all transfers. However, the gross sum overestimates the value at risk: a swap of equal value exposes nothing, and a chain of payments is at risk…",
-        "date": "2026-12-20T20:55:19Z",
-        "url": "https://arxiv.org/abs/2612.33652v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33442v1",
-        "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
-        "summary": "When an AI agent operates as an OAuth client, the IETF Transaction Tokens draft permits issuers to incorporate request values into signed claims without verifying their provenance. An adversary who steers the agent's inputs can obtain valid signatures over adversarial claims and gain unauthorized access even in fully compliant deployments, a vulnerability we term claim laundering. We formalize a steerable agent that retains uncompromised keys and faithfully executes the protocol while its request values are…",
-        "date": "2026-12-20T16:17:36Z",
-        "url": "https://arxiv.org/abs/2612.33442v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.33376v1",
-        "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",
-        "summary": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular…",
-        "date": "2026-12-20T15:15:43Z",
-        "url": "https://arxiv.org/abs/2612.33376v1",
         "source": "arXiv · cs.CR"
       }
     ],
