@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-25T01:43:01Z",
+  "generated_at": "2026-12-25T11:00:35Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-25T01:43:01Z",
+      "fetched_at": "2026-12-25T11:00:35Z",
       "ok": true
     },
     "arxiv": {
@@ -70,110 +70,60 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-159612",
-        "title": "Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T22:15:35Z",
-        "severity": "CRITICAL",
-        "score": 9.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159612",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-159296",
-        "title": "Linksys MR7350 Web Server lighttpd-rainier-conf.lua resource consumption",
+        "id": "CVE-2026-159657",
+        "title": "OpenAirInterface oai-cn5g-smf Nsmf_EventExposure Subscriptions API smf-http2-server.cpp uncaught exception",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T22:30:08Z",
+        "date": "2026-12-25T10:00:09Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159296",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159657",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159334",
-        "title": "HarnessRouter Console selfhost-auth.ts default credentials",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T00:00:36Z",
+        "id": "CVE-2026-159545",
+        "title": "D-Link DIR-X3000Z BusyBox backup urldecode algorithmic complexity",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T08:45:13Z",
         "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159334",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159545",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159341",
-        "title": "PENTAMIS MIS-Final-Project project_file.php sql injection",
+        "id": "CVE-2026-94234",
+        "title": "CVE-2026-94234",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T08:29:13Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94234",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159543",
+        "title": "D-Link DIR-1260 anweb recursion",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-25T08:15:24Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159543",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150432",
+        "title": "OutSystems Ultimate PDF/UltimatePDF_ExternalLogic PrintPDF_ToRest/PrintPDF_ToS3/ScreenshotPNG UrlUtils.cs IsValidHttpsUri server-side request forgery",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T01:30:09Z",
+        "date": "2026-12-25T08:15:44Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159341",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-159336",
-        "title": "itsourcecode Stock Management System core.php missing authentication",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T00:30:17Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159336",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T23:20:58Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T23:20:57Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-159331",
-        "title": "Securo-Finance Securo JWT Authentication config.py hard-coded key",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T23:15:13Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159331",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-159295",
-        "title": "D-Link DIR-1260 anweb cpe_end_point missing authentication",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T22:15:09Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159295",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-134923",
-        "title": "Self-node-remediation: self-node-remediation: namespace editors can reboot nodes and delete pods in other namespaces via selfnoderemediation cr",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-24T23:45:59Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://access.redhat.com/errata/RHSA-2026:119820",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150432",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-159651",
         "title": "CVE-2026-159651",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T01:04:06Z",
+        "date": "2026-12-25T08:15:02Z",
         "severity": "HIGH",
         "score": 7.0,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651",
@@ -790,11 +740,71 @@
         "date": "2026-12-24T21:42:31Z",
         "url": "https://calif.io/research/airdrop",
         "discussion_url": "https://news.ycombinator.com/item?id=51043148",
-        "score": 127,
+        "score": 327,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51045551",
+        "title": "Zerotier Data Security Incident",
+        "summary": "",
+        "date": "2026-12-25T02:49:27Z",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "discussion_url": "https://news.ycombinator.com/item?id=51045551",
+        "score": 122,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51045685",
+        "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+        "summary": "",
+        "date": "2026-12-25T03:09:24Z",
+        "url": "https://github.com/Ionavel/WPSplinter-askey",
+        "discussion_url": "https://news.ycombinator.com/item?id=51045685",
+        "score": 24,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+        "date": "2026-12-25T10:01:01Z",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+        "date": "2026-12-25T09:15:38Z",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+        "date": "2026-12-25T06:53:34Z",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+        "date": "2026-12-25T06:09:38Z",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+        "date": "2026-12-25T05:46:28Z",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
         "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -817,46 +827,6 @@
         "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
         "date": "2026-12-24T14:06:20Z",
         "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-        "date": "2026-12-24T09:24:19Z",
-        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-        "date": "2026-12-24T09:24:16Z",
-        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-        "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-        "date": "2026-12-24T06:32:03Z",
-        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-        "date": "2026-12-24T05:48:28Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-        "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-        "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
-        "date": "2026-12-23T19:36:16Z",
-        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
         "source": "The Hacker News"
       }
     ],
