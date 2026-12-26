@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26T01:40:43Z",
+  "generated_at": "2026-12-26T10:33:17Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-26T10:33:17Z",
       "ok": true
     },
     "arxiv": {
@@ -70,120 +70,40 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-103052",
-        "title": "CVE-2026-103052",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:59:42Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150062",
-        "title": "CVE-2026-150062",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:42:04Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-108172",
-        "title": "CVE-2026-108172",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T22:41:15Z",
-        "severity": "CRITICAL",
-        "score": 9.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108172",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-112890",
-        "title": "CVE-2026-112890",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:32:10Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112890",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-110355",
-        "title": "CVE-2026-110355",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:23:39Z",
-        "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110355",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150061",
-        "title": "CVE-2026-150061",
+        "id": "CVE-2026-105084",
+        "title": "CVE-2026-105084",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:43:57Z",
+        "date": "2026-12-26T05:22:12Z",
         "severity": "CRITICAL",
         "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150061",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105084",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160039",
-        "title": "CVE-2026-160039",
+        "id": "CVE-2026-159023",
+        "title": "WordPress Order Limit for WooCommerce plugin < 4.0.2 - Cross Site Request Forgery (CSRF) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T17:14:22Z",
+        "date": "2026-12-26T09:10:43Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://github.com/HexaCluster/pg_dbms_job/releases/tag/v2.2",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159023",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160020",
-        "title": "ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T15:31:10Z",
+        "id": "CVE-2026-158759",
+        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Request Forgery (CSRF) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T08:00:42Z",
         "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://github.com/akitaonrails/ai-jail/security/advisories/GHSA-xhv7-ff72-4jx9",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-132820",
-        "title": "CVE-2026-132820",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T20:06:04Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132820",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-124454",
-        "title": "CVE-2026-124454",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:13:40Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124454",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-144715",
-        "title": "CVE-2026-144715",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T22:29:27Z",
-        "severity": "HIGH",
-        "score": 8.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144715",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158759",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:22:38Z",
+        "date": "2026-12-26T05:20:15Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -193,50 +113,110 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T23:22:36Z",
+        "date": "2026-12-26T05:20:14Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-132817",
-        "title": "CVE-2026-132817",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T20:13:42Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132817",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-132813",
-        "title": "CVE-2026-132813",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T19:50:13Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132813",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-109079",
-        "title": "CVE-2026-109079",
+        "id": "CVE-2026-158477",
+        "title": "WordPress Simple Payment plugin < 2.5.25 - Cross Site Scripting (XSS) vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T00:13:23Z",
+        "date": "2026-12-26T08:00:43Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109079",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158477",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159651",
-        "title": "CVE-2026-159651",
+        "id": "CVE-2026-158770",
+        "title": "WordPress Appointment Hour Booking plugin < 1.6.19 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T08:00:43Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158770",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158763",
+        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T08:00:43Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158763",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158764",
+        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T08:00:42Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158764",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152581",
+        "title": "WordPress weForms plugin < 1.6.32 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T05:35:09Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152581",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-150978",
+        "title": "WordPress Car Rental Manager plugin < 1.5.11 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T05:34:43Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150978",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152474",
+        "title": "WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T05:34:30Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152474",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158654",
+        "title": "WordPress Testimonial Slider plugin < 3.0.6 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T05:34:17Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158654",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-152525",
+        "title": "WordPress Everest Backup plugin < 2.3.19 - Cross Site Scripting (XSS) vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T05:02:19Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152525",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-71197",
+        "title": "CVE-2026-71197",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-25T17:45:07Z",
+        "date": "2026-12-26T05:25:49Z",
         "severity": "HIGH",
         "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651",
+        "url": "https://security.openstack.org/ossa/OSSA-2026-038.html",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -850,7 +830,7 @@
         "date": "2026-12-25T11:12:12Z",
         "url": "https://japan.kfc.co.jp/news_release/8208",
         "discussion_url": "https://news.ycombinator.com/item?id=51048325",
-        "score": 236,
+        "score": 249,
         "source": "Hacker News"
       },
       {
@@ -860,7 +840,7 @@
         "date": "2026-12-25T02:49:27Z",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
         "discussion_url": "https://news.ycombinator.com/item?id=51045551",
-        "score": 191,
+        "score": 199,
         "source": "Hacker News"
       },
       {
@@ -870,7 +850,7 @@
         "date": "2026-12-25T14:05:26Z",
         "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
         "discussion_url": "https://news.ycombinator.com/item?id=51049698",
-        "score": 130,
+        "score": 193,
         "source": "Hacker News"
       },
       {
@@ -880,7 +860,7 @@
         "date": "2026-12-25T15:19:36Z",
         "url": "https://news.ycombinator.com/item?id=51050386",
         "discussion_url": "https://news.ycombinator.com/item?id=51050386",
-        "score": 105,
+        "score": 117,
         "source": "Hacker News"
       },
       {
@@ -890,11 +870,37 @@
         "date": "2026-12-25T17:35:19Z",
         "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
         "discussion_url": "https://news.ycombinator.com/item?id=51051727",
-        "score": 44,
+        "score": 70,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51057430",
+        "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+        "summary": "",
+        "date": "2026-12-26T04:32:09Z",
+        "url": "https://github.com/frizzoot/Scuro",
+        "discussion_url": "https://news.ycombinator.com/item?id=51057430",
+        "score": 5,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+        "date": "2026-12-26T08:47:44Z",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+        "date": "2026-12-26T06:46:11Z",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
         "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -941,22 +947,6 @@
         "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
         "date": "2026-12-25T09:15:38Z",
         "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-        "date": "2026-12-25T06:53:34Z",
-        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-        "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-        "date": "2026-12-25T06:09:38Z",
-        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
         "source": "The Hacker News"
       }
     ],
