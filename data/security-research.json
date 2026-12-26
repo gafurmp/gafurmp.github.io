@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26T10:33:17Z",
+  "generated_at": "2026-12-26T17:49:47Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-26T10:33:17Z",
+      "fetched_at": "2026-12-26T17:49:47Z",
       "ok": true
     },
     "arxiv": {
@@ -70,40 +70,100 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-105084",
-        "title": "CVE-2026-105084",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:22:12Z",
+        "id": "CVE-2026-156692",
+        "title": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T16:39:33Z",
         "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105084",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156692",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159023",
-        "title": "WordPress Order Limit for WooCommerce plugin < 4.0.2 - Cross Site Request Forgery (CSRF) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T09:10:43Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159023",
+        "id": "CVE-2026-156691",
+        "title": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T17:24:13Z",
+        "severity": "CRITICAL",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158759",
-        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Request Forgery (CSRF) vulnerability",
+        "id": "CVE-2026-156699",
+        "title": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T08:00:42Z",
+        "date": "2026-12-26T17:06:18Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158759",
+        "url": "https://github.com/RomanaBW/BwPostman/security/advisories/GHSA-g5c4-7w2v-x7h5",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155584",
+        "title": "Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers through the AJAX endpoint in EasyDiscuss extension 1.0.0-5.0.20",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T16:43:34Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155584",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156685",
+        "title": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T17:20:21Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156687",
+        "title": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T17:18:48Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156686",
+        "title": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T17:09:40Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156686",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156694",
+        "title": "Joomla Extension - vcmb.fr - PHP code injection through element values in the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T16:30:59Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156694",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-156695",
+        "title": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T16:38:25Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156695",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:20:15Z",
+        "date": "2026-12-26T17:24:28Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -113,110 +173,30 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:20:14Z",
+        "date": "2026-12-26T17:24:27Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158477",
-        "title": "WordPress Simple Payment plugin < 2.5.25 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T08:00:43Z",
+        "id": "CVE-2026-160078",
+        "title": "Lautaro Angelico WebEngine CMS User Account Change class.account.php passwordRecoveryVerificationProcess improper authentication",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T15:15:13Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158477",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160078",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158770",
-        "title": "WordPress Appointment Hour Booking plugin < 1.6.19 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T08:00:43Z",
+        "id": "CVE-2026-155702",
+        "title": "Joomla Extension - stackideas.com - Arbitrary file deletion through the profile avatar in EasyDiscuss extension 1.0.0-5.0.20",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-26T16:26:57Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158770",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158763",
-        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T08:00:43Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158763",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158764",
-        "title": "WordPress VikBooking Hotel Booking Engine & PMS plugin < 1.8.25 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T08:00:42Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158764",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152581",
-        "title": "WordPress weForms plugin < 1.6.32 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:35:09Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152581",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-150978",
-        "title": "WordPress Car Rental Manager plugin < 1.5.11 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:34:43Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150978",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152474",
-        "title": "WordPress Thim Elementor Kit plugin < 1.5.2 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:34:30Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152474",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-158654",
-        "title": "WordPress Testimonial Slider plugin < 3.0.6 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:34:17Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158654",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-152525",
-        "title": "WordPress Everest Backup plugin < 2.3.19 - Cross Site Scripting (XSS) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:02:19Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152525",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-71197",
-        "title": "CVE-2026-71197",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T05:25:49Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://security.openstack.org/ossa/OSSA-2026-038.html",
+        "score": 7.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155702",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -824,43 +804,13 @@
     ],
     "hacker_news": [
       {
-        "id": "51048325",
-        "title": "KFC Japan breach exposes up to 17.45M app accounts",
-        "summary": "",
-        "date": "2026-12-25T11:12:12Z",
-        "url": "https://japan.kfc.co.jp/news_release/8208",
-        "discussion_url": "https://news.ycombinator.com/item?id=51048325",
-        "score": 249,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51045551",
-        "title": "Zerotier Data Security Incident",
-        "summary": "",
-        "date": "2026-12-25T02:49:27Z",
-        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "discussion_url": "https://news.ycombinator.com/item?id=51045551",
-        "score": 199,
-        "source": "Hacker News"
-      },
-      {
         "id": "51049698",
         "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
         "summary": "",
         "date": "2026-12-25T14:05:26Z",
         "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
         "discussion_url": "https://news.ycombinator.com/item?id=51049698",
-        "score": 193,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51050386",
-        "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-        "summary": "",
-        "date": "2026-12-25T15:19:36Z",
-        "url": "https://news.ycombinator.com/item?id=51050386",
-        "discussion_url": "https://news.ycombinator.com/item?id=51050386",
-        "score": 117,
+        "score": 206,
         "source": "Hacker News"
       },
       {
@@ -870,17 +820,37 @@
         "date": "2026-12-25T17:35:19Z",
         "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
         "discussion_url": "https://news.ycombinator.com/item?id=51051727",
-        "score": 70,
+        "score": 78,
         "source": "Hacker News"
       },
       {
-        "id": "51057430",
-        "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+        "id": "51060935",
+        "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
         "summary": "",
-        "date": "2026-12-26T04:32:09Z",
-        "url": "https://github.com/frizzoot/Scuro",
-        "discussion_url": "https://news.ycombinator.com/item?id=51057430",
-        "score": 5,
+        "date": "2026-12-26T13:43:39Z",
+        "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+        "discussion_url": "https://news.ycombinator.com/item?id=51060935",
+        "score": 72,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51061402",
+        "title": "We are investigating a security incident affecting the Gem platform",
+        "summary": "",
+        "date": "2026-12-26T14:28:07Z",
+        "url": "https://status.gem.com",
+        "discussion_url": "https://news.ycombinator.com/item?id=51061402",
+        "score": 65,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51062716",
+        "title": "Global Blackboard service outage due to security incident",
+        "summary": "",
+        "date": "2026-12-26T16:09:16Z",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "discussion_url": "https://news.ycombinator.com/item?id=51062716",
+        "score": 47,
         "source": "Hacker News"
       }
     ],
@@ -952,6 +922,30 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "date": "2026-12-26T16:49:38Z",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "date": "2026-12-26T15:32:34Z",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "date": "2026-12-26T14:31:40Z",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
         "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
         "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
@@ -989,30 +983,6 @@
         "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
         "date": "2026-12-24T10:50:25Z",
         "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "title": "MongoDB warns of critical flaw enabling admin password resets",
-        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-        "date": "2026-12-24T09:49:51Z",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-        "date": "2026-12-23T20:56:29Z",
-        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "title": "Australian agencies pause online services over holidays to thwart hackers",
-        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-        "date": "2026-12-23T20:19:22Z",
-        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
         "source": "BleepingComputer"
       }
     ],
