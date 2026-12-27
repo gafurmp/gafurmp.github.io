@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-26T22:21:48Z",
+  "generated_at": "2026-12-27T06:26:30Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-26T22:21:48Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-26T01:40:43Z",
+      "fetched_at": "2026-12-27T06:26:30Z",
       "ok": true
     }
   },
@@ -70,133 +70,173 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-160415",
-        "title": "Volumio before 4.264 Unauthenticated OS Command Injection via Socket.IO callMethod",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:34Z",
+        "id": "CVE-2023-7028",
+        "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T04:08:10Z",
         "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-7028",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160414",
-        "title": "OpenSign through 3.3.3 Account Takeover via Email Address Default Password",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:35Z",
+        "id": "CVE-2026-157312",
+        "title": "Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG Resize",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T03:12:24Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160417",
-        "title": "xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC Key",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:32Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq",
+        "id": "CVE-2026-160445",
+        "title": "Mouthful 1.1.1 through 1.2.0 Authentication Bypass via Password Login on OAuth-Only Instances",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T03:01:55Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160445",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160392",
-        "title": "Sdcb Chats before 1.17.1.811 Default Cryptographic Key via ENCRYPTION_PASSWORD",
+        "id": "CVE-2026-55802",
+        "title": "CVE-2026-55802",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:35:00Z",
+        "date": "2026-12-27T05:16:52Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160392",
+        "url": "https://dl.min.io/security/advisories/MSA-2026-003",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160397",
-        "title": "Expr before 1.18.2 Memory Budget Bypass via toJSON, string and flatten",
+        "id": "CVE-2023-6371",
+        "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in GitLab",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:54Z",
+        "date": "2026-12-27T04:07:43Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/expr-lang/expr/security/advisories/GHSA-3xjf-xpfw-crr5",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6371",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160395",
-        "title": "Cronicle through 0.9.150 Privilege Escalation via JOB_LOG Symlink Following",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:56Z",
+        "id": "CVE-2026-160446",
+        "title": "L-Shop 1.0.0-beta2 Payment Callback Forgery via Disabled Robokassa Payer",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T03:01:54Z",
         "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-hccw-8gj9-rqr8",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160446",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160393",
-        "title": "Sdcb Chats before 1.17.1.811 Stored XSS via Uploaded File Content-Type",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:59Z",
+        "id": "CVE-2026-159221",
+        "title": "CVE-2026-159221",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T03:39:28Z",
         "severity": "HIGH",
-        "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160393",
+        "score": 8.4,
+        "url": "https://dbmail.org/wws/arc/dbmail-announce/2026-12/msg00000.html",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160390",
-        "title": "APITable before 1.14.0-beta.1 SSRF via Automation Send Web Request Action",
+        "id": "CVE-2026-160449",
+        "title": "Portabase 1.38.0 before 1.39.3 Master Key Disclosure via Legacy Backup Restore",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:35:02Z",
+        "date": "2026-12-27T03:01:50Z",
         "severity": "HIGH",
         "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160390",
+        "url": "https://github.com/Portabase/portabase/security/advisories/GHSA-gw5v-25xf-j659",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160412",
-        "title": "Kan before 0.9.0 Workspace Admin Takeover via memberPublicId in Invite callbackURL",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:37Z",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:23:33Z",
         "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160412",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160413",
-        "title": "Spug 4.0.0 through 4.1.2 Path Traversal File Write via Pipeline Upload",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:36Z",
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:23:31Z",
         "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160413",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160396",
-        "title": "Crush before 1.2.0 Argument Injection via Glob-Expanded git grep -O Flag",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:55Z",
+        "id": "CVE-2026-160150",
+        "title": "benavlabs FastAPI-boilerplate Config config.py hard-coded key",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:15:09Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160396",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160150",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160391",
-        "title": "asdf before 0.20.3 Path Traversal via .tool-versions Version String",
+        "id": "CVE-2026-160149",
+        "title": "Baiyuetribe kamiFaka JWT Signing Key db.py hard-coded key",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:00:13Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160149",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160147",
+        "title": "ngzxing IntellectKindergarten_Managamenet_System profileParentProcess.php sql injection",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T04:30:12Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160147",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160145",
+        "title": "doramart DoraCMS Users Route users.js updateOneByID authorization",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T04:00:17Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160145",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-55818",
+        "title": "CVE-2026-55818",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:35:01Z",
+        "date": "2026-12-27T05:36:44Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160391",
+        "url": "https://dl.min.io/security/advisories/MSA-2026-008",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160401",
-        "title": "m3u-editor before 0.14.13 Authorization Bypass via /webdav-media/ Channel URL",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-26T21:34:49Z",
+        "id": "CVE-2026-55813",
+        "title": "CVE-2026-55813",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:21:10Z",
         "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://github.com/m3ue/m3u-editor/security/advisories/GHSA-h853-4wfw-63wv",
+        "score": 7.1,
+        "url": "https://dl.min.io/security/advisories/MSA-2026-004",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-55801",
+        "title": "CVE-2026-55801",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T05:13:59Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://dl.min.io/security/advisories/MSA-2026-002",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -804,33 +844,13 @@
     ],
     "hacker_news": [
       {
-        "id": "51062716",
-        "title": "Global Blackboard service outage due to security incident",
-        "summary": "",
-        "date": "2026-12-26T16:09:16Z",
-        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-        "discussion_url": "https://news.ycombinator.com/item?id=51062716",
-        "score": 105,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51061402",
-        "title": "We are investigating a security incident affecting the Gem platform",
-        "summary": "",
-        "date": "2026-12-26T14:28:07Z",
-        "url": "https://status.gem.com",
-        "discussion_url": "https://news.ycombinator.com/item?id=51061402",
-        "score": 103,
-        "source": "Hacker News"
-      },
-      {
         "id": "51059804",
         "title": "London's facial recognition cameras blur the lines between security and privacy",
         "summary": "",
         "date": "2026-12-26T11:10:31Z",
         "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
         "discussion_url": "https://news.ycombinator.com/item?id=51059804",
-        "score": 103,
+        "score": 156,
         "source": "Hacker News"
       }
     ],
