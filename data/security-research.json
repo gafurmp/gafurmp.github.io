@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-28T12:20:16Z",
+  "generated_at": "2026-12-28T22:55:41Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-28T12:20:16Z",
+      "fetched_at": "2026-12-28T22:55:41Z",
       "ok": true
     },
     "arxiv": {
@@ -68,8 +68,169 @@
     }
   ],
   "items": {
-    "high_severity_cves": [],
+    "high_severity_cves": [
+      {
+        "id": "CVE-2026-160357",
+        "title": "Unauthenticated Remote Code Execution in Hitachi Content Platform",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:43:19Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://security.hitachivantara.com/security-advisories/advisories/29294",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160790",
+        "title": "MikoPBX < = 2026.11.1 Unauthenticated Path Traversal via CDR v2 Playback Endpoint",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:18:50Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160790",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158422",
+        "title": "Authenticated IPv6 Firewall Second-Order Command Injection on Deco W8100",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:23:02Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://www.tp-link.com/us/support/faq/5453/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-158185",
+        "title": "Authenticated ZIP Path Traversal in ISP Profile Upgrade Function in TP-Link Deco X50-5G",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:06:22Z",
+        "severity": "HIGH",
+        "score": 8.5,
+        "url": "https://www.tp-link.com/us/support/faq/5452/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161304",
+        "title": "Forge: RSA public-key operations accept keys of any size",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:24:04Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161292",
+        "title": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:22:17Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161292",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161291",
+        "title": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:20:17Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161291",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161287",
+        "title": "Forge: Denial of service via long host names in X.509 name constraint checks",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:14:57Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161318",
+        "title": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:43:03Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161290",
+        "title": "Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:18:57Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161288",
+        "title": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:16:39Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161286",
+        "title": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:06:16Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161286",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161284",
+        "title": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T22:02:52Z",
+        "severity": "HIGH",
+        "score": 7.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161284",
+        "source": "CIRCL Vulnerability-Lookup"
+      }
+    ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-155261",
+        "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-28. Review vendor guidance and apply mitigations by 2026-12-31.",
+        "date": "2026-12-28",
+        "due_date": "2026-12-31",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
+        "vendor_url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-152654",
+        "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-28. Review vendor guidance and apply mitigations by 2026-12-31.",
+        "date": "2026-12-28",
+        "due_date": "2026-12-31",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
+        "vendor_url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-139968",
+        "title": "Six Apart Movable Type Code Injection Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-28. Review vendor guidance and apply mitigations by 2026-12-31.",
+        "date": "2026-12-28",
+        "due_date": "2026-12-31",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
+        "vendor_url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-156442",
         "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -639,61 +800,81 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
         "vendor_url": "https://security-advisory.acronis.com/advisories/SEC-12645",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-61500",
-        "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-30. Review vendor guidance and apply mitigations by 2026-12-03.",
-        "date": "2026-11-30",
-        "due_date": "2026-12-03",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
-        "vendor_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-125160",
-        "title": "TYPO3 CMS Information Disclosure Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-30. Review vendor guidance and apply mitigations by 2026-12-14.",
-        "date": "2026-11-30",
-        "due_date": "2026-12-14",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
-        "vendor_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-136716",
-        "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-11-27. Review vendor guidance and apply mitigations by 2026-11-30.",
-        "date": "2026-11-27",
-        "due_date": "2026-11-30",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
-        "vendor_url": "https://www.drupal.org/sa-core-2026-019",
-        "source": "CISA KEV"
       }
     ],
     "hacker_news": [
       {
-        "id": "51081476",
-        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "id": "51090466",
+        "title": "Major breach of Ansible's official registry",
         "summary": "",
-        "date": "2026-12-28T03:45:35Z",
-        "url": "https://it.arizona.edu/incident",
-        "discussion_url": "https://news.ycombinator.com/item?id=51081476",
-        "score": 117,
+        "date": "2026-12-28T17:00:54Z",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "discussion_url": "https://news.ycombinator.com/item?id=51090466",
+        "score": 378,
         "source": "Hacker News"
       },
       {
-        "id": "51085553",
-        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "id": "51091536",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
         "summary": "",
-        "date": "2026-12-28T11:07:42Z",
-        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=51085553",
-        "score": 19,
+        "date": "2026-12-28T18:06:20Z",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51091536",
+        "score": 134,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51093215",
+        "title": "CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC",
+        "summary": "",
+        "date": "2026-12-28T19:57:34Z",
+        "url": "https://github.com/dinosn/CVE-2026-126983",
+        "discussion_url": "https://news.ycombinator.com/item?id=51093215",
+        "score": 8,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+        "date": "2026-12-28T17:00:39Z",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+        "date": "2026-12-28T16:27:40Z",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+        "date": "2026-12-28T16:09:24Z",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+        "date": "2026-12-28T16:04:50Z",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+        "date": "2026-12-28T15:47:05Z",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
         "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -717,111 +898,71 @@
         "date": "2026-12-28T04:16:20Z",
         "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-        "date": "2026-12-28T03:49:24Z",
-        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-        "date": "2026-12-28T03:04:29Z",
-        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-        "date": "2026-12-26T08:47:44Z",
-        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-        "date": "2026-12-26T06:46:11Z",
-        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-        "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-        "date": "2026-12-25T22:10:54Z",
-        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
       {
-        "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-        "title": "Vodafone data breach exposes banking details of some UK customers",
-        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-        "date": "2026-12-27T16:40:59Z",
-        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "date": "2026-12-28T22:51:08Z",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-        "title": "Rogers warns of data breach impacting internet and TV customers",
-        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-        "date": "2026-12-27T15:37:46Z",
-        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "date": "2026-12-28T21:37:41Z",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-        "date": "2026-12-26T16:49:38Z",
-        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "date": "2026-12-28T19:59:35Z",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-        "date": "2026-12-26T15:32:34Z",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "date": "2026-12-28T15:45:22Z",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-        "date": "2026-12-26T14:31:40Z",
-        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "id": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "date": "2026-12-28T15:23:54Z",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-        "date": "2026-12-25T15:21:32Z",
-        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "date": "2026-12-28T14:39:18Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-        "title": "Singapore healthcare data breach impacts 1.1 million people",
-        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-        "date": "2026-12-24T20:35:45Z",
-        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "date": "2026-12-28T13:28:56Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
         "source": "BleepingComputer"
       },
       {
-        "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-        "date": "2026-12-24T14:00:43Z",
-        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "date": "2026-12-28T12:23:41Z",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
         "source": "BleepingComputer"
       }
     ],
