@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-28T01:37:57Z",
+  "generated_at": "2026-12-28T12:20:16Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-28T01:37:57Z",
+      "fetched_at": "2026-12-28T12:20:16Z",
       "ok": true
     },
     "arxiv": {
@@ -68,178 +68,7 @@
     }
   ],
   "items": {
-    "high_severity_cves": [
-      {
-        "id": "CVE-2026-160464",
-        "title": "GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:45:09Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160325",
-        "title": "Easypanel tRPC Procedures services.wordpress.installPlugin os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:00:13Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160465",
-        "title": "GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 DNS Set api os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-28T00:00:13Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160465",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160639",
-        "title": "Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:01Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://github.com/skyhook-io/radar/security/advisories/GHSA-h4q4-5hfg-qpqc",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160635",
-        "title": "facileManager before 6.0.11 Privilege Escalation via Profile Update user_group Field",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:06Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://github.com/facileManager/facileManager/security/advisories/GHSA-cm3m-8j4x-5r23",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160625",
-        "title": "aegra-cli before 0.14.1 Unauthenticated API Exposure via aegra dev Defaults",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:18Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/aegra/aegra/security/advisories/GHSA-9cj3-3rqf-79m3",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160628",
-        "title": "pH7Builder 1.4.0 before 18.5.0 Authentication Bypass via Two-Factor Verification",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:14Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160628",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160626",
-        "title": "Nodemailer before 11.4.1 Credential Disclosure via STARTTLS Stripping in Service Presets",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:16Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://github.com/nodemailer/nodemailer/security/advisories/GHSA-66j7-cqp9-q65m",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160627",
-        "title": "GLAuth 2.0.0 before 2.5.6 Denial of Service via Failed-Bind Limiter Race",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:15Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://github.com/glauth/glauth/security/advisories/GHSA-q4p3-535j-qv7p",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:21:09Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:21:08Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160624",
-        "title": "RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, 4.4.2 Topic Permission Bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:19Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qfch-6w85-wxqj",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160629",
-        "title": "pH7Builder before 19.4.0 Missing Authorization via Mail Search where Parameter",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:13Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160629",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160630",
-        "title": "pH7Builder 14.3.6 before 18.6.0 Web Cache Poisoning via Host Header",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:12Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160630",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160634",
-        "title": "pH7Builder before 18.2.0 Payment Bypass via Inverted 2Checkout Signature Check",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:07Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160634",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160636",
-        "title": "BorgBackup Server before 2.102.5 Permanent Backup Deletion via Append-Only Bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:15:04Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-j3qv-q6xh-wf9w",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-55800",
-        "title": "CVE-2026-55800",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T23:13:44Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://dl.min.io/security/advisories/MSA-2026-001",
-        "source": "CIRCL Vulnerability-Lookup"
-      }
-    ],
+    "high_severity_cves": [],
     "kev_additions": [
       {
         "id": "CVE-2026-156442",
@@ -844,27 +673,67 @@
     ],
     "hacker_news": [
       {
-        "id": "51074534",
-        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "id": "51081476",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
         "summary": "",
-        "date": "2026-12-27T15:01:07Z",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51074534",
-        "score": 167,
+        "date": "2026-12-28T03:45:35Z",
+        "url": "https://it.arizona.edu/incident",
+        "discussion_url": "https://news.ycombinator.com/item?id=51081476",
+        "score": 117,
         "source": "Hacker News"
       },
       {
-        "id": "51080130",
-        "title": "How hospitals are integrating AI while trying to protect privacy",
+        "id": "51085553",
+        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
         "summary": "",
-        "date": "2026-12-28T01:09:11Z",
-        "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
-        "discussion_url": "https://news.ycombinator.com/item?id=51080130",
-        "score": 6,
+        "date": "2026-12-28T11:07:42Z",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51085553",
+        "score": 19,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+        "date": "2026-12-28T05:46:55Z",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+        "date": "2026-12-28T04:34:56Z",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+        "date": "2026-12-28T04:16:20Z",
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+        "date": "2026-12-28T03:49:24Z",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+        "date": "2026-12-28T03:04:29Z",
+        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
         "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -887,46 +756,6 @@
         "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
         "date": "2026-12-25T22:10:54Z",
         "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-        "date": "2026-12-25T18:28:52Z",
-        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-        "date": "2026-12-25T17:19:21Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-        "date": "2026-12-25T15:53:47Z",
-        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-        "date": "2026-12-25T10:01:01Z",
-        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-        "date": "2026-12-25T09:15:38Z",
-        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
         "source": "The Hacker News"
       }
     ],
