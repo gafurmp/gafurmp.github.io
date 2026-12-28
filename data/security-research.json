@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-27T19:58:22Z",
+  "generated_at": "2026-12-28T01:37:57Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-27T19:58:22Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-27T06:26:30Z",
+      "fetched_at": "2026-12-28T01:37:57Z",
       "ok": true
     }
   },
@@ -70,33 +70,173 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-159679",
-        "title": "WordPress Asgaros Forum plugin < 3.6.3 - Cross Site Request Forgery (CSRF) vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T17:45:52Z",
-        "severity": "HIGH",
-        "score": 8.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159679",
+        "id": "CVE-2026-160464",
+        "title": "GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:45:09Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160247",
-        "title": "arajajyothibabu College-Management-System Student Letter Viewer viewletter.php sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T19:00:13Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160247",
+        "id": "CVE-2026-160325",
+        "title": "Easypanel tRPC Procedures services.wordpress.installPlugin os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:00:13Z",
+        "severity": "CRITICAL",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160246",
-        "title": "arajajyothibabu College-Management-System Student Login studentlogin.php sql injection",
+        "id": "CVE-2026-160465",
+        "title": "GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 DNS Set api os command injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-28T00:00:13Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160465",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160639",
+        "title": "Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:01Z",
+        "severity": "CRITICAL",
+        "score": 9.4,
+        "url": "https://github.com/skyhook-io/radar/security/advisories/GHSA-h4q4-5hfg-qpqc",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160635",
+        "title": "facileManager before 6.0.11 Privilege Escalation via Profile Update user_group Field",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:06Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://github.com/facileManager/facileManager/security/advisories/GHSA-cm3m-8j4x-5r23",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160625",
+        "title": "aegra-cli before 0.14.1 Unauthenticated API Exposure via aegra dev Defaults",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:18Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://github.com/aegra/aegra/security/advisories/GHSA-9cj3-3rqf-79m3",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160628",
+        "title": "pH7Builder 1.4.0 before 18.5.0 Authentication Bypass via Two-Factor Verification",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:14Z",
+        "severity": "HIGH",
+        "score": 8.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160628",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160626",
+        "title": "Nodemailer before 11.4.1 Credential Disclosure via STARTTLS Stripping in Service Presets",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:16Z",
+        "severity": "HIGH",
+        "score": 8.3,
+        "url": "https://github.com/nodemailer/nodemailer/security/advisories/GHSA-66j7-cqp9-q65m",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160627",
+        "title": "GLAuth 2.0.0 before 2.5.6 Denial of Service via Failed-Bind Limiter Race",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:15Z",
+        "severity": "HIGH",
+        "score": 8.2,
+        "url": "https://github.com/glauth/glauth/security/advisories/GHSA-q4p3-535j-qv7p",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-27T18:45:09Z",
+        "date": "2026-12-27T23:21:09Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160246",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:21:08Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160624",
+        "title": "RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, 4.4.2 Topic Permission Bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:19Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qfch-6w85-wxqj",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160629",
+        "title": "pH7Builder before 19.4.0 Missing Authorization via Mail Search where Parameter",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:13Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160629",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160630",
+        "title": "pH7Builder 14.3.6 before 18.6.0 Web Cache Poisoning via Host Header",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:12Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160630",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160634",
+        "title": "pH7Builder before 18.2.0 Payment Bypass via Inverted 2Checkout Signature Check",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:07Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160634",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160636",
+        "title": "BorgBackup Server before 2.102.5 Permanent Backup Deletion via Append-Only Bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:15:04Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-j3qv-q6xh-wf9w",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-55800",
+        "title": "CVE-2026-55800",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-27T23:13:44Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://dl.min.io/security/advisories/MSA-2026-001",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -710,17 +850,17 @@
         "date": "2026-12-27T15:01:07Z",
         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
         "discussion_url": "https://news.ycombinator.com/item?id=51074534",
-        "score": 137,
+        "score": 167,
         "source": "Hacker News"
       },
       {
-        "id": "51076089",
-        "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+        "id": "51080130",
+        "title": "How hospitals are integrating AI while trying to protect privacy",
         "summary": "",
-        "date": "2026-12-27T17:28:52Z",
-        "url": "https://news.ycombinator.com/item?id=51076089",
-        "discussion_url": "https://news.ycombinator.com/item?id=51076089",
-        "score": 8,
+        "date": "2026-12-28T01:09:11Z",
+        "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+        "discussion_url": "https://news.ycombinator.com/item?id=51080130",
+        "score": 6,
         "source": "Hacker News"
       }
     ],
