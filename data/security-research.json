@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-29T07:37:18Z",
+  "generated_at": "2026-12-29T17:30:19Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-29T17:30:19Z",
       "ok": true
     },
     "arxiv": {
@@ -70,153 +70,143 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156692",
-        "title": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:04:52Z",
+        "id": "CVE-2026-30965",
+        "title": "Parse Server session token exfiltration via `redirectClassNameForKey` query parameter",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:44:15Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156692",
+        "score": 9.9,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30965",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156691",
-        "title": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9",
+        "id": "CVE-2026-30880",
+        "title": "baserCMS: OS command injection vulnerability in installer",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:09:55Z",
+        "date": "2026-12-29T16:41:38Z",
         "severity": "CRITICAL",
         "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30880",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155576",
-        "title": "Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:06:39Z",
+        "id": "CVE-2026-30877",
+        "title": "baserCMS: OS Command Injection in the baserCMS Update Functionality",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:40:32Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-vcxv-m52g-v2c5",
+        "score": 9.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30877",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-127014",
-        "title": "Gstreamer: gstreamer: memory corruption via crafted mov/mp4 encryption metadata",
+        "id": "CVE-2026-160370",
+        "title": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:48:04Z",
+        "severity": "CRITICAL",
+        "score": 9.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160370",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-159625",
+        "title": "Kamailio through 6.1.6 Stack Buffer Overflow via imc_inv_callback() Room Name",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T06:10:50Z",
+        "date": "2026-12-29T16:39:40Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127014",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159625",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155584",
-        "title": "Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers through the AJAX endpoint in EasyDiscuss extension 1.0.0-5.0.20",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:09:01Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155584",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156685",
-        "title": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9",
+        "id": "CVE-2026-159708",
+        "title": "Joomla Extension - vcmb.fr - Access restrictions bypass through helper controllers in ContentBuilder NG extension 6.1.10-6.1.22.5",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:05:57Z",
+        "date": "2026-12-29T16:45:10Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159708",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156687",
-        "title": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9",
+        "id": "CVE-2026-159363",
+        "title": "OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:04:21Z",
+        "date": "2026-12-29T16:39:37Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-161408",
-        "title": "CVE-2026-161408",
+        "id": "CVE-2026-160126",
+        "title": "@inverz/shield 0.2.0 before 0.4.1 ReDoS via XML External Entity Check",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:02:20Z",
+        "date": "2026-12-29T16:39:13Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-m57v-9892-mx97",
+        "url": "https://inverz-npm-package.web.app/shield/security/",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-157922",
-        "title": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:01:48Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157922",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155578",
-        "title": "Joomla Extension - joomcoder.com - Unauthenticated arbitrary file deletion through Image field in JoomCCK extension 1.0-6.4.8",
+        "id": "CVE-2026-160791",
+        "title": "Gemmy Orchestra of Lights Hub OOL_v5.6.3 Stack Buffer Overflow via MQTT",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:10:45Z",
+        "date": "2026-12-29T16:46:13Z",
         "severity": "HIGH",
         "score": 8.3,
-        "url": "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3hxx-fhq8-7vjc",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160791",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-156700",
-        "title": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:01:59Z",
-        "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156700",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-156695",
-        "title": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:03:39Z",
-        "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156695",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-161409",
-        "title": "CVE-2026-161409",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:11:30Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://github.com/benjaminjonard/koillection/security/advisories/GHSA-gr8j-rj92-4vh5",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "id": "CVE-2026-159661",
+        "title": "COROS APEX 2 Pro Bluetooth Command Processing stack-based overflow",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:20:36Z",
+        "date": "2026-12-29T16:39:22Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159661",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T05:20:34Z",
+        "id": "CVE-2026-161293",
+        "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) token header authentication bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:42:11Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "score": 7.3,
+        "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-151210",
+        "title": "CVE-2026-151210",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:42:01Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151210",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161294",
+        "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) anonymous header authentication bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:41:45Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-160120",
+        "title": "Xiu before 0.15.0 Missing Authentication via HTTP Management API",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T16:39:09Z",
+        "severity": "HIGH",
+        "score": 7.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160120",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -824,155 +814,155 @@
     ],
     "hacker_news": [
       {
-        "id": "51090466",
-        "title": "Major breach of Ansible's official registry",
+        "id": "51102198",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
         "summary": "",
-        "date": "2026-12-28T17:00:54Z",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "discussion_url": "https://news.ycombinator.com/item?id=51090466",
-        "score": 539,
+        "date": "2026-12-29T11:37:46Z",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51102198",
+        "score": 505,
         "source": "Hacker News"
       },
       {
-        "id": "51097345",
-        "title": "Springer Nature websites offline for days after cyberattack",
+        "id": "51105758",
+        "title": "Wyoming cyber attacks prompt state of emergency",
         "summary": "",
-        "date": "2026-12-29T01:05:50Z",
-        "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-        "discussion_url": "https://news.ycombinator.com/item?id=51097345",
-        "score": 81,
+        "date": "2026-12-29T16:12:22Z",
+        "url": "https://www.usatoday.com/story/news/nation/2026/12/28/wyoming-cyber-attacks-prompt-state-of-emergency-governor/93399524007/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51105758",
+        "score": 10,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
       {
-        "id": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-        "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-        "date": "2026-12-29T04:18:04Z",
-        "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+        "date": "2026-12-29T16:11:48Z",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-        "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-        "date": "2026-12-29T04:07:44Z",
-        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "id": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+        "date": "2026-12-29T16:11:45Z",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-        "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
-        "date": "2026-12-29T03:48:40Z",
-        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "id": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+        "date": "2026-12-29T16:07:53Z",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-        "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
-        "date": "2026-12-29T03:36:54Z",
-        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "id": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+        "date": "2026-12-29T12:46:39Z",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-        "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-        "date": "2026-12-29T03:18:00Z",
-        "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+        "id": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+        "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+        "date": "2026-12-29T12:31:15Z",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-        "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-        "date": "2026-12-29T03:17:05Z",
-        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "id": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+        "title": "A Defensive Framework to Mitigate Agentic Attacks",
+        "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+        "date": "2026-12-29T12:15:11Z",
+        "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-        "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-        "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
-        "date": "2026-12-29T03:01:25Z",
-        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+        "id": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+        "date": "2026-12-29T12:03:05Z",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
         "source": "The Hacker News"
       },
       {
-        "id": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-        "date": "2026-12-28T17:00:39Z",
-        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+        "date": "2026-12-29T07:50:25Z",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
         "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "date": "2026-12-29T16:32:43Z",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "date": "2026-12-29T15:00:16Z",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "date": "2026-12-29T14:43:10Z",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+        "date": "2026-12-29T12:28:42Z",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "date": "2026-12-29T10:56:50Z",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "date": "2026-12-29T09:16:32Z",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "title": "Citrix discloses breach, urges customers to rotate credentials",
+        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+        "date": "2026-12-29T08:14:58Z",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
         "title": "Japan suspends some online services after My Number Portal breach",
         "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
         "date": "2026-12-28T22:51:08Z",
         "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-        "title": "Blackboard confirms security breach behind global LMS outage",
-        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-        "date": "2026-12-28T21:37:41Z",
-        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-        "date": "2026-12-28T19:59:35Z",
-        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "title": "Mistral AI discloses breach, asks users to rotate credentials",
-        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-        "date": "2026-12-28T15:45:22Z",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-        "title": "Anthropic removes Claude app system scanner after privacy backlash",
-        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-        "date": "2026-12-28T15:23:54Z",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-        "title": "Microsoft to disable Exchange Online basic auth by default in January",
-        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-        "date": "2026-12-28T14:39:18Z",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-        "title": "Microsoft Teams now lets admins block custom file extensions",
-        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-        "date": "2026-12-28T13:28:56Z",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-        "title": "Academic publishing giant Springer Nature hit by cyberattack",
-        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-        "date": "2026-12-28T12:23:41Z",
-        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
         "source": "BleepingComputer"
       }
     ],
@@ -1155,6 +1145,14 @@
       }
     ],
     "rss_2": [
+      {
+        "id": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+        "title": "On the AI Cryptography “Crisis”",
+        "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak…",
+        "date": "2026-12-29T12:04:53Z",
+        "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+        "source": "Schneier on Security"
+      },
       {
         "id": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
         "title": "Anthropic’s 222 Cryptography Research Results",
