@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-29T17:30:19Z",
+  "generated_at": "2026-12-29T23:54:07Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-29T17:30:19Z",
+      "fetched_at": "2026-12-29T23:54:07Z",
       "ok": true
     },
     "arxiv": {
@@ -70,147 +70,267 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-30965",
-        "title": "Parse Server session token exfiltration via `redirectClassNameForKey` query parameter",
+        "id": "CVE-2026-161538",
+        "title": "Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:15:12Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2025-24016",
+        "title": "Remote code execution in Wazuh server",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:44:15Z",
+        "date": "2026-12-29T23:10:03Z",
         "severity": "CRITICAL",
         "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30965",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24016",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-30880",
-        "title": "baserCMS: OS command injection vulnerability in installer",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:41:38Z",
+        "id": "CVE-2023-54432",
+        "title": "PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:14:27Z",
         "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30880",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-30877",
-        "title": "baserCMS: OS Command Injection in the baserCMS Update Functionality",
+        "id": "CVE-2026-155693",
+        "title": "CVE-2026-155693",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:53:59Z",
+        "severity": "CRITICAL",
+        "score": 9.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155693",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-162164",
+        "title": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:51:29Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162164",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-63468",
+        "title": "OpenAM: Remote code execution via XACML policy import",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:40:32Z",
+        "date": "2026-12-29T23:05:26Z",
         "severity": "CRITICAL",
         "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30877",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160370",
-        "title": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:48:04Z",
-        "severity": "CRITICAL",
-        "score": 9.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160370",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-159625",
-        "title": "Kamailio through 6.1.6 Stack Buffer Overflow via imc_inv_callback() Room Name",
+        "id": "CVE-2026-131060",
+        "title": "CVE-2026-131060",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:39:40Z",
+        "date": "2026-12-29T23:05:10Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159625",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131060",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159708",
-        "title": "Joomla Extension - vcmb.fr - Access restrictions bypass through helper controllers in ContentBuilder NG extension 6.1.10-6.1.22.5",
+        "id": "CVE-2026-162061",
+        "title": "S3Proxy 4.2.0 before 4.4.0 Denial of Service via Unbounded aws-chunked Trailers",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:45:10Z",
+        "date": "2026-12-29T22:51:30Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159708",
+        "url": "https://github.com/gaul/s3proxy/security/advisories/GHSA-mvq7-7c6p-qh34",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159363",
-        "title": "OpenAirInterface oai-cn5g-amf AMF SBI N1N2MessageCollectionDocumentApiImpl.cpp n1_n2_message_transfer uncaught exception",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:39:37Z",
+        "id": "CVE-2026-45013",
+        "title": "Apostrophe has a Weak Password Recovery Mechanism for Forgotten Password and Improper Input Validation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:02:15Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45013",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160126",
-        "title": "@inverz/shield 0.2.0 before 0.4.1 ReDoS via XML External Entity Check",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:39:13Z",
+        "id": "CVE-2026-161472",
+        "title": "Keycloak-services: keycloak-services: userpolicyprovider substring matching allows privilege escalation",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:51:29Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://inverz-npm-package.web.app/shield/security/",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161472",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160791",
-        "title": "Gemmy Orchestra of Lights Hub OOL_v5.6.3 Stack Buffer Overflow via MQTT",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:46:13Z",
+        "id": "CVE-2025-23209",
+        "title": "Potential RCE with a compromised security key in craft/cms",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:08:16Z",
         "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160791",
+        "score": 8.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-23209",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-159661",
-        "title": "COROS APEX 2 Pro Bluetooth Command Processing stack-based overflow",
+        "id": "CVE-2026-89018",
+        "title": "Skyline DataMiner Orchestrator Remote Code Execution via Unauthorized MSI Deployment",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:51:29Z",
+        "severity": "HIGH",
+        "score": 7.7,
+        "url": "https://community.dataminer.services/critical-dataminer-security-upgrade/",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-161540",
+        "title": "Xinhu Rainrock RockOA qywxplat WeCom Callback qywxplatAction.php backAction sql injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:39:22Z",
+        "date": "2026-12-29T23:45:09Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159661",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161540",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-161293",
-        "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) token header authentication bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:42:11Z",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:20:12Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-151210",
-        "title": "CVE-2026-151210",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:42:01Z",
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:20:10Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151210",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-161294",
-        "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) anonymous header authentication bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:41:45Z",
+        "id": "CVE-2026-155692",
+        "title": "CVE-2026-155692",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:59:59Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155692",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160120",
-        "title": "Xiu before 0.15.0 Missing Authentication via HTTP Management API",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T16:39:09Z",
+        "id": "CVE-2026-155690",
+        "title": "CVE-2026-155690",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:58:34Z",
         "severity": "HIGH",
-        "score": 7.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160120",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155690",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155689",
+        "title": "CVE-2026-155689",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:57:34Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155689",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155697",
+        "title": "CVE-2026-155697",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:56:24Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155697",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-155696",
+        "title": "CVE-2026-155696",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:54:59Z",
+        "severity": "HIGH",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155696",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-162289",
+        "title": "Krayin CRM before 2.2.8 Authorization Bypass via Mass Assignable Email Fields",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T22:51:29Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162289",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-87717",
+        "title": "NASA CryptoLib 1.5.0 through 1.5.2 - TC authentication mask validation bypass",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-29T23:02:42Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87717",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
     "kev_additions": [
+      {
+        "id": "CVE-2026-52728",
+        "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-29. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-29",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
+        "vendor_url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-161211",
+        "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-29. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-29",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+        "vendor_url": "https://github.com/validator/validator/releases/tag/26.12.22",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2026-149358",
+        "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-29. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-29",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
+        "vendor_url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+        "source": "CISA KEV"
+      },
+      {
+        "id": "CVE-2020-15175",
+        "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-29. Review vendor guidance and apply mitigations by 2027-01-01.",
+        "date": "2026-12-29",
+        "due_date": "2027-01-01",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
+        "vendor_url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+        "source": "CISA KEV"
+      },
       {
         "id": "CVE-2026-155261",
         "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
@@ -770,67 +890,47 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748",
         "vendor_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
         "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-131530",
-        "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-09. Review vendor guidance and apply mitigations by 2026-12-12.",
-        "date": "2026-12-09",
-        "due_date": "2026-12-12",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131530",
-        "vendor_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-145693",
-        "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-07. Review vendor guidance and apply mitigations by 2026-12-10.",
-        "date": "2026-12-07",
-        "due_date": "2026-12-10",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
-        "vendor_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-139934",
-        "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-04. Review vendor guidance and apply mitigations by 2026-12-07.",
-        "date": "2026-12-04",
-        "due_date": "2026-12-07",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
-        "vendor_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-        "source": "CISA KEV"
-      },
-      {
-        "id": "CVE-2026-87887",
-        "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-        "summary": "CISA added this vulnerability to the Known Exploited Vulnerabilities catalog on 2026-12-03. Review vendor guidance and apply mitigations by 2026-12-17.",
-        "date": "2026-12-03",
-        "due_date": "2026-12-17",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
-        "vendor_url": "https://security-advisory.acronis.com/advisories/SEC-12645",
-        "source": "CISA KEV"
       }
     ],
     "hacker_news": [
       {
-        "id": "51102198",
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "id": "51109070",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
         "summary": "",
-        "date": "2026-12-29T11:37:46Z",
-        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=51102198",
-        "score": 505,
+        "date": "2026-12-29T20:01:30Z",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "discussion_url": "https://news.ycombinator.com/item?id=51109070",
+        "score": 563,
         "source": "Hacker News"
       },
       {
-        "id": "51105758",
-        "title": "Wyoming cyber attacks prompt state of emergency",
+        "id": "51108394",
+        "title": "We have forgotten that privacy is a means, not a goal [video]",
         "summary": "",
-        "date": "2026-12-29T16:12:22Z",
-        "url": "https://www.usatoday.com/story/news/nation/2026/12/28/wyoming-cyber-attacks-prompt-state-of-emergency-governor/93399524007/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51105758",
-        "score": 10,
+        "date": "2026-12-29T19:14:09Z",
+        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108394",
+        "score": 122,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51108351",
+        "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+        "summary": "",
+        "date": "2026-12-29T19:11:52Z",
+        "url": "https://pentester.ca/blog/troomi",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108351",
+        "score": 69,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51111927",
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "summary": "",
+        "date": "2026-12-29T23:33:38Z",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51111927",
+        "score": 17,
         "source": "Hacker News"
       }
     ],
@@ -902,6 +1002,22 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "date": "2026-12-29T20:36:45Z",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "source": "BleepingComputer"
+      },
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "date": "2026-12-29T19:17:32Z",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
         "title": "Wyoming declares state of emergency after flood of cyberattacks",
         "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
@@ -947,22 +1063,6 @@
         "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
         "date": "2026-12-29T09:16:32Z",
         "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-        "title": "Citrix discloses breach, urges customers to rotate credentials",
-        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-        "date": "2026-12-29T08:14:58Z",
-        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-        "title": "Japan suspends some online services after My Number Portal breach",
-        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-        "date": "2026-12-28T22:51:08Z",
-        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
         "source": "BleepingComputer"
       }
     ],
