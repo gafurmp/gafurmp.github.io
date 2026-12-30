@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-29T23:54:07Z",
+  "generated_at": "2026-12-30T07:09:34Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-29T23:54:07Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-29T07:37:18Z",
+      "fetched_at": "2026-12-30T07:09:34Z",
       "ok": true
     }
   },
@@ -70,223 +70,23 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-161538",
-        "title": "Star Micronics TSP100 Telnet Service/Web Management hard-coded credentials",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:15:12Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-24016",
-        "title": "Remote code execution in Wazuh server",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.9). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:10:03Z",
-        "severity": "CRITICAL",
-        "score": 9.9,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24016",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2023-54432",
-        "title": "PGYER CodeFever before commit 21078db Account Takeover via Predictable Password Reset Code",
+        "id": "CVE-2026-160458",
+        "title": "CVE-2026-160458",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:14:27Z",
+        "date": "2026-12-30T06:18:09Z",
         "severity": "CRITICAL",
         "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
+        "url": "https://cinc.sh/blog/2026/12/cve-2026-160458-oc-id-links/",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-155693",
-        "title": "CVE-2026-155693",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:53:59Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155693",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-162164",
-        "title": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:51:29Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162164",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-63468",
-        "title": "OpenAM: Remote code execution via XACML policy import",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:05:26Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-131060",
-        "title": "CVE-2026-131060",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:05:10Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131060",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-162061",
-        "title": "S3Proxy 4.2.0 before 4.4.0 Denial of Service via Unbounded aws-chunked Trailers",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:51:30Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/gaul/s3proxy/security/advisories/GHSA-mvq7-7c6p-qh34",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-45013",
-        "title": "Apostrophe has a Weak Password Recovery Mechanism for Forgotten Password and Improper Input Validation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:02:15Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45013",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-161472",
-        "title": "Keycloak-services: keycloak-services: userpolicyprovider substring matching allows privilege escalation",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:51:29Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161472",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-23209",
-        "title": "Potential RCE with a compromised security key in craft/cms",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:08:16Z",
-        "severity": "HIGH",
-        "score": 8.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-23209",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-89018",
-        "title": "Skyline DataMiner Orchestrator Remote Code Execution via Unauthorized MSI Deployment",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:51:29Z",
-        "severity": "HIGH",
-        "score": 7.7,
-        "url": "https://community.dataminer.services/critical-dataminer-security-upgrade/",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-161540",
-        "title": "Xinhu Rainrock RockOA qywxplat WeCom Callback qywxplatAction.php backAction sql injection",
+        "id": "CVE-2026-162042",
+        "title": "Mes-Open OpenMes Example-Company Demo Seeders BakeryDemoSeeder.php hard-coded credentials",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:45:09Z",
+        "date": "2026-12-30T06:45:11Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161540",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:20:12Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:20:10Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155692",
-        "title": "CVE-2026-155692",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:59:59Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155692",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155690",
-        "title": "CVE-2026-155690",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:58:34Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155690",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155689",
-        "title": "CVE-2026-155689",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:57:34Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155689",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155697",
-        "title": "CVE-2026-155697",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:56:24Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155697",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-155696",
-        "title": "CVE-2026-155696",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:54:59Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155696",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-162289",
-        "title": "Krayin CRM before 2.2.8 Authorization Bypass via Mass Assignable Email Fields",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T22:51:29Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162289",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-87717",
-        "title": "NASA CryptoLib 1.5.0 through 1.5.2 - TC authentication mask validation bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-29T23:02:42Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87717",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162042",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -900,27 +700,7 @@
         "date": "2026-12-29T20:01:30Z",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "discussion_url": "https://news.ycombinator.com/item?id=51109070",
-        "score": 563,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51108394",
-        "title": "We have forgotten that privacy is a means, not a goal [video]",
-        "summary": "",
-        "date": "2026-12-29T19:14:09Z",
-        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "discussion_url": "https://news.ycombinator.com/item?id=51108394",
-        "score": 122,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51108351",
-        "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-        "summary": "",
-        "date": "2026-12-29T19:11:52Z",
-        "url": "https://pentester.ca/blog/troomi",
-        "discussion_url": "https://news.ycombinator.com/item?id=51108351",
-        "score": 69,
+        "score": 999,
         "source": "Hacker News"
       },
       {
@@ -930,11 +710,57 @@
         "date": "2026-12-29T23:33:38Z",
         "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
         "discussion_url": "https://news.ycombinator.com/item?id=51111927",
-        "score": 17,
+        "score": 238,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51108394",
+        "title": "We have forgotten that privacy is a means, not a goal [video]",
+        "summary": "",
+        "date": "2026-12-29T19:14:09Z",
+        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108394",
+        "score": 196,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51108351",
+        "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+        "summary": "",
+        "date": "2026-12-29T19:11:52Z",
+        "url": "https://pentester.ca/blog/troomi",
+        "discussion_url": "https://news.ycombinator.com/item?id=51108351",
+        "score": 166,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51074882",
+        "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
+        "summary": "",
+        "date": "2026-12-27T15:34:57Z",
+        "url": "https://altchan.org/hh/71",
+        "discussion_url": "https://news.ycombinator.com/item?id=51074882",
+        "score": 8,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+        "date": "2026-12-30T05:18:45Z",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+        "date": "2026-12-30T02:38:42Z",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
         "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -981,22 +807,6 @@
         "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
         "date": "2026-12-29T12:15:11Z",
         "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-        "date": "2026-12-29T12:03:05Z",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-        "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-        "date": "2026-12-29T07:50:25Z",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
         "source": "The Hacker News"
       }
     ],
@@ -1068,6 +878,110 @@
     ],
     "cryptography_papers": [
       {
+        "id": "2612.46995v1",
+        "title": "Quantum polarization in the full natural regime",
+        "summary": "The complexity class Quantum Statistical Zero-Knowledge ($\\sf QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance. The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $\\sf QSZK$-complete problem. For more than two decades, the $\\sf QSZK$ containment for ${\\rm QSD}[a,b]$ in the constant-parameter regime was known…",
+        "date": "2026-12-29T17:26:17Z",
+        "url": "https://arxiv.org/abs/2612.46995v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46937v1",
+        "title": "Classical Verification of Quantum Sampling with Negligible Error",
+        "summary": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the output distribution of a quantum computation, and achieves negligible soundness error, improving on the inverse-polynomial error of earlier work. The security guarantee…",
+        "date": "2026-12-29T16:53:47Z",
+        "url": "https://arxiv.org/abs/2612.46937v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46855v1",
+        "title": "More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem",
+        "summary": "Hair and Sahai recently constructed a (CPA-secure) public-key encryption scheme from the assumed subexponential worst-case hardness of an NP-complete promise problem. We show that the same assumption implies substantially more: oblivious transfer, CCA-secure public-key encryption, compact leveled fully homomorphic encryption, identity-based encryption, and non-interactive zero-knowledge proofs for NP. A key technical tool for the last three results is an extension of the work of Hair and Sahai showing that their…",
+        "date": "2026-12-29T16:02:00Z",
+        "url": "https://arxiv.org/abs/2612.46855v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46710v1",
+        "title": "Auditorus: Verifiable Functional Bootstrapping in Less Than a Second",
+        "summary": "Fully homomorphic encryption (FHE) lets a server compute on encrypted data. To verify the result, the client can ask for a succinct non-interactive argument of knowledge (SNARK). For lattice-based FHE, correct evaluation can be expressed by polynomial equations and norm bounds on the computation trace. Prior approaches used SNARKs that required costly range proofs to enforce those bounds. We present Auditorus, a verifiable FHE scheme for TFHE computations with functional bootstrapping. We relax the evaluation…",
+        "date": "2026-12-29T14:37:52Z",
+        "url": "https://arxiv.org/abs/2612.46710v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46496v1",
+        "title": "Meet-in-the-Middle Meets Guess-and-Determine Rebound: Applications to AES",
+        "summary": "Rebound attack is one of the most powerful cryptanalytic tool on \\aes under the chosen-key setting. While guess-and-determine (GnD) rebound technique has recently advanced key-committing attack on \\aesgcm and collision attack on {\\sf AES-DM}, high-round inbound systems still suffer from dense non-linear cycles, severe backtracking excess in the GnD solver of Bouillaguet, Derbez, and Fouque. In this paper, we propose a unified rebound attack framework that embeds Meet-in-the-Middle (MitM) inside the GnD inbound…",
+        "date": "2026-12-29T12:24:32Z",
+        "url": "https://arxiv.org/abs/2612.46496v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46434v1",
+        "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+        "summary": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while their paths to sensitive operations depend on each repository's implementation. We present MCP-TRIDENT, a repository-adaptive approach to detecting vulnerabilities in MCP servers. It identifies externally influenced inputs…",
+        "date": "2026-12-29T11:37:21Z",
+        "url": "https://arxiv.org/abs/2612.46434v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46375v1",
+        "title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+        "summary": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives. However, the full-replication strategy incurs high storage overhead. Erasure coding-based sharding mitigates this issue by distributing encoded data across nodes; however, such approaches still face two key challenges: (i) heavy decoding computation at nodes and (ii) inefficient access to sequential data due to lack of hotness-aware scheduling. To…",
+        "date": "2026-12-29T10:46:47Z",
+        "url": "https://arxiv.org/abs/2612.46375v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.46345v1",
+        "title": "Hybrid Quantum and Chaotic Cryptographic Random Number Generator: KURNAZ-32",
+        "summary": "Quantum Random Number Generators (QRNGs) provide physical unpredictability and true randomness; in this study, we took measurements of uniform superposition states on Quantum Processing Units (QPUs) to generate quantum seeds. However, QPUs face hardware restrictions, such as decoherence, one- and two-qubit gate errors, and readout errors, that degrade quantum behavior in the Noisy Intermediate-Scale Quantum (NISQ) era. Conversely, chaotic systems are deterministic sources that offer rapid statistical mixing but…",
+        "date": "2026-12-29T10:24:25Z",
+        "url": "https://arxiv.org/abs/2612.46345v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.45962v1",
+        "title": "A simple deterministic single exponential algorithm for CVP over $\\ell_p$ for $1",
+        "summary": "We provide a deterministic single exponential algorithm for the exact closest vector problem over a $n$-rank lattice in $\\mathbb{R}^m$ when the distance metric is any $\\ell_p$ norm for $1",
+        "date": "2026-12-29T05:16:59Z",
+        "url": "https://arxiv.org/abs/2612.45962v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.45682v1",
+        "title": "Well-Formed Enough to Reach, Malformed Enough to Break: Implementation-Aware, Black-Box Fuzzing of 5G Core NGAP Implementations",
+        "summary": "The Next Generation Application Protocol (NGAP) carries control-plane messages between base stations and the 5G Core's Access and Mobility Management Function (AMF). A compromised base station can send crafted messages that trigger AMF bugs, potentially disrupting service for all AMF users. Since production AMFs are closed-source and open-source implementations are too heterogeneous for uniform instrumentation, testing AMFs across implementations requires black-box techniques. NGAP's highly structured messages…",
+        "date": "2026-12-28T23:53:18Z",
+        "url": "https://arxiv.org/abs/2612.45682v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.45487v1",
+        "title": "Device-independent quantum key distribution secure against memory effects",
+        "summary": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure against collective attacks can become insecure. To overcome this limitation, we introduce an additional sampling step where the protocol rounds are split into blocks and…",
+        "date": "2026-12-28T19:47:33Z",
+        "url": "https://arxiv.org/abs/2612.45487v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.45185v1",
+        "title": "CtrlFormer: Efficient Non-Interactive Secure Transformer Inference without Feature Explosion",
+        "summary": "Fully homomorphic encryption (FHE) enables non-interactive, secure transformer inference. Despite numerous efforts to optimize FHE algorithms and replace non-polynomial functions with FHE-friendly alternatives, existing approaches still suffer from feature explosion and low inference efficiency. To address these issues, we propose CtrlFormer, a novel FHE-based transformer inference framework. Firstly, we propose a bounded, FHE-friendly Softmax alternative that avoids the feature explosion present in many existing…",
+        "date": "2026-12-28T17:21:52Z",
+        "url": "https://arxiv.org/abs/2612.45185v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.45023v1",
+        "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+        "summary": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only on the inputs that select it. We study the extraction of a multi-layer MoE Transformer through an…",
+        "date": "2026-12-28T15:37:26Z",
+        "url": "https://arxiv.org/abs/2612.45023v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
         "id": "2612.44421v1",
         "title": "Extending Gate Level Optimizations in TFHE: Efficient Ciphertext Plaintext Arithmetic and Applications",
         "summary": "Fully Homomorphic Encryption (FHE) allows computation on encrypted data without decrypting it. In many cases, a client sends encrypted data (Ct) to a server, and calculations are done with unencrypted plaintext values (Pt), such as machine learning model weights. In Torus FHE (TFHE), almost every gate requires a costly bootstrapping operation. Gate-level optimizations in TFHE have focused on basic ciphertext-ciphertext (Ct-Ct) arithmetic, while ciphertext-plaintext (Ct-Pt) arithmetic has received less attention.…",
@@ -1113,134 +1027,6 @@
         "summary": "Solana is a high-throughput blockchain platform in which validators play a central role in consensus, block production, and transaction processing. Through stake-weighted leader selection and leader-based transaction forwarding, validators possess both protocol influence and privileged visibility into pending transactions. However, how validator privilege is distributed, exercised, and associated with security risks remains underexplored. To address this gap, we perform a large-scale empirical study of Solana…",
         "date": "2026-12-27T09:00:36Z",
         "url": "https://arxiv.org/abs/2612.43375v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.43034v1",
-        "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
-        "summary": "The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents…",
-        "date": "2026-12-26T21:00:34Z",
-        "url": "https://arxiv.org/abs/2612.43034v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.42945v1",
-        "title": "Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser",
-        "summary": "Hybrid post-quantum key exchange has become common on the web, but the rest of the web's trust model is unchanged: a middlebox with a locally installed root can end TLS unnoticed, traffic keys live as long as their connection, and a server without post-quantum support quietly gets a classical connection. We present pqn://, which delivers individual web sites through a post-quantum tunnel that fails closed, from an unmodified browser. An extension and a local program open a pinned WebTransport connection that…",
-        "date": "2026-12-26T17:26:10Z",
-        "url": "https://arxiv.org/abs/2612.42945v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.42861v1",
-        "title": "CrossRead: Verifying Both Sides of an Update in Private Set Intersection",
-        "summary": "Dynamic private set intersection (PSI) protocols reduce per-epoch overhead on evolving datasets, yet decouple incremental updates from input consistency, allowing a corrupted sender to omit matches by evaluating on a chosen subset of its committed database. We study verifiable bilateral updates in PSI over a public address universe of size $N=n^2$, where both parties apply fixed-size simultaneous substitutions ($m/2$ deletions and $m/2$ insertions per epoch), the updated intersection is delivered solely to the…",
-        "date": "2026-12-26T15:02:09Z",
-        "url": "https://arxiv.org/abs/2612.42861v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.42541v1",
-        "title": "Secret-Key Pseudorandom Codes Outside Cryptomania",
-        "summary": "Undetectable and robust watermarking for generative models is characterized by secret-key pseudorandom codes (PRCs). A secret-key PRC is a secret-key encryption scheme whose ciphertexts are pseudorandom and can be decrypted even after a constant fraction of their bits are flipped. Secret-key PRCs are known to be a strong assumption in the sense that they cannot be constructed in a black-box way from most cryptographic primitives, including public-key encryption (PKE) and key agreement [Garg, Gunn, and Wang, TCC…",
-        "date": "2026-12-26T05:20:44Z",
-        "url": "https://arxiv.org/abs/2612.42541v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.42163v1",
-        "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
-        "summary": "Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&Conquer (D&C) and…",
-        "date": "2026-12-25T14:10:51Z",
-        "url": "https://arxiv.org/abs/2612.42163v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41973v1",
-        "title": "Partition-and-Merge Attention: Sequence-Axis Obfuscation for Private LLM Inference",
-        "summary": "Large language models are widely deployed as cloud services, making the protection of users' sensitive inputs increasingly important. Cryptographic methods provide strong privacy guarantees, but their high cost limits their practicality for large-scale LLM inference. Obfuscation-based methods retain efficient inference but largely focus on feature transformations, leaving the sequence dimension unprotected. We introduce Partition-and-Merge Attention (PMA), which adds sequence-axis obfuscation to…",
-        "date": "2026-12-25T09:06:40Z",
-        "url": "https://arxiv.org/abs/2612.41973v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41825v1",
-        "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
-        "summary": "Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act honestly, (II) adjudicating post-execution repudiation disputes without trusting mutable logs, and (III) enforcing atomic fairness when a peer or witness actively deviates mid-exchange. Prior agent guards and bilateral permit protocols address Regimes I-II but leave an asymmetric Move-1 disclosure gap: a…",
-        "date": "2026-12-25T06:18:56Z",
-        "url": "https://arxiv.org/abs/2612.41825v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41783v1",
-        "title": "ScalePSI: Maliciously Secure Authenticated Circuit-PSI with Hidden Intersection Cardinality",
-        "summary": "Circuit private set intersection (Circuit-PSI) lets two parties evaluate an arbitrary function over their set intersection while keeping matching items secret. Existing dedicated maliciously secure Circuit-PSI protocols, including McPSI (PETS'25) and SH-DOPRF (ACM CCS'26), compare shuffled oblivious PRF labels in the clear and thus reveal the exact intersection cardinality $|X \\cap Y|$, even when the downstream circuit outputs only a threshold bit $\\mathbf{1}\\{|X \\cap Y| \\ge τ\\}$. We present ScalePSI, to our…",
-        "date": "2026-12-25T05:21:45Z",
-        "url": "https://arxiv.org/abs/2612.41783v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41766v1",
-        "title": "Reconfigurable Keccak Implementation in 65nm for Post-Quantum Applications",
-        "summary": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for resource-constrained edge platforms. Cryptographic hashing, particularly SHA-3 and SHAKE, based on the Keccak-f[1600] permutation, is a key component of most PQC schemes and contributes significantly to area, power consumption, and execution cycles. To address this bottleneck, we propose a high-performance and…",
-        "date": "2026-12-25T04:47:51Z",
-        "url": "https://arxiv.org/abs/2612.41766v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41586v1",
-        "title": "Safexten: Generating Zero-Knowledge Proofs for Browser Extension Safety",
-        "summary": "Current methods for ensuring that browser extensions adhere to security and privacy policies primarily rely on the trust in the hosting software store such as Google's Chrome Store or Firefox's add-on site. However, programmers have been able to repeatedly evade the hybrid methods of automated and manual quality control. This allows malicious actors to distribute browser extensions that spy on and exfiltrate sensitive and private user data. We introduce Safexten, a novel extension analysis tool based on…",
-        "date": "2026-12-24T23:19:55Z",
-        "url": "https://arxiv.org/abs/2612.41586v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41419v1",
-        "title": "Classical Obfuscation of Quantum Channels",
-        "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding authenticated…",
-        "date": "2026-12-24T18:51:44Z",
-        "url": "https://arxiv.org/abs/2612.41419v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41280v1",
-        "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
-        "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a workspace for one…",
-        "date": "2026-12-24T17:14:37Z",
-        "url": "https://arxiv.org/abs/2612.41280v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41225v1",
-        "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
-        "summary": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware. An audit first found two serious flaws: stored API keys were encrypted under a key derivable from a public JSON Web Token header, and result certificates could be forged…",
-        "date": "2026-12-24T16:36:22Z",
-        "url": "https://arxiv.org/abs/2612.41225v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41204v1",
-        "title": "Securing Public Infrastructure Data in Commercial Cloud Environments: The Promise of Homomorphic Encryption",
-        "summary": "Public infrastructure agencies can benefit from commercial cloud computing but face concerns about data privacy and confidentiality during computation. This Forum discusses homomorphic encryption (HE) as a promising approach for computing directly on encrypted infrastructure data. It highlights the communication burden of HE and explains how hybrid homomorphic encryption (HHE) can alleviate this burden by shifting additional computation to the cloud. Using a public water utility as an illustrative example, the…",
-        "date": "2026-12-24T16:21:35Z",
-        "url": "https://arxiv.org/abs/2612.41204v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.41018v1",
-        "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
-        "summary": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly optimizes coefficient layouts and modular reductions across the forward NTT, multiplication in the NTT domain, and inverse NTT, pairing a cost model that shortlists…",
-        "date": "2026-12-24T14:07:02Z",
-        "url": "https://arxiv.org/abs/2612.41018v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.40922v1",
-        "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
-        "summary": "We base public-key encryption on the worst-case hardness of a natural NP-complete promise problem. The problem is $n^{1/2-\\varepsilon}$-GapSVP in the Euclidean norm, where $n$ is the lattice rank and $0 < \\varepsilon < 1/2$ is any fixed rational. We recently proved this problem NP-hard under deterministic polynomial-time reductions. Our encryption scheme is Regev's scheme with an exponential modulus, and it is perfectly correct. We prove that it is secure against polynomial-time adversaries provided that no…",
-        "date": "2026-12-24T12:44:04Z",
-        "url": "https://arxiv.org/abs/2612.40922v1",
         "source": "arXiv · cs.CR"
       }
     ],
