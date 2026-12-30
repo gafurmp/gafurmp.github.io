@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-30T17:15:33Z",
+  "generated_at": "2026-12-30T23:57:57Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-30T17:15:33Z",
+      "fetched_at": "2026-12-30T23:57:57Z",
       "ok": true
     },
     "arxiv": {
@@ -70,203 +70,143 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-13403",
-        "title": "CVE-2026-13403",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:08Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-162564",
-        "title": "UPC Ravada login_openid Forged OIDC Headers and Language Eval Injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:52Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162564",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-71999",
-        "title": "Robustel M1200 before 5.3.7 Unauthenticated OS Command Injection via Login Username",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:32:58Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://support.robustel.com/portal/en/kb/vulnerability-reports",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160460",
-        "title": "Langfuse Worker Remote Code Execution",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.4). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:33Z",
-        "severity": "CRITICAL",
-        "score": 9.4,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160460",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-94182",
-        "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:08Z",
-        "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160619",
-        "title": "CVE-2026-160619",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:09Z",
-        "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-107101",
-        "title": "CVE-2026-107101",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:08Z",
-        "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-107105",
-        "title": "CVE-2026-107105",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:07Z",
-        "severity": "CRITICAL",
-        "score": 9.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-119128",
-        "title": "ZITADEL 4.0.0 before 4.19.5 Login V2 Account Takeover via Forgeable verificationCheck Cookie",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:35:53Z",
-        "severity": "CRITICAL",
-        "score": 9.1,
-        "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-84fg-x5h4-w8xv",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-162357",
-        "title": "CVE-2026-162357",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:43:48Z",
-        "severity": "CRITICAL",
-        "score": 9.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162357",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-160795",
-        "title": "SOPE before 5.12.15 Unauthenticated Path Traversal File Read via WOResourceRequestHandler",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:14:43Z",
+        "id": "CVE-2026-129193",
+        "title": "Console Window Host Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:48Z",
         "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://github.com/Alinto/sogo/security/advisories/GHSA-q32f-prv7-wr9v",
+        "score": 8.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129193",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160798",
-        "title": "DStarRepeater prior to d845b49 Out-of-Bounds Read via Split Mode Voice Frame Sequence Number",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:49:07Z",
+        "id": "CVE-2026-122789",
+        "title": "Visual Studio Code Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:47Z",
         "severity": "HIGH",
-        "score": 8.3,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160798",
+        "score": 8.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122789",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-137957",
-        "title": "n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 Path Traversal in Integration Nodes",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:37:22Z",
+        "id": "CVE-2026-122732",
+        "title": "Visual Studio Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:47Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://github.com/n8n-io/n8n/security/advisories/GHSA-c772-hjfp-gfc2",
+        "score": 8.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122732",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-162187",
-        "title": "letta-ai letta-code Permission Checker read-only-shell.ts normalizeScopePath file inclusion",
+        "id": "CVE-2026-129192",
+        "title": "Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:46Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129192",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128304",
+        "title": "Windows Fax and Scan Service Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:40Z",
+        "severity": "HIGH",
+        "score": 8.1,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128304",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128311",
+        "title": "BranchCache Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:42Z",
+        "severity": "HIGH",
+        "score": 7.8,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128311",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-129199",
+        "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:45:17Z",
+        "date": "2026-12-30T23:52:51Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162187",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129199",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-162346",
-        "title": "Rsyslog: rsyslog: rate limiter memory leak on unparsable messages",
+        "id": "CVE-2026-129198",
+        "title": "Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:41:28Z",
+        "date": "2026-12-30T23:52:50Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162346",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129198",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-149566",
-        "title": "VMware vCenter sendmail authenticated command-injection vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.2). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:07Z",
+        "id": "CVE-2026-129197",
+        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:50Z",
         "severity": "HIGH",
-        "score": 7.2,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129197",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160616",
-        "title": "Configuration can be changed by non-privileged users",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:48:08Z",
+        "id": "CVE-2026-129196",
+        "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:49Z",
         "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+        "score": 7.5,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129196",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-81752",
-        "title": "ZITADEL prior to 4.23.0 Instance-Wide Username Claim via LIKE Wildcards in Organization Domain",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:35:30Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-g7q4-vwjg-vxcq",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-72000",
-        "title": "Robustel M1200 before 5.3.7 Authenticated Root File Creation via unblock_one_login Shell Redirection",
+        "id": "CVE-2026-129194",
+        "title": "Windows Mobile Broadband Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:33:21Z",
+        "date": "2026-12-30T23:52:48Z",
         "severity": "HIGH",
         "score": 7.0,
-        "url": "https://support.robustel.com/portal/en/kb/vulnerability-reports",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129194",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-71997",
-        "title": "Robustel M1200 before 5.3.7 Authenticated Root File Creation via Custom Firewall Rule Shell Redirection",
+        "id": "CVE-2026-128319",
+        "title": "Windows Failover Cluster Elevation of Privilege Vulnerability",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T16:31:48Z",
+        "date": "2026-12-30T23:52:46Z",
         "severity": "HIGH",
         "score": 7.0,
-        "url": "https://support.robustel.com/portal/en/kb/vulnerability-reports",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128319",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128314",
+        "title": "Windows Failover Cluster Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:44Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128314",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128292",
+        "title": "Windows Kernel Transaction Manager Elevation of Privilege Vulnerability",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-30T23:52:38Z",
+        "severity": "HIGH",
+        "score": 7.0,
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128292",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -880,57 +820,57 @@
         "date": "2026-12-29T20:01:30Z",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "discussion_url": "https://news.ycombinator.com/item?id=51109070",
-        "score": 1328,
+        "score": 1394,
         "source": "Hacker News"
       },
       {
-        "id": "51111927",
-        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "id": "51123718",
+        "title": "RSS is the best social media network/platform/protocol, here's why",
         "summary": "",
-        "date": "2026-12-29T23:33:38Z",
-        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51111927",
-        "score": 354,
+        "date": "2026-12-30T20:12:23Z",
+        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51123718",
+        "score": 269,
         "source": "Hacker News"
       },
       {
-        "id": "51108351",
-        "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+        "id": "51125724",
+        "title": "NIST – Cryptographic Algorithm Transitions",
         "summary": "",
-        "date": "2026-12-29T19:11:52Z",
-        "url": "https://pentester.ca/blog/troomi",
-        "discussion_url": "https://news.ycombinator.com/item?id=51108351",
-        "score": 280,
+        "date": "2026-12-30T22:47:32Z",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125724",
+        "score": 141,
         "source": "Hacker News"
       },
       {
-        "id": "51117176",
-        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "id": "51125217",
+        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
         "summary": "",
-        "date": "2026-12-30T10:37:45Z",
-        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51117176",
-        "score": 267,
+        "date": "2026-12-30T22:10:02Z",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125217",
+        "score": 107,
         "source": "Hacker News"
       },
       {
-        "id": "51108394",
-        "title": "We have forgotten that privacy is a means, not a goal [video]",
+        "id": "51125003",
+        "title": "Cryptography's Main-Character-Syndrome Problem",
         "summary": "",
-        "date": "2026-12-29T19:14:09Z",
-        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "discussion_url": "https://news.ycombinator.com/item?id=51108394",
-        "score": 256,
+        "date": "2026-12-30T21:55:29Z",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125003",
+        "score": 96,
         "source": "Hacker News"
       },
       {
-        "id": "51120164",
-        "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "id": "51125579",
+        "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
         "summary": "",
-        "date": "2026-12-30T15:42:51Z",
-        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51120164",
-        "score": 31,
+        "date": "2026-12-30T22:35:23Z",
+        "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51125579",
+        "score": 16,
         "source": "Hacker News"
       }
     ],
@@ -1002,6 +942,14 @@
     ],
     "rss_1": [
       {
+        "id": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "date": "2026-12-30T22:47:28Z",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "source": "BleepingComputer"
+      },
+      {
         "id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
         "title": "Princess Cruises phishing emails use real customer booking data",
         "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
@@ -1055,14 +1003,6 @@
         "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
         "date": "2026-12-30T08:14:11Z",
         "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-        "date": "2026-12-29T20:36:45Z",
-        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
         "source": "BleepingComputer"
       }
     ],
