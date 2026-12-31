@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-30T23:57:57Z",
+  "generated_at": "2026-12-31T07:13:21Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2026-12-30T23:57:57Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2026-12-30T07:09:34Z",
+      "fetched_at": "2026-12-31T07:13:21Z",
       "ok": true
     }
   },
@@ -70,143 +70,233 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-129193",
-        "title": "Console Window Host Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:48Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129193",
+        "id": "CVE-2026-128816",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:34:31Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128816",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-122789",
-        "title": "Visual Studio Code Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:47Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122789",
+        "id": "CVE-2026-128815",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:34:09Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128815",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-122732",
-        "title": "Visual Studio Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:47Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122732",
+        "id": "CVE-2026-128814",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:33:43Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128814",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129192",
-        "title": "Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:46Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129192",
+        "id": "CVE-2026-128813",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:33:00Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128813",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-128304",
-        "title": "Windows Fax and Scan Service Remote Code Execution Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:40Z",
-        "severity": "HIGH",
-        "score": 8.1,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128304",
+        "id": "CVE-2026-128812",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:32:26Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128812",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-128311",
-        "title": "BranchCache Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.8). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:42Z",
-        "severity": "HIGH",
-        "score": 7.8,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128311",
+        "id": "CVE-2026-128811",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:32:00Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128811",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129199",
-        "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
+        "id": "CVE-2026-128810",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:31:20Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128810",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128809",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:30:48Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128809",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128808",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:30:23Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128808",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128807",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:29:48Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128807",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128806",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:29:07Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128806",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128805",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:28:18Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128805",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128804",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:27:48Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128804",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128803",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:27:11Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128803",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128802",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:26:35Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128802",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128801",
+        "title": "ICP DAS U-7526M Firmware - OS Command Injection",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:25:47Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128801",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-162635",
+        "title": "Libre Space Foundation upsat-ecss-services ADCS Power Control Telecommand power_ctrl.c power_control_api stack-based overflow",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T05:45:11Z",
+        "severity": "CRITICAL",
+        "score": 10.0,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-128800",
+        "title": "ICP DAS U-7526M Firmware - Missing Authentication for Critical Function",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T06:24:57Z",
+        "severity": "CRITICAL",
+        "score": 9.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128800",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-162641",
+        "title": "lrnselfreliance WROLPi Archive Microservice main.py extract_readability os command injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:51Z",
+        "date": "2026-12-31T06:45:09Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129199",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162641",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129198",
-        "title": "Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+        "id": "CVE-2026-162639",
+        "title": "kylephillips simple-locator Search Endpoint LocationSearch.php taxonomyJoins sql injection",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:50Z",
+        "date": "2026-12-31T06:15:08Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129198",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162639",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129197",
-        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+        "id": "CVE-2026-154266",
+        "title": "Rsyslog: rsyslog: imdtls closed sessions stay open causing CPU spin and session exhaustion",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:50Z",
+        "date": "2026-12-31T05:44:37Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129197",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154266",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129196",
-        "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability",
+        "id": "CVE-2026-33818",
+        "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:49Z",
+        "date": "2026-12-31T05:22:49Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129196",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-129194",
-        "title": "Windows Mobile Broadband Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:48Z",
+        "id": "CVE-2026-42504",
+        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
+        "date": "2026-12-31T05:22:48Z",
         "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129194",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-128319",
-        "title": "Windows Failover Cluster Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:46Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128319",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-128314",
-        "title": "Windows Failover Cluster Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:44Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128314",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-128292",
-        "title": "Windows Kernel Transaction Manager Elevation of Privilege Vulnerability",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2026-12-30T23:52:38Z",
-        "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128292",
+        "score": 7.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -814,33 +904,13 @@
     ],
     "hacker_news": [
       {
-        "id": "51109070",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "summary": "",
-        "date": "2026-12-29T20:01:30Z",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "discussion_url": "https://news.ycombinator.com/item?id=51109070",
-        "score": 1394,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51123718",
-        "title": "RSS is the best social media network/platform/protocol, here's why",
-        "summary": "",
-        "date": "2026-12-30T20:12:23Z",
-        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-        "discussion_url": "https://news.ycombinator.com/item?id=51123718",
-        "score": 269,
-        "source": "Hacker News"
-      },
-      {
         "id": "51125724",
-        "title": "NIST – Cryptographic Algorithm Transitions",
+        "title": "Cryptographic Algorithm Transitions",
         "summary": "",
         "date": "2026-12-30T22:47:32Z",
         "url": "https://csrc.nist.gov/projects/crypto-transitions",
         "discussion_url": "https://news.ycombinator.com/item?id=51125724",
-        "score": 141,
+        "score": 502,
         "source": "Hacker News"
       },
       {
@@ -850,7 +920,17 @@
         "date": "2026-12-30T22:10:02Z",
         "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
         "discussion_url": "https://news.ycombinator.com/item?id=51125217",
-        "score": 107,
+        "score": 195,
+        "source": "Hacker News"
+      },
+      {
+        "id": "51129158",
+        "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+        "summary": "",
+        "date": "2026-12-31T05:56:02Z",
+        "url": "https://www.hallattorneys.com/dockets/anthropic",
+        "discussion_url": "https://news.ycombinator.com/item?id=51129158",
+        "score": 161,
         "source": "Hacker News"
       },
       {
@@ -860,21 +940,45 @@
         "date": "2026-12-30T21:55:29Z",
         "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
         "discussion_url": "https://news.ycombinator.com/item?id=51125003",
-        "score": 96,
+        "score": 160,
         "source": "Hacker News"
       },
       {
-        "id": "51125579",
-        "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+        "id": "51110617",
+        "title": "Reverse engineering the Loona pet robot's local protocol",
         "summary": "",
-        "date": "2026-12-30T22:35:23Z",
-        "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51125579",
-        "score": 16,
+        "date": "2026-12-29T21:46:50Z",
+        "url": "https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md",
+        "discussion_url": "https://news.ycombinator.com/item?id=51110617",
+        "score": 3,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+        "date": "2026-12-31T02:17:50Z",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+        "date": "2026-12-31T01:18:44Z",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+        "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+        "date": "2026-12-31T01:14:13Z",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
         "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -913,30 +1017,6 @@
         "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
         "date": "2026-12-30T05:18:45Z",
         "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-        "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-        "date": "2026-12-30T02:38:42Z",
-        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-        "date": "2026-12-29T16:11:48Z",
-        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-        "date": "2026-12-29T16:11:45Z",
-        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
         "source": "The Hacker News"
       }
     ],
@@ -1007,6 +1087,118 @@
       }
     ],
     "cryptography_papers": [
+      {
+        "id": "2612.49159v1",
+        "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+        "summary": "Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering latency and throughput. While recent works have revisited standard ciphers such as AES under modern FHE schemes, dedicated HHE-oriented designs remain significantly faster. We introduce Simplicity, a new stream cipher designed…",
+        "date": "2026-12-30T18:59:56Z",
+        "url": "https://arxiv.org/abs/2612.49159v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.48789v1",
+        "title": "EPA: Extensible Post-Quantum Authorization",
+        "summary": "Multi-agent workflows require agents to transfer restricted authority while preserving verifiable authorization across successive handoffs. In post-quantum settings, signatures and public keys can substantially increase the evidence accumulated by extensible authorization tokens. This paper presents Extensible Post-Quantum Authorization (EPA), a construction that separates reusable request authentication from hash-based one-time signatures for authorization extensions. Each holder can provision multiple…",
+        "date": "2026-12-30T16:28:59Z",
+        "url": "https://arxiv.org/abs/2612.48789v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.48674v1",
+        "title": "Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries",
+        "summary": "Cryptanalytic model extraction seeks functionally equivalent weight recovery of a black-box neural network up to unavoidable symmetries. Existing full-parameter Transformer attacks require continuous post-embedding inputs or idealized FP64 arithmetic; whether an adversary restricted simultaneously to discrete token-ID queries and native finite-precision (FP32, TF32, FP16, BF16) full-logits oracles can extract a smooth-GELU, Pre-LN GPT-2-style Transformer remains open. We formalize this threat model, reduce Pre-LN…",
+        "date": "2026-12-30T15:37:55Z",
+        "url": "https://arxiv.org/abs/2612.48674v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.48555v1",
+        "title": "A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks",
+        "summary": "Modern mobile networks span multiple generations, network domains, and signaling protocols, making asset discovery and security assurance increasingly challenging. This paper presents a knowledge-based framework integrating telecom asset discovery, security control assessment, topology-aware risk analysis, and deterministic remediation through a shared knowledge base. Network probing, service fingerprinting, and telecom signaling observations are combined using first-order logic (FOL) to classify network assets…",
+        "date": "2026-12-30T14:42:25Z",
+        "url": "https://arxiv.org/abs/2612.48555v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.48473v1",
+        "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+        "summary": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up…",
+        "date": "2026-12-30T13:52:39Z",
+        "url": "https://arxiv.org/abs/2612.48473v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47320v1",
+        "title": "Peeling-Based Recovery of Planted Cliques in Vertex-Partitioned Secure Multiparty Computation",
+        "summary": "The Densest $k$-Subgraph problem (DkS) asks to compute a set of at most $k$ vertices that induces the maximum possible edge weight. We study a semi-random variant of this problem in which a planted set of $k$ vertices induces a clique, cross edges are added independently at random, and the graph induced on the remaining vertices satisfies a hereditary density bound. A monotone adversary is allowed to delete cross edges and edges in the background graph, but cannot delete edges of the planted clique. We ask…",
+        "date": "2026-12-30T13:15:57Z",
+        "url": "https://arxiv.org/abs/2612.47320v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.48257v1",
+        "title": "RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling",
+        "summary": "Federated learning faces a tension among client-update confidentiality, Byzantine robustness, and per-round efficiency: cryptographic aggregation conceals the signal that robust filtering requires, while robust rules that inspect plaintext updates forgo confidentiality. We present RADAR, a role-separated framework that keeps updates masked while exposing limited structure for filtering. Clients apply PRF-based additive masking under keys held by a non-colluding Key Center, a Shuffler removes identities, and an…",
+        "date": "2026-12-30T11:21:04Z",
+        "url": "https://arxiv.org/abs/2612.48257v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47960v1",
+        "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+        "summary": "LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a cryptographic implementation can invalidate security guarantees even when every functional test passes. Existing benchmarks mostly focus on theoretical Q\\&A, isolated code snippets, or prompts that explicitly enumerate security checklists, making them ill-suited to measure autonomous…",
+        "date": "2026-12-30T07:59:41Z",
+        "url": "https://arxiv.org/abs/2612.47960v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47911v1",
+        "title": "Controller-Poisoning Denial-of-Service Attacks and Defenses for Adaptive Free-Space Quantum Key Distribution",
+        "summary": "Adaptive controllers let quantum key distribution (QKD) track changing free-space links by choosing each block's dimension, acceptance thresholds and key length from the public data of earlier blocks. Because every block remains a fixed-length protocol, a wrong channel model costs key but never secrecy. We show that an eavesdropper can make the model wrong on purpose. By disturbing a few blocks, she poisons the controller's turbulence estimate and recalibration, and it then runs the clean blocks that follow with…",
+        "date": "2026-12-30T07:24:55Z",
+        "url": "https://arxiv.org/abs/2612.47911v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47776v1",
+        "title": "MixTom: Observability-Guided Non-Intrusive Identification of Malicious Nodes in Mixnets",
+        "summary": "While mixnets conceal communication relationships, the same anonymity mechanisms also hinder the attribution of malicious forwarding behaviors. Existing detection approaches often trade off protocol non-intrusiveness against attribution accuracy, while non-intrusive methods lack principled probing-path construction and robust inference across heterogeneous attacks. This paper presents MixTom, a non-intrusive framework for identifying malicious nodes based on cross-path observations. MixTom first characterizes the…",
+        "date": "2026-12-30T05:10:58Z",
+        "url": "https://arxiv.org/abs/2612.47776v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47714v1",
+        "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+        "summary": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers…",
+        "date": "2026-12-30T04:08:17Z",
+        "url": "https://arxiv.org/abs/2612.47714v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47658v1",
+        "title": "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
+        "summary": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data. Cryptographic validity, however, is not population validity. A private model may have been selected after inspecting the hidden test set, and a correctly evaluated dataset may not be an authentic sample from the claimed deployment distribution. We give a source- and selection-aware characterization of zero-knowledge probably approximately correct (ZK-PAC) auditing. Its central quantity is the…",
+        "date": "2026-12-30T03:21:17Z",
+        "url": "https://arxiv.org/abs/2612.47658v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47498v1",
+        "title": "Near-Optimal One-Way Functions, Direct Product Hardness and Hash Functions from iO and NP versus coNP",
+        "summary": "We show that the mild co-nondeterministic hardness assumption $\\mathsf{NP}\\not\\subset \\text{i.o.}\\mathsf{coAM}$ (or $\\mathsf{NP}\\not\\subset \\text{i.o.}\\mathsf{coNP}/\\mathsf{poly}$) suffices to overcome several barriers in cryptographic constructions. Specifically, by combining this assumption with sub-exponentially secure indistinguishability obfuscation and sub-exponentially secure one-way functions, we build: (1) One-way functions with near-optimal security: for functions on $n$-bit inputs, polynomial-time…",
+        "date": "2026-12-30T00:04:27Z",
+        "url": "https://arxiv.org/abs/2612.47498v1",
+        "source": "arXiv · cs.CR"
+      },
+      {
+        "id": "2612.47454v1",
+        "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot",
+        "summary": "Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication. Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging. We implement and evaluate ML-DSA-65 kernel authentication in U-Boot for embedded devices whose immutable Boot ROMs still rely on classical signatures. U-Boot extracts the signing key from a…",
+        "date": "2026-12-29T22:59:09Z",
+        "url": "https://arxiv.org/abs/2612.47454v1",
+        "source": "arXiv · cs.CR"
+      },
       {
         "id": "2612.46995v1",
         "title": "Quantum polarization in the full natural regime",
@@ -1093,70 +1285,6 @@
         "summary": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure against collective attacks can become insecure. To overcome this limitation, we introduce an additional sampling step where the protocol rounds are split into blocks and…",
         "date": "2026-12-28T19:47:33Z",
         "url": "https://arxiv.org/abs/2612.45487v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.45185v1",
-        "title": "CtrlFormer: Efficient Non-Interactive Secure Transformer Inference without Feature Explosion",
-        "summary": "Fully homomorphic encryption (FHE) enables non-interactive, secure transformer inference. Despite numerous efforts to optimize FHE algorithms and replace non-polynomial functions with FHE-friendly alternatives, existing approaches still suffer from feature explosion and low inference efficiency. To address these issues, we propose CtrlFormer, a novel FHE-based transformer inference framework. Firstly, we propose a bounded, FHE-friendly Softmax alternative that avoids the feature explosion present in many existing…",
-        "date": "2026-12-28T17:21:52Z",
-        "url": "https://arxiv.org/abs/2612.45185v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.45023v1",
-        "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
-        "summary": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only on the inputs that select it. We study the extraction of a multi-layer MoE Transformer through an…",
-        "date": "2026-12-28T15:37:26Z",
-        "url": "https://arxiv.org/abs/2612.45023v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.44421v1",
-        "title": "Extending Gate Level Optimizations in TFHE: Efficient Ciphertext Plaintext Arithmetic and Applications",
-        "summary": "Fully Homomorphic Encryption (FHE) allows computation on encrypted data without decrypting it. In many cases, a client sends encrypted data (Ct) to a server, and calculations are done with unencrypted plaintext values (Pt), such as machine learning model weights. In Torus FHE (TFHE), almost every gate requires a costly bootstrapping operation. Gate-level optimizations in TFHE have focused on basic ciphertext-ciphertext (Ct-Ct) arithmetic, while ciphertext-plaintext (Ct-Pt) arithmetic has received less attention.…",
-        "date": "2026-12-28T07:47:11Z",
-        "url": "https://arxiv.org/abs/2612.44421v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.44375v1",
-        "title": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials",
-        "summary": "A human who delegates work to an autonomous agent must be able to grant, inspect, time-bound and unilaterally revoke its authority across every tool it may touch: Model Context Protocol (MCP) servers, web APIs, smart contracts. Where authorization is administered application by application, each keeps its own subject-role list and revocation path, so one delegation is administered repeatedly and a stale copy outlives the principal's intent. We present an architecture in which role membership is ownership of an…",
-        "date": "2026-12-28T07:08:57Z",
-        "url": "https://arxiv.org/abs/2612.44375v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.44298v1",
-        "title": "A Note on One-Shot Signatures",
-        "summary": "One-shot signatures (OSS) are a powerful and uniquely quantum cryptographic primitive which allows anyone, given common reference string, to come up with a public verification key $\\mathsf{pk}$ and a secret signing state $|\\mathsf{sk}\\rangle$. With the secret signing state, one can produce the signature of any one message, but no more. In a recent breakthrough work, Shmueli and Zhandry (CRYPTO 2025) constructed one-shot signatures assuming post-quantum indistinguishability obfuscation and the hardness of Learning…",
-        "date": "2026-12-28T05:56:36Z",
-        "url": "https://arxiv.org/abs/2612.44298v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.43959v1",
-        "title": "Iterated Generative Grammars as Cryptographic Keys: A Non-Algebraic Post-Quantum Symmetric Scheme Anchored on Symbolic Path Inversion",
-        "summary": "We propose a symmetric encryption scheme whose key is neither an integer nor a lattice vector, but an iterated generative grammar: a parametric discrete dynamical system $F_θ:X\\to X$ whose orbits exhibit a stable fractal attractor of non-integer dimension. Plaintexts are masked by the iterated orbit; legitimate decryption is linear in message length, while an adversary observing only ciphertext faces the inverse problem of grammatical inference from sampled orbits. We state this asymmetry as a forward-easy /…",
-        "date": "2026-12-27T20:52:01Z",
-        "url": "https://arxiv.org/abs/2612.43959v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.43682v1",
-        "title": "You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference",
-        "summary": "Large Language Models (LLMs) excel at autoregressive generation but typically require server-side deployment, raising the risk of sensitive-data leakage. Fully Homomorphic Encryption (FHE) enables secure LLM inference directly over ciphertexts. However, autoregressive inference under FHE remains underexplored and faces challenges in both efficiency and generation quality. Token-by-token generation requires expensive vocabulary-wide operations, while approximate token selection over the vocabulary introduces…",
-        "date": "2026-12-27T15:18:11Z",
-        "url": "https://arxiv.org/abs/2612.43682v1",
-        "source": "arXiv · cs.CR"
-      },
-      {
-        "id": "2612.43375v1",
-        "title": "Inside Job: Stake Concentration and Validator-Associated Extraction on Solana",
-        "summary": "Solana is a high-throughput blockchain platform in which validators play a central role in consensus, block production, and transaction processing. Through stake-weighted leader selection and leader-based transaction forwarding, validators possess both protocol influence and privileged visibility into pending transactions. However, how validator privilege is distributed, exercised, and associated with security risks remains underexplored. To address this gap, we perform a large-scale empirical study of Solana…",
-        "date": "2026-12-27T09:00:36Z",
-        "url": "https://arxiv.org/abs/2612.43375v1",
         "source": "arXiv · cs.CR"
       }
     ],
