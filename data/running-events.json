@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "sources": [
     {
       "name": "AIMS",
@@ -11,27 +11,6 @@
     }
   ],
   "events": [
-    {
-      "name": "Bitburger 0,0% Silvesterlauf Trier",
-      "date": "2026-12-31",
-      "location": "Trier, Trier",
-      "registration_url": "https://germanroadraces.de/event/bitburger-00-silvesterlauf-trier-2/",
-      "source": "German Road Races"
-    },
-    {
-      "name": "Silvesterlauf Bremen",
-      "date": "2026-12-31",
-      "location": "Bremen, Bremen",
-      "registration_url": "https://germanroadraces.de/event/silvesterlauf-bremen-2/",
-      "source": "German Road Races"
-    },
-    {
-      "name": "Silvesterlauf Werl-Soest",
-      "date": "2026-12-31",
-      "location": "Soest",
-      "registration_url": "https://germanroadraces.de/event/silvesterlauf-werl-soest-3/",
-      "source": "German Road Races"
-    },
     {
       "name": "Neujahrsmarathon Zürich",
       "date": "2027-01-01",
