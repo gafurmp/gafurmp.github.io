@@ -1,28 +1,28 @@
 {
-  "generated_at": "2027-01-01T07:33:21Z",
+  "generated_at": "2027-01-01T17:40:37Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2027-01-01T07:33:21Z",
+      "fetched_at": "2027-01-01T17:40:37Z",
       "ok": true
     },
     "arxiv": {
@@ -70,173 +70,193 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-156884",
-        "title": "CVE-2026-156884",
+        "id": "CVE-2027-26730",
+        "title": "Cozy-Nest through 2.4.4 Missing Authentication File Read and Deletion via /cozy-nest/image",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T06:41:01Z",
+        "date": "2027-01-01T16:55:46Z",
         "severity": "CRITICAL",
         "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-160777",
-        "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
+        "id": "CVE-2027-26756",
+        "title": "Jellyfin-MonWUI-Plugin through 3.7.0 Missing Authentication via JMSFusion Configuration and /slider",
         "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T04:55:37Z",
+        "date": "2027-01-01T16:55:45Z",
         "severity": "CRITICAL",
         "score": 9.8,
-        "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163740",
-        "title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:55Z",
+        "id": "CVE-2026-163937",
+        "title": "Cloud Commander before 19.25.2 Authentication Rate Limit Bypass via X-Forwarded-For",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.2). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:55:48Z",
         "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+        "score": 9.2,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163937",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163741",
-        "title": "OpenGRC before 1.1.0 Account Takeover via Unauthenticated Survey Access Page",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.3). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:54Z",
+        "id": "CVE-2026-163919",
+        "title": "jmal-cloud-server before 2.16.11 Path Traversal via Chunked Upload Identifier",
+        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:56:09Z",
         "severity": "CRITICAL",
-        "score": 9.3,
-        "url": "https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw",
+        "score": 9.1,
+        "url": "https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-hwr8-3fwr-jqfj",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-157950",
-        "title": "Quarkus-mcp-server-http: quarkus-mcp-server-http: predictable ids allow transient connection hijacking",
+        "id": "CVE-2026-163922",
+        "title": "jmal-cloud-server before 2.16.11 Authorization Bypass via Password Update and Reset Endpoints",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T05:56:47Z",
+        "date": "2027-01-01T16:56:06Z",
         "severity": "HIGH",
         "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+        "url": "https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-ccmq-hq9w-fwf7",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163743",
-        "title": "RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows",
+        "id": "CVE-2026-163923",
+        "title": "jmal-cloud-server before 2.16.11 Privilege Escalation via User Update Mass Assignment",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:56:05Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-ccmq-hq9w-fwf7",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163935",
+        "title": "@cloudcmd/fileop before 9.1.3 Path Traversal via Socket File Operations",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:55:51Z",
+        "severity": "HIGH",
+        "score": 8.8,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163935",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163931",
+        "title": "Edward before 16.0.7 Path Traversal via Static File Route",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:52Z",
+        "date": "2027-01-01T16:55:56Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/ruby/rdoc/security/advisories/GHSA-r7hm-9qmr-qfh4",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163931",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163744",
-        "title": "Needle before 2.9.2 and 3.5.2 Denial of Service via Inherited Property Name",
+        "id": "CVE-2026-163932",
+        "title": "Dword before 16.0.7 Path Traversal via Static File Route",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:51Z",
+        "date": "2027-01-01T16:55:55Z",
         "severity": "HIGH",
         "score": 8.7,
-        "url": "https://github.com/tomas/needle/security/advisories/GHSA-6h6v-wwpx-f4wr",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163932",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-138584",
-        "title": "CVE-2026-138584",
+        "id": "CVE-2026-163933",
+        "title": "Deepword before 11.0.4 Path Traversal via staticFn() Static File Route",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:55:53Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163933",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163934",
+        "title": "qword before 1.1.26 Path Traversal via Static File Route",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:55:52Z",
+        "severity": "HIGH",
+        "score": 8.7,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163934",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163924",
+        "title": "jmal-cloud-server before 2.16.11 Authorization Bypass via OSS Presign Endpoints",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T06:38:28Z",
+        "date": "2027-01-01T16:56:03Z",
         "severity": "HIGH",
         "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138584",
+        "url": "https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-378h-4fr7-vrpr",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163738",
-        "title": "SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA",
+        "id": "CVE-2026-163938",
+        "title": "Cloud Commander before 19.25.3 Stored XSS via Inline HTML and SVG Files",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:57Z",
+        "date": "2027-01-01T16:55:47Z",
         "severity": "HIGH",
         "score": 8.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163738",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163746",
-        "title": "Needle before 2.9.2 and 3.5.2 Credential Exposure via Persisted URL Credentials",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.2). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:48Z",
+        "id": "CVE-2026-112264",
+        "title": "BentoML through 1.4.39 Dockerfile Instruction Injection via docker.env Keys",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.5). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:53:11Z",
         "severity": "HIGH",
-        "score": 8.2,
-        "url": "https://github.com/tomas/needle/security/advisories/GHSA-6h6v-wwpx-f4wr",
+        "score": 8.5,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112264",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-33818",
-        "title": "Enforce maximum recursion depth in encoding/asn1",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T05:23:21Z",
+        "id": "CVE-2026-163920",
+        "title": "jmal-cloud-server before 2.16.11 SSRF via upload-markdown-link-image Endpoint",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:56:08Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+        "score": 8.3,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163920",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-42504",
-        "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T05:23:19Z",
+        "id": "CVE-2026-163930",
+        "title": "Restafary before 13.1.4 Path Traversal via DELETE Request Files Body",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-01T16:55:57Z",
         "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+        "score": 8.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163930",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-158615",
-        "title": "CVE-2026-158615",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.4). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T06:48:57Z",
-        "severity": "HIGH",
-        "score": 7.4,
-        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-111857",
-        "title": "CVE-2026-111857",
+        "id": "CVE-2026-163925",
+        "title": "jmal-cloud-server before 2.16.11 Authorization Bypass via HLS Video Endpoints",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T06:29:39Z",
+        "date": "2027-01-01T16:56:02Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111857",
+        "url": "https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-62wf-qjhh-6j46",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163735",
-        "title": "Krayin CRM before 2.2.9 Authorization Bypass via Quote Item and Lead Product IDs",
+        "id": "CVE-2026-163936",
+        "title": "Cloud Commander 19.20.2 before 19.25.2 Path Traversal via PUT /api/v1/pack",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:19:01Z",
+        "date": "2027-01-01T16:55:49Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163735",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163936",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163736",
-        "title": "Krayin CRM 2.1.0 before 2.2.9 Information Disclosure via person[id] in Lead Create/Update",
+        "id": "CVE-2026-162674",
+        "title": "ireader media-server through 1.0.0 Heap Buffer Overflow via libmov stsz/stsc",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:19:00Z",
+        "date": "2027-01-01T16:53:12Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163736",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-163742",
-        "title": "MaxKB 2.0.0 through 2.10.11-lts and 3.0.0 before 3.1.0 Arbitrary File Deletion via meta.source_file_id",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T02:18:53Z",
-        "severity": "HIGH",
-        "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163742",
+        "url": "https://github.com/ireader/media-server/security/advisories/GHSA-w6gh-f2gc-pv59",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -844,27 +864,41 @@
     ],
     "hacker_news": [
       {
-        "id": "51088569",
-        "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+        "id": "51148479",
+        "title": "Chongqing on Cyberpunk 35mm",
         "summary": "",
-        "date": "2026-12-28T14:56:43Z",
-        "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-        "discussion_url": "https://news.ycombinator.com/item?id=51088569",
-        "score": 145,
-        "source": "Hacker News"
-      },
-      {
-        "id": "51098782",
-        "title": "BeanDeck: A Z80 Cyberdeck",
-        "summary": "",
-        "date": "2026-12-29T04:15:32Z",
-        "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-        "discussion_url": "https://news.ycombinator.com/item?id=51098782",
-        "score": 24,
+        "date": "2027-01-01T16:32:13Z",
+        "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+        "discussion_url": "https://news.ycombinator.com/item?id=51148479",
+        "score": 43,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+        "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+        "date": "2027-01-01T11:30:00Z",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+        "date": "2027-01-01T11:20:28Z",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "source": "The Hacker News"
+      },
+      {
+        "id": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+        "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+        "date": "2027-01-01T10:32:44Z",
+        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
         "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -904,33 +938,17 @@
         "date": "2026-12-31T15:17:26Z",
         "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
         "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-        "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-        "date": "2026-12-31T11:54:01Z",
-        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
-        "date": "2026-12-31T08:51:31Z",
-        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
-        "date": "2026-12-31T08:48:35Z",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-        "source": "The Hacker News"
       }
     ],
     "rss_1": [
+      {
+        "id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+        "date": "2027-01-01T13:31:39Z",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "source": "BleepingComputer"
+      },
       {
         "id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
         "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -985,14 +1003,6 @@
         "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
         "date": "2026-12-30T16:31:42Z",
         "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-        "source": "BleepingComputer"
-      },
-      {
-        "id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-        "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-        "date": "2026-12-30T15:26:18Z",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
         "source": "BleepingComputer"
       }
     ],
