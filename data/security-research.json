@@ -1,34 +1,33 @@
 {
-  "generated_at": "2027-01-02T00:03:39Z",
+  "generated_at": "2027-01-02T06:59:57Z",
   "source_status": {
     "circl": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "cisa_kev": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "hacker_news": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "rss_0": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "rss_1": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "rss_2": {
-      "fetched_at": "2027-01-02T00:03:39Z",
+      "fetched_at": "2027-01-02T06:59:57Z",
       "ok": true
     },
     "arxiv": {
-      "fetched_at": "2027-01-01T07:33:21Z",
-      "ok": false,
-      "error": "HTTP Error 429: Unknown Error"
+      "fetched_at": "2027-01-02T06:59:57Z",
+      "ok": true
     }
   },
   "sources": [
@@ -71,180 +70,40 @@
   "items": {
     "high_severity_cves": [
       {
-        "id": "CVE-2026-163802",
-        "title": "D-Link DCS-932L alphapd websKernalParameter os command injection",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 10.0). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T21:30:11Z",
-        "severity": "CRITICAL",
-        "score": 10.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-70293",
-        "title": "CVE-2025-70293",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:33:46Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-70293",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2025-70290",
-        "title": "CVE-2025-70290",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:32:27Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-70290",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-115934",
-        "title": "SQL injection leading to privilege escalation",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:46:26Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115934",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-149920",
-        "title": "Unauthenticated SQL injection via GraphQL \"relatedTo*\" arguments",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:42:33Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149920",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-163604",
-        "title": "Unauthenticated RCE and SQL injection via GraphQL \"relatedTo\" arguments",
-        "summary": "CIRCL rates this vulnerability CRITICAL (CVSS 9.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:42:09Z",
-        "severity": "CRITICAL",
-        "score": 9.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-79987",
-        "title": "Low-privilege RCE through element-search eager loading",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:15:55Z",
+        "id": "CVE-2027-26777",
+        "title": "Phase Console before 2.88.0 Incorrect Authorization via savedCredentials GraphQL Query",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.3). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:32Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79987",
+        "score": 8.3,
+        "url": "https://github.com/phasehq/phase/security/advisories/GHSA-h6rx-m7h7-3cf3",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-105985",
-        "title": "Authenticated RCE via render-components Entry Type overrides",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:46:47Z",
+        "id": "CVE-2026-163994",
+        "title": "action_policy 0.7.7 before 0.7.10 Incorrect Authorization via object_id Rule Cache Keys",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:53Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105985",
+        "score": 7.6,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163994",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-115935",
-        "title": "Control panel only API response emulation replaces \"securityKey\" and reaches server RCE",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:43:53Z",
+        "id": "CVE-2026-164007",
+        "title": "EGroupware before 23.1.20261021 and 26.10.20261012 Brute-Force via SAML Account Join",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.6). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:38Z",
         "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115935",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-115938",
-        "title": "Low privilege condition filter escapes Twig sandbox, recovers \"securityKey\" and reaches RCE",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.8). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:42:57Z",
-        "severity": "HIGH",
-        "score": 8.8,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115938",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-78416",
-        "title": "Authenticated RCE via `condition.config` JSON cleanse bypass",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:17:15Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78416",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-79990",
-        "title": "GQL entry mutation `siteId` bypasses schema site scope, enabling cross-site content read/write/delete",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:13:22Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79990",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-79989",
-        "title": "Arbitrary user password reset leading to administrator account takeover",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:10:48Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79989",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-79988",
-        "title": "Authenticated RCE through Twig sandbox escape",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:08:05Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79988",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-115937",
-        "title": "Unauthenticated payment reuse allows unpaid orders to be marked as paid",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:43:25Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115937",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-163801",
-        "title": "D-Link DAP-1360 CGI webproc stack-based overflow",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.7). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T21:15:09Z",
-        "severity": "HIGH",
-        "score": 8.7,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163801",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-97727",
-        "title": "CVE-2026-97727",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 8.6). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:53:59Z",
-        "severity": "HIGH",
-        "score": 8.6,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97727",
+        "score": 7.6,
+        "url": "https://github.com/EGroupware/egroupware/security/advisories/GHSA-4qrh-x2qg-vg3j",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
         "id": "CVE-2026-33818",
         "title": "Enforce maximum recursion depth in encoding/asn1",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:21:47Z",
+        "date": "2027-01-02T05:21:51Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
@@ -254,70 +113,80 @@
         "id": "CVE-2026-42504",
         "title": "Quadratic complexity in WordDecoder.DecodeHeader in mime",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:21:46Z",
+        "date": "2027-01-02T05:21:49Z",
         "severity": "HIGH",
         "score": 7.5,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2025-70291",
-        "title": "CVE-2025-70291",
+        "id": "CVE-2026-163811",
+        "title": "deic-dk files_sharding ws API get_session.php checkIP session fixiation",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:19:30Z",
+        "date": "2027-01-02T04:00:11Z",
         "severity": "HIGH",
         "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-70291",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163811",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-163805",
-        "title": "code-projects Concert Hall myConcert_Get_BookedSeats.php sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:15:09Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163805",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-163804",
-        "title": "code-projects Concert Hall myConcert_Get_Hall_SeatsValue_toDraw.php sql injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T22:00:12Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163804",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-163803",
-        "title": "averygan ReClip Api Info/Api Playlist/Api Download app.py run_download argument injection",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.5). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T21:45:13Z",
-        "severity": "HIGH",
-        "score": 7.5,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163803",
-        "source": "CIRCL Vulnerability-Lookup"
-      },
-      {
-        "id": "CVE-2026-79991",
-        "title": "Authenticated SQL Injection via nested eager-loading criteria",
+        "id": "CVE-2026-163996",
+        "title": "OneDev 13.0.5 before 18.0.0 Denial of Service via /~api/settings/system Validation",
         "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:14:34Z",
+        "date": "2027-01-02T03:27:51Z",
         "severity": "HIGH",
         "score": 7.1,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79991",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163996",
         "source": "CIRCL Vulnerability-Lookup"
       },
       {
-        "id": "CVE-2026-43923",
-        "title": "CVE-2026-43923",
-        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.0). Review the advisory for affected versions and remediation.",
-        "date": "2027-01-01T23:48:25Z",
+        "id": "CVE-2026-163997",
+        "title": "Scrapy 2.20.0 Denial of Service via Redirected robots.txt in RobotsTxtMiddleware",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:50Z",
         "severity": "HIGH",
-        "score": 7.0,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43923",
+        "score": 7.1,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163997",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163998",
+        "title": "CVAT 2.0.0 before 2.87.0 Path Traversal via Task Subset in Project Export",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:49Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/cvat-ai/cvat/security/advisories/GHSA-mqhv-85v6-2vmm",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-163999",
+        "title": "Phase Console before 2.79.0 SSRF via hostUrl in GitHub Enterprise OAuth",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:47Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/phasehq/phase/security/advisories/GHSA-xq89-779j-j6xg",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-164009",
+        "title": "Grav 2.0.0-rc.2 before 2.2.49 Missing Authorization via read-file Page Includes",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:36Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/getgrav/grav/security/advisories/GHSA-pp34-4wwg-52fc",
+        "source": "CIRCL Vulnerability-Lookup"
+      },
+      {
+        "id": "CVE-2026-164010",
+        "title": "Grav Form Plugin before 9.2.18 Incorrect Authorization via display Process Action",
+        "summary": "CIRCL rates this vulnerability HIGH (CVSS 7.1). Review the advisory for affected versions and remediation.",
+        "date": "2027-01-02T03:27:35Z",
+        "severity": "HIGH",
+        "score": 7.1,
+        "url": "https://github.com/getgrav/grav/security/advisories/GHSA-64wv-q6mc-f7rv",
         "source": "CIRCL Vulnerability-Lookup"
       }
     ],
@@ -931,7 +800,7 @@
         "date": "2027-01-01T16:32:13Z",
         "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
         "discussion_url": "https://news.ycombinator.com/item?id=51148479",
-        "score": 191,
+        "score": 221,
         "source": "Hacker News"
       },
       {
@@ -941,11 +810,19 @@
         "date": "2027-01-01T22:43:48Z",
         "url": "https://status.gandi.net",
         "discussion_url": "https://news.ycombinator.com/item?id=51153254",
-        "score": 12,
+        "score": 36,
         "source": "Hacker News"
       }
     ],
     "rss_0": [
+      {
+        "id": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+        "date": "2027-01-02T01:52:58Z",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "source": "The Hacker News"
+      },
       {
         "id": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
         "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -1000,14 +877,6 @@
         "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
         "date": "2027-01-01T02:03:26Z",
         "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-        "source": "The Hacker News"
-      },
-      {
-        "id": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-        "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
-        "date": "2026-12-31T15:17:26Z",
-        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
         "source": "The Hacker News"
       }
     ],
