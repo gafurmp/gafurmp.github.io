@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "sources": [
     {
       "name": "AIMS",
@@ -11,13 +11,6 @@
     }
   ],
   "events": [
-    {
-      "name": "Neujahrsmarathon Zürich",
-      "date": "2027-01-01",
-      "location": "Switzerland",
-      "registration_url": "https://www.neujahrsmarathon.ch",
-      "source": "AIMS"
-    },
     {
       "name": "Siberian Ice Half Marathon",
       "date": "2027-01-07",
